@@ -1,10 +1,24 @@
 # FC《足球小將》（Captain Tsubasa, 1988）全遊戲繁體中文漢化專案
 
+![《足球小將》漢化版標題畫面](./screenshots/title.jpg)
+
 > **雙版本同步開源**：支援 **香港廣東話版（`de9港式漢化2026`）** 與 **台灣繁體中文版（`de9繁中漢化2026`）**。
 > 基於原版 **MMC1（Mapper 1）NES 2.0 統一動態 12×12 字庫引擎**，完整覆蓋開機字幕、開場旁白、賽事表、戰前會議／中場對白、球員名單與正選陣容、比賽記分牌／側欄／提示／遇敵攻防選單、18 招必殺射球、378 條動態比賽旁述、180 條劇情與巴黎冒險對話，以及結局與製作人員名單。
 
 > [!IMPORTANT]
 > **版權聲明**：本專案**絕不包含亦不提供任何原版或已修補之 `.nes` ROM 檔案**。`patches/` 目錄內僅提供合法的 **`.bps` 差分補丁檔**，請自行準備合法備份之原版日文 ROM 套用補丁。
+
+---
+
+## 遊戲畫面預覽
+
+| 劇情畫面 | 開球畫面 |
+| :---: | :---: |
+| ![劇情畫面](./screenshots/screenplay.JPG) | ![開球畫面](./screenshots/kickoff.JPG) |
+
+| 大空翼畫面 | 戰前會議畫面 |
+| :---: | :---: |
+| ![大空翼畫面](./screenshots/tsubasa.JPG) | ![戰前會議畫面](./screenshots/warroom.JPG) |
 
 ---
 
@@ -21,20 +35,20 @@
 
 | 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 | 補丁 SHA-256 | 打補丁後預期 ROM SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| **香港版 (`zh_hk`)** | [`patches/ct1_hk_full.bps`](./patches/ct1_hk_full.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `1ba36f4486ef63edf4ee504f92f047045a9e7670bc48b7fabc3c46decd5e72a9` | `d750b68e8b457ab64e4129300023f393891b06db235e2a79e6a7cfee2587b1b2` |
-| **台灣版 (`zh_tw`)** | [`patches/ct1_tw_full.bps`](./patches/ct1_tw_full.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `37ba72b36c6dd73ed3509fb5a1018496fe5ae23889537c98553634d3d99f97e2` | `fd41e9f0e9dcb17cecfe3582fc52893cb8d0ee125a4947247de06b720c5cc5d1` |
+| **香港版 (`zh_hk`)** | [`patches/captain_tsubasat1_hk_v1.0.bps`](./patches/captain_tsubasat1_hk_v1.0.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `1ba36f4486ef63edf4ee504f92f047045a9e7670bc48b7fabc3c46decd5e72a9` | `d750b68e8b457ab64e4129300023f393891b06db235e2a79e6a7cfee2587b1b2` |
+| **台灣版 (`zh_tw`)** | [`patches/captain_tsubasat1_tw_v1.0.bps`](./patches/captain_tsubasat1_tw_v1.0.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `37ba72b36c6dd73ed3509fb5a1018496fe5ae23889537c98553634d3d99f97e2` | `fd41e9f0e9dcb17cecfe3582fc52893cb8d0ee125a4947247de06b720c5cc5d1` |
 
 ### 3. 套用補丁方法（任選其一）
 - **方法 A：瀏覽器線上工具（最簡單，免安裝）**
   1. 開啟 [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/)（純前端本地運算，不會上傳 ROM）。
   2. `ROM file` 選擇你的 `Captain Tsubasa (Japan).nes`。
-  3. `Patch file` 選擇 `patches/ct1_hk_full.bps` 或 `patches/ct1_tw_full.bps`。
+  3. `Patch file` 選擇 `patches/captain_tsubasat1_hk_v1.0.bps` 或 `patches/captain_tsubasat1_tw_v1.0.bps`。
   4. 按 **Apply patch** 下載產生的 `.nes` 檔即可遊玩。
 - **方法 B：桌面工具 Floating IPS (Flips)**
   1. 下載 [Flips](https://github.com/Alcaro/Flips) → 選 **Apply Patch** → 依序選擇 `.bps` 補丁與原版 `.nes` ROM。
 - **方法 C：使用本專案內建 Python 腳本**
   ```bash
-  python -c "from pathlib import Path; import sys; sys.path.insert(0, 'scripts'); from bps import apply_patch; Path('Captain_Tsubasa_HK_full.nes').write_bytes(apply_patch(Path('Captain Tsubasa (Japan).nes').read_bytes(), Path('patches/ct1_hk_full.bps').read_bytes()))"
+  python -c "from pathlib import Path; import sys; sys.path.insert(0, 'scripts'); from bps import apply_patch; Path('Captain_Tsubasa_HK_full.nes').write_bytes(apply_patch(Path('Captain Tsubasa (Japan).nes').read_bytes(), Path('patches/captain_tsubasat1_hk_v1.0.bps').read_bytes()))"
   ```
 
 ### 4. 模擬器建議與遊玩注意事項
@@ -137,9 +151,15 @@ tsubasa-localization/
 ├── ct1_fc_glossary_hk.csv            # 香港角色／球隊／必殺技譯名對照表
 ├── current-progress.md               # 開發進度、驗收紀錄與校驗碼總覽
 ├── fc_ghc_autopilot.md               # 專案工作規範與品質門檻
+├── screenshots/                      # README 遊戲畫面截圖
+│   ├── title.jpg                     #   標題畫面
+│   ├── screenplay.JPG                #   劇情畫面
+│   ├── kickoff.JPG                   #   開球畫面
+│   ├── tsubasa.JPG                   #   大空翼畫面
+│   └── warroom.JPG                   #   戰前會議畫面
 ├── patches/                          # 對外發布之合法差分補丁（無 ROM）
-│   ├── ct1_hk_full.bps               #   香港廣東話版補丁（de9港式漢化2026）
-│   ├── ct1_tw_full.bps               #   台灣繁體中文版補丁（de9繁中漢化2026）
+│   ├── captain_tsubasat1_hk_v1.0.bps               #   香港廣東話版補丁（de9港式漢化2026）
+│   ├── captain_tsubasat1_tw_v1.0.bps               #   台灣繁體中文版補丁（de9繁中漢化2026）
 │   └── SHA256SUMS.txt                #   補丁與 ROM 校驗碼清單
 ├── asm/                              # 6502 組合語言引擎源碼
 │   ├── full_hk_engine.asm            #   統一 12×12 動態字庫與防閃動核心引擎
