@@ -77,6 +77,23 @@ def strip_controls(text: str) -> str:
     return CTRL_RE.sub("", text)
 
 
+SRAM_MENU_STRINGS: tuple[str, ...] = (
+    "選擇存檔",
+    "讀取存檔",
+    "檔案",
+    "空檔",
+    "第",
+    "戰",
+    "查看日文密碼",
+    "手動輸入密碼",
+    "返回",
+    "返回標題",
+    "已存檔！",
+    "無存檔！",
+    "A確認 B返回",
+)
+
+
 def collect_char_frequencies(zh_old: Path = ZH_OLD, zh_full: Path = ZH_FULL) -> Counter[str]:
     freq: Counter[str] = Counter()
     for _, path in catalog_sources_for(zh_old, zh_full):
@@ -89,6 +106,9 @@ def collect_char_frequencies(zh_old: Path = ZH_OLD, zh_full: Path = ZH_FULL) -> 
             text = p.read_text(encoding="utf-8").replace("\n", "").replace("\r", "")
             for ch in text:
                 freq[ch] += 1
+    for s in SRAM_MENU_STRINGS:
+        for ch in s:
+            freq[ch] += 1
     return freq
 
 

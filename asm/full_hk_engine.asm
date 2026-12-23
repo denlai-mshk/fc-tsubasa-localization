@@ -535,13 +535,13 @@ STX $6F14
 RTS
 alloc_cdyn:
 ; Pool C-Dynamic:
-;   X = 0..70  -> SLOT_TABLE[80..150] ($7350+X, 71 slots: Katakana $94+ & radar)
-;   X = 71..98 -> SLOT_TABLE[52..79]  ($72ED+X, 28 extra Katakana $78..$93 slots when $6D03 < 52!)
-; Total 99 non-Hiragana slots on Meeting/Halftime so 4-line briefings + speaker header NEVER wrap!
+;   X = 0..70   -> SLOT_TABLE[80..150] ($7350+X, 71 slots: Katakana $94+ & radar)
+;   X = 71..122 -> SLOT_TABLE[28..79]  ($72D5+X, 52 extra slots when $6D03 < 28, e.g. Meeting!)
+; Total 123 slots on Meeting so 4-line briefings + speaker header NEVER wrap!
 LDX $6D1F
 CPX #$47
 BCC alloc_cd_hi
-LDA $72ED,X
+LDA $72D5,X
 JMP alloc_cd_got
 alloc_cd_hi:
 LDA $7350,X
@@ -558,9 +558,9 @@ INX
 CPX #$47
 BCC alloc_cd_ok
 LDA $6D03
-CMP #$34
+CMP #$1C
 BCS alloc_cd_wrap
-CPX #$63
+CPX #$7B
 BCC alloc_cd_ok
 alloc_cd_wrap:
 LDX #$00

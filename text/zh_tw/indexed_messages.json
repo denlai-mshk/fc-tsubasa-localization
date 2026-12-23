@@ -1,7 +1,7 @@
 [
   {
     "id": "story_message_00",
-    "zh_hk": "隊長石田的球技[CTRL:F9:35]相當出色。[CTRL:F9:34]還有前鋒武井的[CTRL:F9:36]魚躍頭槌，務必小心[CTRL:FD]啊！",
+    "zh_hk": "隊長石田的球技[CTRL:F9:35]相當出色。還有前鋒[CTRL:F9:34]武井的魚躍頭槌，[CTRL:F9:36]務必小心[CTRL:FD]啊！",
     "review_terms": [
       {
         "jp": "いしだ",
@@ -26,7 +26,7 @@
   },
   {
     "id": "story_message_03",
-    "zh_hk": "[CTRL:FB]是[CTRL:F9:39]擁有八名[CTRL:FA:14]待過的明和FC[CTRL:F9:33]舊球員[CTRL:F9:36]的[CTRL:FD]球隊。"
+    "zh_hk": "[CTRL:FB]是擁有八名[CTRL:F9:39][CTRL:FA:14]待過的[CTRL:F9:33]明和FC舊球員[CTRL:F9:36]的[CTRL:FD]球隊。"
   },
   {
     "id": "story_message_04",
@@ -68,7 +68,7 @@
   },
   {
     "id": "story_message_0D",
-    "zh_hk": "這次大賽結束後，[CTRL:F9:35]又要和大家分別，[CTRL:F9:33]但我今後仍會代表全日本，[CTRL:F9:32]披著日之丸戰袍作戰[CTRL:FD]！"
+    "zh_hk": "這次大賽結束後，[CTRL:F9:35]又要和大家分別，但[CTRL:F9:33]我今後仍代表全日本[CTRL:F9:32]披日之丸戰袍作戰[CTRL:FD]！"
   },
   {
     "id": "story_message_0E",
@@ -116,7 +116,7 @@
   },
   {
     "id": "story_message_19",
-    "zh_hk": "好，各位！[CTRL:F9:3B]一定要從預賽小組出線[CTRL:FD]！"
+    "zh_hk": "好，各位！[CTRL:F9:3B]一定要從預賽出線[CTRL:FD]！"
   },
   {
     "id": "story_message_1A",
@@ -185,7 +185,7 @@
   },
   {
     "id": "story_message_2A",
-    "zh_hk": "這是擅長傳球配合的球隊，[CTRL:F9:32]也就是說全隊攻守[CTRL:F9:33]相當均衡[CTRL:FD]。"
+    "zh_hk": "這是擅長傳球配合[CTRL:F9:32]的球隊，也就是說[CTRL:F9:33]全隊攻守相當均衡[CTRL:FD]。"
   },
   {
     "id": "story_message_2B",

@@ -62,7 +62,7 @@ class FullHkLocalizationTests(unittest.TestCase):
         if orig_copy.exists():
             self.assertEqual(hashlib.sha256(orig_copy.read_bytes()).hexdigest(), ORIGINAL_SHA256)
         self.assertEqual(len(self.target), 0x40010)
-        self.assertEqual(self.target[:16], bytes.fromhex("4E 45 53 1A 10 00 10 08 00 00 07 0B 00 00 00 00"))
+        self.assertEqual(self.target[:16], bytes.fromhex("4E 45 53 1A 10 00 12 08 00 00 70 0B 00 00 00 00"))
         patch = self.bps_path.read_bytes()
         self.assertEqual(apply_patch(self.source, patch), self.target)
 
@@ -766,6 +766,103 @@ class FullHkLocalizationTests(unittest.TestCase):
         call(mpu, 0x6299)
         self.assertEqual(bus[0x6D1C], 0)
         self.assertEqual(bus[0x6D1A], 0)
+
+    def test_battery_sram_boot_preservation_and_save_load_roundtrip(self):
+        # 1. Pre-populate persistent SRAM slots $60A0-$60FF BEFORE cold boot and verify boot loader preserves all 96 bytes!
+        bus = GraphicsBus(self.prg)
+        sentinel = bytes(((i * 37 + 11) & 0xFF) for i in range(96))
+        for i, b in enumerate(sentinel):
+            bus[0x60A0 + i] = b
+        mpu = MPU(memory=bus)
+        mpu.pc = 0xBFDA
+        steps = 0
+        while mpu.pc != 0x809B and steps < 5000000:
+            mpu.step()
+            steps += 1
+        self.assertEqual(mpu.pc, 0x809B)
+        self.assertEqual(bytes(bus[0x60A0 + i] for i in range(96)), sentinel)
+
+        # 2. Using the booted bus/mpu: run Bank 6 $C606 -> snapshot -> Bank 13 write/validate/copy -> Bank 5 $E13B!
+        # (Remove unused local import as well)
+        # Find exact routine offsets from assembled Bank 13 code via labels:
+        # Run Bank 6 $C606 (packs password into $0620-$0637 + snapshots to $73E0-$73F7 at $C72C!)
+        bus.bank = 6
+        bus[0x1C] = 6
+        bus[0x064F] = 0x05  # Match 6 (Hirado)
+        bus[0x06DC] = 0x07  # $07 + $3A = $41 (Hirado)
+        bus[0x0650] = 0x03
+        bus[0x0652] = 0x04
+        bus[0x06ED] = 0x22
+        bus[0x06EE] = 0x33
+        bus[0x06F1] = 0x44
+        call(mpu, 0xC606)
+        snap = bytes(bus[0x73E0 + i] for i in range(24))
+        self.assertNotEqual(snap, b"\x00" * 24)
+
+        # Parse label addresses for write_sram_slot / validate_sram_slot / copy_slot_to_0620
+        sram_src = (ROOT / "asm" / "sram_save_menu.asm").read_text(encoding="ascii").splitlines()
+        from py65.assembler import Assembler
+        from py65.utils.addressing import AddressParser
+        clean_lines = [ln.split(";", 1)[0].strip() for ln in sram_src]
+        lbls = {ln[:-1]: 0xFFFF for ln in clean_lines if re.fullmatch(r"[a-z_]\w*:", ln)}
+        ap = AddressParser(labels=lbls)
+        asm = Assembler(MPU(), ap)
+        for _ in range(2):
+            pc = 0
+            for ln in clean_lines:
+                if not ln:
+                    continue
+                if ln.endswith(":"):
+                    ap.labels[ln[:-1]] = pc
+                elif ln.startswith(".org $"):
+                    pc = int(ln[6:], 16)
+                else:
+                    pc += len(asm.assemble(ln, pc=pc))
+        addr_val = ap.labels["validate_sram_slot"]
+        addr_wr = ap.labels["write_sram_slot"]
+        addr_cp = ap.labels["copy_slot_to_0620"]
+
+        # Switch to Bank 13 and test blank ($00 / $FF) slots fail validation
+        bus.bank = 13
+        bus[0x1C] = 13
+        for slot in range(3):
+            for i in range(32):
+                bus[0x60A0 + slot * 32 + i] = 0x00 if slot != 1 else 0xFF
+            mpu.a = slot
+            call(mpu, addr_val)
+            self.assertEqual(mpu.a, 1, f"Blank slot {slot} should fail validation")
+
+        # Write to Slot 1 ($60C0-$60DF), verify magic + stage + team + CRC8 pass!
+        mpu.a = 1
+        call(mpu, addr_wr)
+        self.assertEqual(bytes(bus[0x60C0 + i] for i in range(4)), b"CT1!")
+        self.assertEqual(bus[0x60C4], 0x05)
+        self.assertEqual(bus[0x60C5], 0x07)
+        self.assertEqual(bytes(bus[0x60C8 + i] for i in range(24)), snap)
+        mpu.a = 1
+        call(mpu, addr_val)
+        self.assertEqual(mpu.a, 0)
+
+        # Flip 1 bit in payload -> verify CRC8 immediately rejects corrupted slot!
+        bus[0x60D0] ^= 0x01
+        mpu.a = 1
+        call(mpu, addr_val)
+        self.assertEqual(mpu.a, 1)
+        bus[0x60D0] ^= 0x01
+        mpu.a = 1
+        call(mpu, addr_val)
+        self.assertEqual(mpu.a, 0)
+
+        # Copy Slot 1 -> $0620-$0637, then run original Bank 5 $E13B 9-bit checksum validator!
+        for i in range(24):
+            bus[0x0620 + i] = 0x00
+        bus[0x0655] = 0x00
+        mpu.a = 1
+        call(mpu, addr_cp)
+        bus.bank = 5
+        bus[0x1C] = 5
+        call(mpu, 0xE13B)
+        self.assertEqual(bus[0x0655], 0x04, "Bank 5 $E13B must validate 9-bit checksum and advance $0655 to $04!")
 
 
 if __name__ == "__main__":

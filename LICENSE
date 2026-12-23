@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Den Lai
+Copyright (c) 2026 de9 (Captain Tsubasa FC Traditional Chinese Localization Project)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+### Third-Party & Copyright Notices
+
+1. **No Game ROM Distributed**:
+   This repository contains ONLY original localization source code, 6502 assembly
+   engine, build/test scripts, translation text files, documentation, and BPS delta
+   patches. No copyrighted NES/Famicom ROM image or original game binary data is
+   included. *Captain Tsubasa* is copyright © Yoichi Takahashi / Shueisha / TV Tokyo /
+   Tsuchida Pro / Tecmo (1988).
+
+2. **Open-Source Pixel Fonts**:
+   - **Fusion Pixel Font** (8px / 10px / 12px Monospaced, `zh_hk` & `zh_tw`) and
+     **Ark Pixel Font** by TakWolf are licensed under the **SIL Open Font License 1.1**.
+     Source: https://github.com/TakWolf/fusion-pixel-font
+   - **GNU Unifont** (optional fallback) is licensed under GPLv2+ with the GNU Font Exception.

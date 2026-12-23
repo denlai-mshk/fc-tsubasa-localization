@@ -10,6 +10,7 @@ from build_chr_ram import pack_graphics, unpack_graphics
 from ct1_names import verified_rom
 from extract_story_text import extract_intro_captions
 from full_hk_font import (
+    SRAM_MENU_STRINGS,
     build_full_font,
     encode_zh_string,
     load_unified_12x12_glyphs,
@@ -508,7 +509,7 @@ def install_bank6_all(prg: bytearray, char_to_hex: dict[str, str], zh_old: Path 
     extra_free: list[list[int]] = find_bank_tail_padding(prg, 6)
     repacked_addrs: set[int] = set()
 
-    # 1. Contiguously repack the 38 verified indexed_messages in $E836-$ED08 (zero external refs!)
+    # 1. Contiguously repack the 38 verified indexed_messages in $E836-$ECF0 ($ECF1-$ED08 reserved for hook_b6_save!)
     idx_in_block = [e for e in idx_raw if 0xE836 <= e["text_cpu_address"] < 0xED09]
     unique_idx_addr: dict[int, bytes] = {}
     for e in idx_in_block:
@@ -519,16 +520,16 @@ def install_bank6_all(prg: bytearray, char_to_hex: dict[str, str], zh_old: Path 
     cur = 0xE836
     new_idx_ptr: dict[int, int] = {}
     for orig_a, payload in unique_idx_addr.items():
-        if cur + len(payload) > 0xED09:
-            raise ValueError("Bank 6 indexed_messages block overflow")
+        if cur + len(payload) > 0xECF1:
+            raise ValueError("Bank 6 indexed_messages block overflow (reserved $ECF1-$ED08 for SRAM save hook)")
         prg[b6_base + (cur - 0xC000) : b6_base + (cur - 0xC000) + len(payload)] = payload
         new_idx_ptr[orig_a] = cur
         cur += len(payload)
     for e in idx_in_block:
         t_off = b6_base + (e["table_cpu_address"] - 0xC000)
         prg[t_off : t_off + 2] = new_idx_ptr[e["text_cpu_address"]].to_bytes(2, "little")
-    if 0xED09 - cur >= 6:
-        extra_free.append([cur, 0xED09])
+    if 0xECF1 - cur >= 6:
+        extra_free.append([cur, 0xECF1])
 
     # 2. Contiguously repack the 14 team names in $E1A2-$E22B ($E170 pointer table)
     team_entries = [e for e in ext_raw if e["section"] == "team"]
@@ -566,7 +567,7 @@ def install_bank6_all(prg: bytearray, char_to_hex: dict[str, str], zh_old: Path 
             enc = encode_zh_string(zh_map[e["id"]], char_to_hex)
             entries.append((addr, e["length"], enc, e["id"]))
     res = install_inplace_with_e0_redirects(prg, 6, entries, extra_free)
-    res["repacked_indexed_free"] = 0xED09 - cur
+    res["repacked_indexed_free"] = 0xECF1 - cur
     res["repacked_teams_free"] = 0xE22B - t_cur
     return res
 
@@ -597,9 +598,20 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
     font_bin = (BUILD / f"{prefix}_font.bin").read_bytes()
     char_to_hex: dict[str, str] = codec["char_to_hex"]
 
-    # 2. Assemble boot loader & unified dynamic engine
+    # 2. Assemble boot loader, unified dynamic engine, and 3-slot SRAM save/load menu
     boot_code = assemble(ROOT / "asm" / "full_hk_boot.asm")
     eng_code = assemble(ROOT / "asm" / "full_hk_engine.asm")
+    sram_code = assemble(ROOT / "asm" / "sram_save_menu.asm")
+    if 0x6082 + len(boot_code[0x6082]) > 0x60A0:
+        raise ValueError("boot trampoline at $6082 overlaps $60A0-$60FF persistent SRAM save slots")
+    if 0x6109 + len(boot_code[0x6109]) > 0x6120:
+        raise ValueError("boot password snapshot at $6109 overlaps $6120 LZSS")
+    if 0xC000 + len(sram_code[0xC000]) > 0xC600:
+        raise ValueError(f"Bank 13 SRAM menu code exceeds $C5FF ({len(sram_code[0xC000])} B)")
+    if 0xECF1 + len(sram_code[0xECF1]) > 0xED09:
+        raise ValueError(f"Bank 6 SRAM save stub exceeds $ED08 ({len(sram_code[0xECF1])} B)")
+    if 0xFF3B + len(sram_code[0xFF3B]) > 0xFFC0:
+        raise ValueError(f"Bank 5 SRAM load stub exceeds $FFBF ({len(sram_code[0xFF3B])} B)")
     if max((k + len(v) for k, v in eng_code.items() if 0x6260 <= k < 0x7000), default=0) > 0x6D00:
         raise ValueError("engine part 1 exceeds $6CFF")
     if max((k + len(v) for k, v in eng_code.items() if 0x7000 <= k < 0x7100), default=0) > 0x7100:
@@ -615,11 +627,12 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
     if any(k < 0x6260 for k in eng_code):
         raise ValueError("engine segment overlaps boot loader ($6000-$625F)")
 
-    # 3. Build NES 2.0 header (MMC1, 256 KiB PRG, 128 KiB CHR-RAM, 8 KiB WRAM)
+    # 3. Build NES 2.0 header (MMC1, 256 KiB PRG, 128 KiB CHR-RAM, 8 KiB battery-backed SRAM)
     header = bytearray(source[:16])
     header[4:6] = bytes((16, 0))
+    header[6] = (header[6] & 0xFD) | 0x02  # bit 1 = battery-backed PRG-RAM present ($6000-$7FFF)
     header[7] = 0x08
-    header[10] = 0x07
+    header[10] = 0x70  # high nibble 7 = 64 << 7 = 8 KiB non-volatile battery-backed PRG-RAM (.sav)
     header[11] = 0x0B
 
     prg = bytearray(source[16:0x20010]) + bytearray(b"\xFF" * 0x20000)
@@ -661,7 +674,7 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
         glyph_lo[idx] = gaddr & 0xFF
         glyph_hi[idx] = (gaddr >> 8) & 0xFF
     comp_code = None
-    for addr in (0x6000, 0x6100, 0x6120):
+    for addr in (0x6000, 0x6082, 0x6100, 0x6109, 0x6120):
         place_wram(addr, boot_code[addr])
     for addr, code in eng_code.items():
         if 0xC200 <= addr < 0xC500:
@@ -711,6 +724,34 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
     prg[14 * BANK_SIZE + 0x0B00 : 14 * BANK_SIZE + 0x0B00 + len(b14_font)] = b14_font
     prg[15 * BANK_SIZE + 0x0B00 : 15 * BANK_SIZE + 0x0B00 + len(b15_font)] = b15_font
 
+    # 4b. Place Bank 13 3-slot Chinese Save/Load Menu ($C000-$C5FF) & constant tables/strings ($C600-$C6FF),
+    # plus Bank 5 Load stub ($FF3B-$FFBF). Bank 6 Save stub ($ECF1-$ED08) is placed after install_bank6_all!
+    b13 = 13 * BANK_SIZE
+    prg[b13 : b13 + len(sram_code[0xC000])] = sram_code[0xC000]
+    b13_tbl = bytearray(0x100)
+    str_cursor = 0x1A  # right after 13 x 2-byte pointers ($C600..$C619)
+    for idx_s, s_text in enumerate(SRAM_MENU_STRINGS):
+        enc_s = encode_zh_string(s_text, char_to_hex)
+        if str_cursor + 1 + len(enc_s) > 0xE0:
+            raise ValueError(f"Bank 13 SRAM menu strings exceed $C6DF at {s_text}")
+        ptr_val = 0xC600 + str_cursor
+        b13_tbl[idx_s * 2 : idx_s * 2 + 2] = ptr_val.to_bytes(2, "little")
+        b13_tbl[str_cursor] = len(enc_s)
+        b13_tbl[str_cursor + 1 : str_cursor + 1 + len(enc_s)] = enc_s
+        str_cursor += 1 + len(enc_s)
+    b13_tbl[0xE0:0xE5] = bytes((0x55, 0x65, 0x75, 0x8D, 0x9D))  # cursor OAM Y (items 0..4)
+    b13_tbl[0xE5:0xE8] = bytes((0x21, 0x21, 0x21))              # slot top-row nametable hi
+    b13_tbl[0xE8:0xEB] = bytes((0x47, 0x87, 0xC7))              # slot top-row nametable lo (col 7)
+    b13_tbl[0xEB:0xEE] = bytes((0xA0, 0xC0, 0xE0))              # slot SRAM base lo ($60A0/$60C0/$60E0)
+    b13_tbl[0xEE:0xF2] = b"CT1!"                                 # 4-byte save magic
+    b13_tbl[0xF2:0xF6] = bytes((0x0F, 0x10, 0x30, 0x30))        # black bg, grey, pure white text/border
+    prg[b13 + 0x0600 : b13 + 0x0700] = b13_tbl
+
+    b5_stub_off = 5 * BANK_SIZE + (0xFF3B - 0xC000)
+    if any(prg[b5_stub_off : b5_stub_off + len(sram_code[0xFF3B])]):
+        raise ValueError("Bank 5 SRAM load stub at $FF3B overlaps non-zero bytes")
+    prg[b5_stub_off : b5_stub_off + len(sram_code[0xFF3B])] = sram_code[0xFF3B]
+
     # 5. Best-fit pack all 32 original CHR pages via LZSS into Banks 8..13 and Bank 15 tail!
     bank_ends = {
         8: 0x1500,
@@ -718,7 +759,7 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
         10: 0x0000,
         11: 0x0000,
         12: 0x0000,
-        13: 0x0000,
+        13: 0x0700,
         15: (0x0B00 + len(b15_font) + 15) & ~15,
     }
     compressed_pages = []
@@ -812,6 +853,9 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
         "bank6": install_bank6_all(prg, char_to_hex, zh_old=zh_old, zh_full=zh_full),
         "bank7": install_bank7_commentary(prg, char_to_hex, zh_full=zh_full),
     }
+    # Place Bank 6 Save Menu hook stub in reserved $ECF1-$ED08 slack!
+    b6_stub_off = 6 * BANK_SIZE + (0xECF1 - 0xC000)
+    prg[b6_stub_off : b6_stub_off + len(sram_code[0xECF1])] = sram_code[0xECF1]
 
     # 6b. Pack pre-rendered 13-team Match scoreboard table + 4-col bitmaps into spare PRG!
     # Built AFTER install_bank0_names so Bank 0 $BC8B team pointers are finalized.
@@ -874,11 +918,14 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
         (4, 0xF907, "A4 01 E6 01", "4C A2 62 EA", "Bank 4 credits row renderer"),
         (5, 0xC206, "09 80", "EA EA", "Bank 5 commentary name bit7 guard"),
         (5, 0xC21F, "69 3E", "69 02", "Bank 5 commentary dynamic digit base"),
+        (5, 0xDDE7, "20 EE D6", "4C 3B FF", "Bank 5 3-slot Chinese Load Menu hook"),
         (5, 0xE567, "B1 00 8D 3A 03", "4C 87 62 EA EA", "Bank 5 cutscene & adventure dialogue"),
         (5, 0xE5B2, "20 2F 80", "20 B1 62", "Bank 5 opening booth caption"),
         (5, 0xE455, "A6 A6 E0 13", "4C 8A 62 EA", "Bank 5 miss-kick line"),
         (5, 0xE0AC, "20 29 80", "20 8D 62", "Bank 5 password keyboard CHR0 restore"),
         (5, 0xE4B5, "20 29 80", "20 90 62", "Bank 5 password display CHR0 restore"),
+        (6, 0xC5B6, "E6 E2 A9 07", "4C F1 EC EA", "Bank 6 3-slot Chinese Save Menu hook"),
+        (6, 0xC72C, "A9 00 85 07", "20 09 61 EA", "Bank 6 24B password snapshot to $73E0-$73F7"),
         (6, 0xD51F, "20 99 D6", "4C 93 62", "Bank 6 typewriter dialogue"),
         (6, 0xD6A7, "20 99 D6", "4C 96 62", "Bank 6 $F9 newline alignment"),
         (6, 0xD690, "A2 00 86 D5", "4C 99 62 EA", "Bank 6 string init"),

@@ -17,8 +17,11 @@ STA $2000
 STA $2001
 LDX #$00
 copy_loader:
+CPX #$A0
+BCS skip_p60
 LDA $C100,X
 STA $6000,X
+skip_p60:
 LDA $C200,X
 STA $6100,X
 LDA $C300,X
@@ -138,10 +141,42 @@ DEX
 BNE select_prg_bit
 RTS
 
+; Bank 13 SRAM save/load menu trampoline ($6082-$609E, strictly before $60A0 save slots!).
+; Input: A = mode (0=Save Menu, 1=Load Menu). Preserves $1C; returns menu result in A (Z set!).
+.org $6082
+call_b13_menu:
+STA $73F9
+LDA $1C
+STA $73F8
+LDA #$0D
+STA $1C
+JSR select_prg
+JSR $C000
+PHA
+LDA $73F8
+STA $1C
+JSR select_prg
+PLA
+RTS
+
 .org $6100
 JMP upload_page
 JMP select_prg
 JMP upload_stream
+
+; Snapshot 24-byte packed password ($0620-$0637) to $73E0-$73F7 before Hiragana conversion.
+; Hooked from Bank 6 $C72C (replaces LDA #$00 / STA $07).
+.org $6109
+sram_snap_pw:
+LDX #$17
+ssp_lp:
+LDA $0620,X
+STA $73E0,X
+DEX
+BPL ssp_lp
+LDA #$00
+STA $07
+RTS
 
 ; LZSS decompressor using $7800-$7FFF circular history ring.
 .org $6120
