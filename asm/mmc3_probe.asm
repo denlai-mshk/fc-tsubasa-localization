@@ -1,0 +1,186 @@
+.org $E100
+SEI
+CLD
+LDX #$FF
+TXS
+LDA #$00
+STA $2000
+STA $2001
+STA $E000
+LDA #$80
+STA $A001
+LDA #$06
+STA $8000
+LDA #$04
+STA $8001
+LDA #$07
+STA $8000
+LDA #$05
+STA $8001
+LDA $8000
+STA $6000
+LDA $A000
+STA $6001
+LDA $C000
+STA $6002
+LDA $E000
+STA $6003
+LDA #$46
+STA $8000
+LDA #$04
+STA $8001
+LDA $8000
+STA $6004
+LDA $A000
+STA $6005
+LDA $C000
+STA $6006
+LDA $E000
+STA $6007
+LDA #$02
+STA $8000
+LDA #$80
+STA $8001
+JSR ppu_address
+LDA #$55
+STA $2007
+LDA #$00
+STA $8001
+JSR ppu_address
+LDA #$AA
+STA $2007
+LDA #$80
+STA $8001
+JSR ppu_address
+LDA $2007
+LDA $2007
+STA $6010
+LDA #$00
+STA $8001
+JSR ppu_address
+LDA $2007
+LDA $2007
+STA $6011
+LDA #$FF
+STA $8001
+JSR ppu_address
+LDA #$C3
+STA $2007
+JSR ppu_address
+LDA $2007
+LDA $2007
+STA $6012
+JSR mapper_probe
+LDA #$A5
+STA $60FF
+finished:
+JMP finished
+ppu_address:
+LDA $2002
+LDA #$10
+STA $2006
+LDA #$00
+STA $2006
+RTS
+
+.org $E300
+mapper_probe:
+LDX #$00
+copy_mapper:
+LDA $E600,X
+STA $6200,X
+INX
+BNE copy_mapper
+LDA #$00
+STA $93
+STA $9E
+LDX #$34
+JSR fill_four
+LDX #$78
+JSR fill_four
+LDA #$1A
+JSR $6260
+LDA #$65
+JSR $6260
+LDA $8000
+STA $6020
+LDA $A000
+STA $6021
+LDA $C000
+STA $6022
+LDA $E000
+STA $6023
+LDA #$2D
+JSR $6260
+LDA #$5E
+JSR $6260
+LDX #$00
+LDY #$00
+read_chr:
+JSR set_ppu
+LDA $2007
+LDA $2007
+STA $6030,X
+INX
+TYA
+CLC
+ADC #$04
+TAY
+CPX #$08
+BNE read_chr
+LDY #$20
+JSR set_ppu
+LDA #$55
+STA $2007
+LDY #$24
+JSR set_ppu
+LDA #$AA
+STA $2007
+LDY #$20
+JSR set_ppu
+LDA $2007
+LDA $2007
+STA $6040
+LDY #$24
+JSR set_ppu
+LDA $2007
+LDA $2007
+STA $6041
+LDA #$1B
+JSR $6260
+LDY #$24
+JSR set_ppu
+LDA #$CC
+STA $2007
+LDY #$20
+JSR set_ppu
+LDA $2007
+LDA $2007
+STA $6042
+LDY #$24
+JSR set_ppu
+LDA $2007
+LDA $2007
+STA $6043
+LDA $62FF
+STA $6044
+RTS
+fill_four:
+LDY #$04
+fill_chr:
+LDA #$42
+STA $8000
+STX $8001
+JSR ppu_address
+TXA
+STA $2007
+INX
+DEY
+BNE fill_chr
+RTS
+set_ppu:
+LDA $2002
+STY $2006
+LDA #$00
+STA $2006
+RTS

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "enemy_turn",
+    "bank": 0,
+    "text_cpu_address": 35183,
+    "file_offset": 2431,
+    "length": 7,
+    "raw_hex": "1206183A3A632D",
+    "raw_jp": "てきの  ばん",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "miss_kick",
+    "bank": 5,
+    "text_cpu_address": 58473,
+    "file_offset": 91257,
+    "length": 19,
+    "raw_hex": "3C042E13363A0929193A9F8C86AE8759363DA5",
+    "raw_jp": "「おっと！ これは ミスキックだ！」ヨ",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "pk_select_prompt",
+    "bank": 1,
+    "text_cpu_address": 50840,
+    "file_offset": 18088,
+    "ppu_address": 8295,
+    "length": 18,
+    "raw_jp": "PKせんのメンバーをえらんでください",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "pk_select_shoot",
+    "bank": 1,
+    "text_cpu_address": 50871,
+    "file_offset": 18119,
+    "ppu_address": 8362,
+    "length": 4,
+    "raw_jp": "シュート",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "pk_select_header",
+    "bank": 1,
+    "text_cpu_address": 50882,
+    "file_offset": 18130,
+    "ppu_address": 8500,
+    "length": 9,
+    "raw_jp": "PKせんのメンバー",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

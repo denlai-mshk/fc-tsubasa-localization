@@ -1,0 +1,10 @@
+{
+  "name": "ct1-zh-hk-tools",
+  "private": true,
+  "scripts": {
+    "trace": "node scripts/trace_names.mjs"
+  },
+  "devDependencies": {
+    "jsnes": "3.1.0"
+  }
+}

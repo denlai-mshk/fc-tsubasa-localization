@@ -1,0 +1,1339 @@
+[
+  {
+    "id": "credits_002_0",
+    "bank": 4,
+    "row": 2,
+    "segment": 0,
+    "column": 11,
+    "speed_flag": false,
+    "text_cpu_address": 63904,
+    "file_offset": 80304,
+    "length": 9,
+    "raw_hex": "1302553102552D6511",
+    "raw_jp": "とうじょうじんぶつ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_006_0",
+    "bank": 4,
+    "row": 6,
+    "segment": 0,
+    "column": 4,
+    "speed_flag": false,
+    "text_cpu_address": 63919,
+    "file_offset": 80319,
+    "length": 7,
+    "raw_hex": "572D151D2DF067",
+    "raw_jp": "ぜんにほん[CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_006_1",
+    "bank": 4,
+    "row": 6,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63928,
+    "file_offset": 80328,
+    "length": 7,
+    "raw_hex": "040458263AF001",
+    "raw_jp": "おおぞら [CTRL:F0:01]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "01"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_007_0",
+    "bank": 4,
+    "row": 7,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63938,
+    "file_offset": 80338,
+    "length": 6,
+    "raw_hex": "F0183A0F2A02",
+    "raw_jp": "[CTRL:F0:18] たろう",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "18"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_008_0",
+    "bank": 4,
+    "row": 8,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63947,
+    "file_offset": 80347,
+    "length": 7,
+    "raw_hex": "F0143A09552A02",
+    "raw_jp": "[CTRL:F0:14] こじろう",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "14"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_009_0",
+    "bank": 4,
+    "row": 9,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63957,
+    "file_offset": 80357,
+    "length": 5,
+    "raw_hex": "F0163A082D",
+    "raw_jp": "[CTRL:F0:16] けん",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "16"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_010_0",
+    "bank": 4,
+    "row": 10,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63965,
+    "file_offset": 80365,
+    "length": 7,
+    "raw_hex": "0F1063143AF00F",
+    "raw_jp": "たちばな [CTRL:F0:0F]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "0F"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_011_0",
+    "bank": 4,
+    "row": 11,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63975,
+    "file_offset": 80375,
+    "length": 7,
+    "raw_hex": "0F1063143AF010",
+    "raw_jp": "たちばな [CTRL:F0:10]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "10"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_012_0",
+    "bank": 4,
+    "row": 12,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63985,
+    "file_offset": 80385,
+    "length": 6,
+    "raw_hex": "F0113A1A2A0B",
+    "raw_jp": "[CTRL:F0:11] ひろし",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "11"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_013_0",
+    "bank": 4,
+    "row": 13,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 63994,
+    "file_offset": 80394,
+    "length": 6,
+    "raw_hex": "F0063A0B2D53",
+    "raw_jp": "[CTRL:F0:06] しんご",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "06"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_014_0",
+    "bank": 4,
+    "row": 14,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64003,
+    "file_offset": 80403,
+    "length": 6,
+    "raw_hex": "F00E3A1E0913",
+    "raw_jp": "[CTRL:F0:0E] まこと",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "0E"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_015_0",
+    "bank": 4,
+    "row": 15,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64012,
+    "file_offset": 80412,
+    "length": 6,
+    "raw_hex": "F0043A1E2228",
+    "raw_jp": "[CTRL:F0:04] まもる",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "04"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_016_0",
+    "bank": 4,
+    "row": 16,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64021,
+    "file_offset": 80421,
+    "length": 6,
+    "raw_hex": "F0133A1A0528",
+    "raw_jp": "[CTRL:F0:13] ひかる",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "13"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_017_0",
+    "bank": 4,
+    "row": 17,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64030,
+    "file_offset": 80430,
+    "length": 6,
+    "raw_hex": "F0053A273102",
+    "raw_jp": "[CTRL:F0:05] りょう",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "05"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_018_0",
+    "bank": 4,
+    "row": 18,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64039,
+    "file_offset": 80439,
+    "length": 6,
+    "raw_hex": "F0153A8F888B",
+    "raw_jp": "[CTRL:F0:15] タケシ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "15"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_019_0",
+    "bank": 4,
+    "row": 19,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64048,
+    "file_offset": 80448,
+    "length": 6,
+    "raw_hex": "F0123A1F1128",
+    "raw_jp": "[CTRL:F0:12] みつる",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "12"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_020_0",
+    "bank": 4,
+    "row": 20,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64057,
+    "file_offset": 80457,
+    "length": 6,
+    "raw_hex": "F0033A195521",
+    "raw_jp": "[CTRL:F0:03] はじめ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "03"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_021_0",
+    "bank": 4,
+    "row": 21,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64066,
+    "file_offset": 80466,
+    "length": 6,
+    "raw_hex": "F01B3A0B302D",
+    "raw_jp": "[CTRL:F0:1B] しゅん",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "1B"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_022_0",
+    "bank": 4,
+    "row": 22,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64075,
+    "file_offset": 80475,
+    "length": 6,
+    "raw_hex": "F0173A055606",
+    "raw_jp": "[CTRL:F0:17] かずき",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "17"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_023_0",
+    "bank": 4,
+    "row": 23,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64084,
+    "file_offset": 80484,
+    "length": 7,
+    "raw_hex": "F0023A122E6B01",
+    "raw_jp": "[CTRL:F0:02] てっぺい",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "02"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_024_0",
+    "bank": 4,
+    "row": 24,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64094,
+    "file_offset": 80494,
+    "length": 7,
+    "raw_hex": "F0073A24025802",
+    "raw_jp": "[CTRL:F0:07] ゆうぞう",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "07"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_025_0",
+    "bank": 4,
+    "row": 25,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64104,
+    "file_offset": 80504,
+    "length": 7,
+    "raw_hex": "F01A3A522D5802",
+    "raw_jp": "[CTRL:F0:1A] げんぞう",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "1A"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_026_0",
+    "bank": 4,
+    "row": 26,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64114,
+    "file_offset": 80514,
+    "length": 6,
+    "raw_hex": "F0193A55302D",
+    "raw_jp": "[CTRL:F0:19] じゅん",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "19"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_028_0",
+    "bank": 4,
+    "row": 28,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64124,
+    "file_offset": 80524,
+    "length": 9,
+    "raw_hex": "050F50273A20171E0A",
+    "raw_jp": "かたぎり むねまさ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_029_0",
+    "bank": 4,
+    "row": 29,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64136,
+    "file_offset": 80536,
+    "length": 6,
+    "raw_hex": "F05E3A0F1104",
+    "raw_jp": "[CTRL:F0:5E] たつお",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "5E"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_031_0",
+    "bank": 4,
+    "row": 31,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64146,
+    "file_offset": 80546,
+    "length": 8,
+    "raw_hex": "AAE6A8931D2D5302",
+    "raw_jp": "ロベルトほんごう",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_033_0",
+    "bank": 4,
+    "row": 33,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64158,
+    "file_offset": 80558,
+    "length": 7,
+    "raw_hex": "1405542B3AF05D",
+    "raw_jp": "なかざわ [CTRL:F0:5D]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "5D"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_034_0",
+    "bank": 4,
+    "row": 34,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64168,
+    "file_offset": 80568,
+    "length": 7,
+    "raw_hex": "0C5022133A071F",
+    "raw_jp": "すぎもと くみ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_035_0",
+    "bank": 4,
+    "row": 35,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64178,
+    "file_offset": 80578,
+    "length": 7,
+    "raw_hex": "0404633A232501",
+    "raw_jp": "おおば やよい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_036_0",
+    "bank": 4,
+    "row": 36,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64188,
+    "file_offset": 80588,
+    "length": 8,
+    "raw_hex": "1923052B3A005B1F",
+    "raw_jp": "はやかわ あづみ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_039_0",
+    "bank": 4,
+    "row": 39,
+    "segment": 0,
+    "column": 4,
+    "speed_flag": false,
+    "text_cpu_address": 64201,
+    "file_offset": 80601,
+    "length": 4,
+    "raw_hex": "F04FF067",
+    "raw_jp": "[CTRL:F0:4F][CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "4F"
+      },
+      {
+        "offset": 2,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_039_1",
+    "bank": 4,
+    "row": 39,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64207,
+    "file_offset": 80607,
+    "length": 11,
+    "raw_hex": "8548A83A9981AD913AF022",
+    "raw_jp": "カール ハインツ [CTRL:F0:22]",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F0",
+        "operands_hex": "22"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_040_0",
+    "bank": 4,
+    "row": 40,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64221,
+    "file_offset": 80621,
+    "length": 7,
+    "raw_hex": "9BA6AD913AF025",
+    "raw_jp": "フランツ [CTRL:F0:25]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "25"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_041_0",
+    "bank": 4,
+    "row": 41,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64231,
+    "file_offset": 80631,
+    "length": 9,
+    "raw_hex": "9EAD9BA948933AF024",
+    "raw_jp": "マンフレート [CTRL:F0:24]",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "F0",
+        "operands_hex": "24"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_042_0",
+    "bank": 4,
+    "row": 42,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64243,
+    "file_offset": 80643,
+    "length": 7,
+    "raw_hex": "9CA89EAD3AF023",
+    "raw_jp": "ヘルマン [CTRL:F0:23]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "23"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_043_0",
+    "bank": 4,
+    "row": 43,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64253,
+    "file_offset": 80653,
+    "length": 7,
+    "raw_hex": "DCB0488F48F026",
+    "raw_jp": "デューター[CTRL:F0:26]",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F0",
+        "operands_hex": "26"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_046_0",
+    "bank": 4,
+    "row": 46,
+    "segment": 0,
+    "column": 5,
+    "speed_flag": false,
+    "text_cpu_address": 64265,
+    "file_offset": 80665,
+    "length": 4,
+    "raw_hex": "F04EF067",
+    "raw_jp": "[CTRL:F0:4E][CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "4E"
+      },
+      {
+        "offset": 2,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_046_1",
+    "bank": 4,
+    "row": 46,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64271,
+    "file_offset": 80671,
+    "length": 8,
+    "raw_hex": "83A83A8BDD3AF020",
+    "raw_jp": "エル シド [CTRL:F0:20]",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F0",
+        "operands_hex": "20"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_047_0",
+    "bank": 4,
+    "row": 47,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64282,
+    "file_offset": 80682,
+    "length": 5,
+    "raw_hex": "A8813AF021",
+    "raw_jp": "ルイ [CTRL:F0:21]",
+    "controls": [
+      {
+        "offset": 3,
+        "opcode": "F0",
+        "operands_hex": "21"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_050_0",
+    "bank": 4,
+    "row": 50,
+    "segment": 0,
+    "column": 3,
+    "speed_flag": false,
+    "text_cpu_address": 64292,
+    "file_offset": 80692,
+    "length": 4,
+    "raw_hex": "F044F067",
+    "raw_jp": "[CTRL:F0:44][CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "44"
+      },
+      {
+        "offset": 2,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_050_1",
+    "bank": 4,
+    "row": 50,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64298,
+    "file_offset": 80698,
+    "length": 6,
+    "raw_hex": "9BB4AD3AF01C",
+    "raw_jp": "ファン [CTRL:F0:1C]",
+    "controls": [
+      {
+        "offset": 4,
+        "opcode": "F0",
+        "operands_hex": "1C"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_051_0",
+    "bank": 4,
+    "row": 51,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64307,
+    "file_offset": 80707,
+    "length": 6,
+    "raw_hex": "80A6AD3AF01D",
+    "raw_jp": "アラン [CTRL:F0:1D]",
+    "controls": [
+      {
+        "offset": 4,
+        "opcode": "F0",
+        "operands_hex": "1D"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_054_0",
+    "bank": 4,
+    "row": 54,
+    "segment": 0,
+    "column": 5,
+    "speed_flag": false,
+    "text_cpu_address": 64318,
+    "file_offset": 80718,
+    "length": 4,
+    "raw_hex": "F046F067",
+    "raw_jp": "[CTRL:F0:46][CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "46"
+      },
+      {
+        "offset": 2,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_054_1",
+    "bank": 4,
+    "row": 54,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64324,
+    "file_offset": 80724,
+    "length": 5,
+    "raw_hex": "D5983AF01F",
+    "raw_jp": "ジノ [CTRL:F0:1F]",
+    "controls": [
+      {
+        "offset": 3,
+        "opcode": "F0",
+        "operands_hex": "1F"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_057_0",
+    "bank": 4,
+    "row": 57,
+    "segment": 0,
+    "column": 4,
+    "speed_flag": false,
+    "text_cpu_address": 64334,
+    "file_offset": 80734,
+    "length": 4,
+    "raw_hex": "F045F067",
+    "raw_jp": "[CTRL:F0:45][CTRL:F0:67]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": "45"
+      },
+      {
+        "offset": 2,
+        "opcode": "F0",
+        "operands_hex": "67"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_057_1",
+    "bank": 4,
+    "row": 57,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64340,
+    "file_offset": 80740,
+    "length": 6,
+    "raw_hex": "A6A2AD3AF01E",
+    "raw_jp": "ラモン [CTRL:F0:1E]",
+    "controls": [
+      {
+        "offset": 4,
+        "opcode": "F0",
+        "operands_hex": "1E"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_065_0",
+    "bank": 4,
+    "row": 65,
+    "segment": 0,
+    "column": 14,
+    "speed_flag": false,
+    "text_cpu_address": 64356,
+    "file_offset": 80756,
+    "length": 4,
+    "raw_hex": "522D0A07",
+    "raw_jp": "げんさく",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_067_0",
+    "bank": 4,
+    "row": 67,
+    "segment": 0,
+    "column": 12,
+    "speed_flag": false,
+    "text_cpu_address": 64364,
+    "file_offset": 80764,
+    "length": 9,
+    "raw_hex": "0F05190B3A25020110",
+    "raw_jp": "たかはし よういち",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_075_0",
+    "bank": 4,
+    "row": 75,
+    "segment": 0,
+    "column": 14,
+    "speed_flag": false,
+    "text_cpu_address": 64383,
+    "file_offset": 80783,
+    "length": 4,
+    "raw_hex": "8C8FAE9B",
+    "raw_jp": "スタッフ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_079_0",
+    "bank": 4,
+    "row": 79,
+    "segment": 0,
+    "column": 3,
+    "speed_flag": false,
+    "text_cpu_address": 64393,
+    "file_offset": 80793,
+    "length": 10,
+    "raw_hex": "86AFA6878F48DCD481AD",
+    "raw_jp": "キャラクターデザイン",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_079_1",
+    "bank": 4,
+    "row": 79,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64405,
+    "file_offset": 80805,
+    "length": 5,
+    "raw_hex": "152B051E28",
+    "raw_jp": "にわかまる",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_080_0",
+    "bank": 4,
+    "row": 80,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64413,
+    "file_offset": 80813,
+    "length": 3,
+    "raw_hex": "0C0255",
+    "raw_jp": "すうじ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_081_0",
+    "bank": 4,
+    "row": 81,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64419,
+    "file_offset": 80819,
+    "length": 9,
+    "raw_hex": "231E0B1F563A000626",
+    "raw_jp": "やましみず あきら",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_082_0",
+    "bank": 4,
+    "row": 82,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64431,
+    "file_offset": 80831,
+    "length": 2,
+    "raw_hex": "021E",
+    "raw_jp": "うま",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_083_0",
+    "bank": 4,
+    "row": 83,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64436,
+    "file_offset": 80836,
+    "length": 4,
+    "raw_hex": "262D1E28",
+    "raw_jp": "らんまる",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_084_0",
+    "bank": 4,
+    "row": 84,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64443,
+    "file_offset": 80843,
+    "length": 3,
+    "raw_hex": "684809",
+    "raw_jp": "ぱーこ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_087_0",
+    "bank": 4,
+    "row": 87,
+    "segment": 0,
+    "column": 8,
+    "speed_flag": false,
+    "text_cpu_address": 64451,
+    "file_offset": 80851,
+    "length": 5,
+    "raw_hex": "EAA6AD9448",
+    "raw_jp": "プランナー",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_087_1",
+    "bank": 4,
+    "row": 87,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64458,
+    "file_offset": 80858,
+    "length": 7,
+    "raw_hex": "0005013A061117",
+    "raw_jp": "あかい きつね",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_088_0",
+    "bank": 4,
+    "row": 88,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64468,
+    "file_offset": 80868,
+    "length": 8,
+    "raw_hex": "9BB4818F4804131F",
+    "raw_jp": "ファイターおとみ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_089_0",
+    "bank": 4,
+    "row": 89,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64479,
+    "file_offset": 80879,
+    "length": 5,
+    "raw_hex": "152B051E28",
+    "raw_jp": "にわかまる",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_090_0",
+    "bank": 4,
+    "row": 90,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64487,
+    "file_offset": 80887,
+    "length": 2,
+    "raw_hex": "021E",
+    "raw_jp": "うま",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_093_0",
+    "bank": 4,
+    "row": 93,
+    "segment": 0,
+    "column": 7,
+    "speed_flag": false,
+    "text_cpu_address": 64494,
+    "file_offset": 80894,
+    "length": 6,
+    "raw_hex": "EAAAD1A69E48",
+    "raw_jp": "プログラマー",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_093_1",
+    "bank": 4,
+    "row": 93,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64502,
+    "file_offset": 80902,
+    "length": 4,
+    "raw_hex": "252E102D",
+    "raw_jp": "よっちん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_094_0",
+    "bank": 4,
+    "row": 94,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64509,
+    "file_offset": 80909,
+    "length": 4,
+    "raw_hex": "0301082D",
+    "raw_jp": "えいけん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_095_0",
+    "bank": 4,
+    "row": 95,
+    "segment": 0,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64516,
+    "file_offset": 80916,
+    "length": 3,
+    "raw_hex": "1E0B0F",
+    "raw_jp": "ました",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_098_0",
+    "bank": 4,
+    "row": 98,
+    "segment": 0,
+    "column": 9,
+    "speed_flag": false,
+    "text_cpu_address": 64524,
+    "file_offset": 80924,
+    "length": 4,
+    "raw_hex": "8A82ADDD",
+    "raw_jp": "サウンド",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "credits_098_1",
+    "bank": 4,
+    "row": 98,
+    "segment": 1,
+    "column": 16,
+    "speed_flag": false,
+    "text_cpu_address": 64530,
+    "file_offset": 80930,
+    "length": 6,
+    "raw_hex": "A280231E0A2D",
+    "raw_jp": "モアやまさん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

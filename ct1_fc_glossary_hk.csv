@@ -1,0 +1,51 @@
+﻿fc_kana_display,fc_kana_alt,jp_full_kana,zh_hk_full,zh_hk_short,team_or_role,category,hk_status,rom_verify_note
+つばさ,,おおぞら つばさ,戴志偉,戴志偉,南葛 / 全日本,player_jp,confirmed,勿譯大空翼
+みさき,,みさき たろう,麥泰來,泰來,全日本,player_jp,confirmed,勿譯岬太郎；短欄用泰來
+わかばやし,,わかばやし げんぞう,林源三,林源三,西德(漢堡) / 全日本,player_jp,confirmed,勿譯若林源三；確認ROM內濁音係獨立byte定組合tile
+いしざき,,いしざき りょう,梁仔,梁仔,南葛 / 全日本,player_jp,confirmed,勿譯石崎了
+もりさき,,もりさき ゆうぞう,森崎有三,森崎,南葛 / 全日本,player_jp,confirmed,沿用港譯姓氏；短欄用森崎
+いざわ,,いざわ まもる,井澤守,井澤,南葛 / 全日本,player_jp,confirmed,短欄用井澤
+きすぎ,,きすぎ てっぺい,來生哲兵,來生,南葛 / 全日本,player_jp,confirmed,短欄用來生
+たき,,たき はじめ,瀧一,瀧一,南葛 / 全日本,player_jp,confirmed,
+たかすぎ,,たかすぎ しんご,高杉真吾,高杉,南葛 / 全日本,player_jp,confirmed,短欄用高杉
+うらべ,,うらべ はんじ,浦邊反次,浦邊,大友 / 全日本,player_jp,confirmed,短欄用浦邊；待核實FC 1代實際出現隊伍
+きしだ,,きしだ たけし,岸田猛,岸田,大友 / 南葛,player_jp,confirmed,待核實FC 1代有否獨立收錄
+なかやま,,なかやま まさお,中山政男,中山,大友 / 南葛,player_jp,confirmed,待核實FC 1代有否獨立收錄
+にしお,,にしお こうじ,西尾浩司,西尾,大友 / 南葛,player_jp,confirmed,待核實FC 1代有否獨立收錄
+ひゅうが,ひゆうが,ひゅうが こじろう,小志強,小志強,東邦 / 全日本,player_jp,confirmed,勿譯日向小次郎；核實ROM細字「ゅ」定大字「ゆ」
+わかしまづ,わかしまず,わかしまづ けん,健威,健威,東邦 / 全日本,player_jp,confirmed,勿譯若島津健；核實ROM係「づ」定「ず」
+たけし,,さわだ たけし,澤田,德仔,東邦 / 全日本,player_jp,confirmed,用戶確認正式名澤田、暱稱德仔；本條對應たけし
+さわだ,,さわだ たけし,澤田,澤田,東邦 / 全日本,player_jp,confirmed,用戶確認正式名澤田；ROM名單顯示さわだ
+そりまち,,そりまち かずき,反町一樹,反町,東邦 / 全日本,player_jp,confirmed,短欄用反町
+みすぎ,,みすぎ じゅん,三杉淳,三杉,武藏 / 全日本,player_jp,confirmed,短欄用三杉
+まつやま,,まつやま ひかる,松山光,松山,富良野 / 全日本,player_jp,confirmed,短欄用松山
+おだ,,おだ かずまさ,小田和正,小田,富良野,player_jp,confirmed,短欄用小田
+にった,,にった しゅん,新田瞬,新田,大友 / 全日本,player_jp,confirmed,短欄用新田；核實細字「っ」編碼
+そうだ,,そうだ まこと,早田誠,早田,東一 / 全日本,player_jp,confirmed,短欄用早田
+じとう,,じとう ひろし,次藤洋,次藤,比良戶 / 全日本,player_jp,confirmed,短欄用次藤
+さの,,さの みつる,佐野滿,佐野,比良戶 / 全日本,player_jp,confirmed,短欄用佐野
+まさお,たちばな,たちばな まさお,立花政夫,立花政,花輪 / 全日本,player_jp,confirmed,比賽列表防與和夫撞名；核實ROM用「まさお」定姓氏
+かずお,たちばな,たちばな かずお,立花和夫,立花和,花輪 / 全日本,player_jp,confirmed,比賽列表防與政夫撞名；核實ROM用「かずお」定姓氏
+しゅないだー,しゆないだー|しゅないだ,かーる はいんつ しゅないだー,史奈達,史奈達,漢堡 / 西德,player_intl,confirmed,勿譯施奈德；核實ROM有無截斷或長音改寫
+みゅーらー,みゆーらー|みゅーら,でゅーたー みゅーらー,梅拿,梅拿,西德,player_intl,confirmed,勿譯穆勒/米勒；核實ROM細字及長音符
+かるつ,,へるまん かるつ,卡魯治,卡魯治,漢堡 / 西德,player_intl,confirmed,勿譯卡爾茨
+しぇすたー,しえすたー|しぇすた,ふらんつ しぇすたー,舒斯達,舒斯達,不來梅 / 西德,player_intl,confirmed,勿譯謝斯特；核實ROM細字「ぇ」及截斷
+まーがす,,まんふれっど まーがす,馬格斯,馬格斯,不來梅 / 西德,player_intl,confirmed,勿譯馬加斯
+かぺるまん,かぺる,かぺるまん,卡佩爾曼,卡佩爾曼,漢堡,player_intl,confirmed,用戶確認港譯；ROM拼寫仍須核對
+ぴえーる,ぴえる|ぴえー,える しど ぴえーる,比爾,比爾,法國,player_intl,confirmed,勿譯皮耶爾
+なぽれおん,なぽれお,るい なぽれおん,拿破崙,拿破崙,法國,player_intl,confirmed,核實ROM有否因字數限制截斷尾字「ん」
+ぼっし,,ぼっし,波斯,波斯,法國,player_intl,confirmed,用戶確認港譯；FC 1代實際出場仍待核實
+あもろ,,あもろ,阿莫羅,阿莫羅,法國,player_intl,confirmed,用戶確認港譯；法國GK；FC 1代實際名稱仍待核實
+へるなんです,へるなんで|へるなん,じーの へるなんです,希林狄,希林狄,意大利,player_intl,confirmed,勿譯赫爾南德茲；6字以上極易喺FC被截斷，務必核對ROM
+でぃあす,でいあす,ふぁん でぃあす,迪亞斯,迪亞斯,阿根廷,player_intl,confirmed,勿譯迪亞茲；核實細字「ぃ」編碼
+ぱすかる,,あらん ぱすかる,巴斯卡,巴斯卡,阿根廷,player_intl,confirmed,勿譯帕斯卡爾
+がるばん,,がるばん,加爾班,加爾班,阿根廷,player_intl,confirmed,用戶確認港譯；阿根廷後衛；FC 1代實際名稱仍待核實
+ろぶそん,,すてぃーぶ ろぶそん,羅拔臣,羅拔臣,英格蘭,player_intl,confirmed,用戶確認用羅拔臣
+びくとりの,びくとりーの|びくとり,らもん びくとりの,域多連奴,域多連奴,烏拉圭,player_intl,confirmed,用戶確認用域多連奴；ROM長音按實際字串保留
+ろべると,,ろべると ほんごう,羅拔圖,羅拔圖,教練 / 配角,staff,confirmed,勿譯羅伯特
+さなえ,,なかざわ さなえ,早苗,早苗,教練 / 配角,staff,confirmed,用戶確認さなえ用早苗；與あねご分開匹配
+あねご,,なかざわ さなえ,早苗,大姐妹,教練 / 配角,staff,confirmed,用戶確認あねご用大姐妹；與さなえ分開匹配
+みかみ,,みかみ たつお,見上,見上,教練 / 配角,staff,confirmed,
+かたぎり,,かたぎり むねまさ,片桐,片桐,教練 / 配角,staff,confirmed,
+きら,,きら こうぞう,吉良,吉良,教練 / 配角,staff,confirmed,
+きたづめ,,きたづめ まこと,北詰,北詰,教練 / 配角,staff,confirmed,核實ROM係「づ」定「ず」

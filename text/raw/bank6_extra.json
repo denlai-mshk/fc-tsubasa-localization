@@ -1,0 +1,2865 @@
+[
+  {
+    "id": "bank6_team_E1A2",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57762,
+    "file_offset": 106930,
+    "length": 9,
+    "raw_hex": "572D151D2D7DA4488C",
+    "raw_jp": "ぜんにほんJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1AC",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57772,
+    "file_offset": 106940,
+    "length": 10,
+    "raw_hex": "80A8D7AD90AD7DA4488C",
+    "raw_jp": "アルゼンチンJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1B7",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57783,
+    "file_offset": 106951,
+    "length": 9,
+    "raw_hex": "82A8D180817DA4488C",
+    "raw_jp": "ウルグアイJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1C1",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57793,
+    "file_offset": 106961,
+    "length": 8,
+    "raw_hex": "818FA7807DA4488C",
+    "raw_jp": "イタリアJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1CA",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57802,
+    "file_offset": 106970,
+    "length": 10,
+    "raw_hex": "81ADD1A6ADDD7DA4488C",
+    "raw_jp": "イングランドJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1D5",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57813,
+    "file_offset": 106981,
+    "length": 9,
+    "raw_hex": "9EA9488B807DA4488C",
+    "raw_jp": "マレーシアJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1DF",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57823,
+    "file_offset": 106991,
+    "length": 8,
+    "raw_hex": "E6A8D0487DA4488C",
+    "raw_jp": "ベルギーJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1E8",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57832,
+    "file_offset": 107000,
+    "length": 7,
+    "raw_hex": "8594D97DA4488C",
+    "raw_jp": "カナダJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1F0",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57840,
+    "file_offset": 107008,
+    "length": 9,
+    "raw_hex": "ECA893CFA87DA4488C",
+    "raw_jp": "ポルトガルJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E1FA",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57850,
+    "file_offset": 107018,
+    "length": 8,
+    "raw_hex": "8CEB81AD7DA4488C",
+    "raw_jp": "スペインJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E203",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57859,
+    "file_offset": 107027,
+    "length": 9,
+    "raw_hex": "EC48A6ADDD7DA4488C",
+    "raw_jp": "ポーランドJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E20D",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57869,
+    "file_offset": 107037,
+    "length": 8,
+    "raw_hex": "9BA6AD8C7DA4488C",
+    "raw_jp": "フランスJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E216",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57878,
+    "file_offset": 107046,
+    "length": 9,
+    "raw_hex": "958BDD81917DA4488C",
+    "raw_jp": "ニシドイツJユース",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_team_E220",
+    "section": "team",
+    "bank": 6,
+    "text_cpu_address": 57888,
+    "file_offset": 107056,
+    "length": 10,
+    "raw_hex": "13021D023A0902130265",
+    "raw_jp": "とうほう こうとうぶ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E276",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57974,
+    "file_offset": 107142,
+    "length": 2,
+    "raw_hex": "3CFC",
+    "raw_jp": "「[CTRL:FC]",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E279",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57977,
+    "file_offset": 107145,
+    "length": 2,
+    "raw_hex": "FD3D",
+    "raw_jp": "[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E27C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57980,
+    "file_offset": 107148,
+    "length": 1,
+    "raw_hex": "18",
+    "raw_jp": "の",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E27E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57982,
+    "file_offset": 107150,
+    "length": 1,
+    "raw_hex": "19",
+    "raw_jp": "は",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E280",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57984,
+    "file_offset": 107152,
+    "length": 1,
+    "raw_hex": "4F",
+    "raw_jp": "が",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E282",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57986,
+    "file_offset": 107154,
+    "length": 1,
+    "raw_hex": "13",
+    "raw_jp": "と",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E284",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57988,
+    "file_offset": 107156,
+    "length": 1,
+    "raw_hex": "3A",
+    "raw_jp": " ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E286",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57990,
+    "file_offset": 107158,
+    "length": 1,
+    "raw_hex": "36",
+    "raw_jp": "！",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E288",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57992,
+    "file_offset": 107160,
+    "length": 1,
+    "raw_hex": "FC",
+    "raw_jp": "[CTRL:FC]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E28A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57994,
+    "file_offset": 107162,
+    "length": 1,
+    "raw_hex": "FD",
+    "raw_jp": "[CTRL:FD]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E28C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57996,
+    "file_offset": 107164,
+    "length": 1,
+    "raw_hex": "FA",
+    "raw_jp": "[CTRL:FA]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FA",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E28E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 57998,
+    "file_offset": 107166,
+    "length": 1,
+    "raw_hex": "FB",
+    "raw_jp": "[CTRL:FB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E290",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58000,
+    "file_offset": 107168,
+    "length": 12,
+    "raw_hex": "012E0615110619140C58FD3D",
+    "raw_jp": "いっきにつきはなすぞ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E29D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58013,
+    "file_offset": 107181,
+    "length": 8,
+    "raw_hex": "3CFC24592D0C2814",
+    "raw_jp": "「[CTRL:FC]ゆだんするな",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2A6",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58022,
+    "file_offset": 107190,
+    "length": 12,
+    "raw_hex": "062C1A060B2112010902FD3D",
+    "raw_jp": "きをひきしめていこう[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2B3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58035,
+    "file_offset": 107203,
+    "length": 3,
+    "raw_hex": "1F2D14",
+    "raw_jp": "みんな",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2B7",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58039,
+    "file_offset": 107207,
+    "length": 11,
+    "raw_hex": "3AA748DD0B122805262E12",
+    "raw_jp": " リードしてるからって",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2C3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58051,
+    "file_offset": 107219,
+    "length": 15,
+    "raw_hex": "01010615142E12011219592159FD3D",
+    "raw_jp": "いいきになっていてはだめだ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 13,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2D3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58067,
+    "file_offset": 107235,
+    "length": 4,
+    "raw_hex": "0B310265",
+    "raw_jp": "しょうぶ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2D8",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58072,
+    "file_offset": 107240,
+    "length": 5,
+    "raw_hex": "3CFC250B36",
+    "raw_jp": "「[CTRL:FC]よし！",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2DE",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58078,
+    "file_offset": 107246,
+    "length": 5,
+    "raw_hex": "181005265C",
+    "raw_jp": "のちからで",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2E4",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58084,
+    "file_offset": 107252,
+    "length": 12,
+    "raw_hex": "7A412C140B1352250236FD3D",
+    "raw_jp": "V3をなしとげよう！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2F1",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58097,
+    "file_offset": 107265,
+    "length": 4,
+    "raw_hex": "0902192D",
+    "raw_jp": "こうはん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2F6",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58102,
+    "file_offset": 107270,
+    "length": 3,
+    "raw_hex": "11505C",
+    "raw_jp": "つぎで",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E2FA",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58106,
+    "file_offset": 107274,
+    "length": 7,
+    "raw_hex": "032D1031020D2D",
+    "raw_jp": "えんちょうせん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E302",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58114,
+    "file_offset": 107282,
+    "length": 5,
+    "raw_hex": "8AAE854819",
+    "raw_jp": "サッカーは",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E308",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58120,
+    "file_offset": 107288,
+    "length": 4,
+    "raw_hex": "04290F10",
+    "raw_jp": "おれたち",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E30D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58125,
+    "file_offset": 107293,
+    "length": 8,
+    "raw_hex": "2421142D5936FD3D",
+    "raw_jp": "ゆめなんだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E316",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58134,
+    "file_offset": 107302,
+    "length": 5,
+    "raw_hex": "04290F1018",
+    "raw_jp": "おれたちの",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E31C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58140,
+    "file_offset": 107308,
+    "length": 2,
+    "raw_hex": "F618",
+    "raw_jp": "[CTRL:F6]の",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F6",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E31F",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58143,
+    "file_offset": 107311,
+    "length": 12,
+    "raw_hex": "3CFC1F2D1434041105290A1E",
+    "raw_jp": "「[CTRL:FC]みんな、おつかれさま",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E32C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58156,
+    "file_offset": 107324,
+    "length": 9,
+    "raw_hex": "224F2D632E1217FD3D",
+    "raw_jp": "もがんばってね[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E336",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58166,
+    "file_offset": 107334,
+    "length": 6,
+    "raw_hex": "22071A310219",
+    "raw_jp": "もくひょうは",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E33D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58173,
+    "file_offset": 107341,
+    "length": 8,
+    "raw_hex": "3CFC090209020D01",
+    "raw_jp": "「[CTRL:FC]こうこうせい",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E346",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58182,
+    "file_offset": 107350,
+    "length": 4,
+    "raw_hex": "00011215",
+    "raw_jp": "あいてに",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E34B",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58187,
+    "file_offset": 107355,
+    "length": 12,
+    "raw_hex": "09091E5C232928131914FD3D",
+    "raw_jp": "ここまでやれるとはな[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E358",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58200,
+    "file_offset": 107368,
+    "length": 7,
+    "raw_hex": "3CFCFA3B150128",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:3B]にいる",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "3B"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E360",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58208,
+    "file_offset": 107376,
+    "length": 5,
+    "raw_hex": "180F211522",
+    "raw_jp": "のためにも",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E366",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58214,
+    "file_offset": 107382,
+    "length": 12,
+    "raw_hex": "09180B00013405115836FD3D",
+    "raw_jp": "このしあい、かつぞ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E373",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58227,
+    "file_offset": 107395,
+    "length": 7,
+    "raw_hex": "AB48A8DD85AEEA",
+    "raw_jp": "ワールドカップ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E37B",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58235,
+    "file_offset": 107403,
+    "length": 6,
+    "raw_hex": "3CFC070E2E36",
+    "raw_jp": "「[CTRL:FC]くそっ！",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E382",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58242,
+    "file_offset": 107410,
+    "length": 7,
+    "raw_hex": "092D1413092A5C",
+    "raw_jp": "こんなところで",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E38A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58250,
+    "file_offset": 107418,
+    "length": 8,
+    "raw_hex": "1E08120F1E280536",
+    "raw_jp": "まけてたまるか！",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E393",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58259,
+    "file_offset": 107427,
+    "length": 6,
+    "raw_hex": "0E095A05262C",
+    "raw_jp": "そこぢからを",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E39A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58266,
+    "file_offset": 107434,
+    "length": 10,
+    "raw_hex": "1F0D1223282D5936FD3D",
+    "raw_jp": "みせてやるんだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 8,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3A5",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58277,
+    "file_offset": 107445,
+    "length": 12,
+    "raw_hex": "1E591E080F2B08552F140136",
+    "raw_jp": "まだまけたわけじゃない！",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3B2",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58290,
+    "file_offset": 107458,
+    "length": 12,
+    "raw_hex": "3CFC1326290F26132705030C",
+    "raw_jp": "「[CTRL:FC]とられたらとりかえす",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3BF",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58303,
+    "file_offset": 107471,
+    "length": 16,
+    "raw_hex": "0E294F8AAE854818061D2D142D59FD3D",
+    "raw_jp": "それがサッカーのきほんなんだ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 14,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3D0",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58320,
+    "file_offset": 107488,
+    "length": 18,
+    "raw_hex": "3CFCFA4313F93B082E102F072C1108281E5C",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:43]と[CTRL:F9:3B]けっちゃくをつけるまで",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "43"
+      },
+      {
+        "offset": 5,
+        "opcode": "F9",
+        "operands_hex": "3B"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3E3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58339,
+    "file_offset": 107507,
+    "length": 11,
+    "raw_hex": "1E08262914012D5936FD3D",
+    "raw_jp": "まけられないんだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3EF",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58351,
+    "file_offset": 107519,
+    "length": 11,
+    "raw_hex": "3CFC0D0501180631025302",
+    "raw_jp": "「[CTRL:FC]せかいのきょうごう",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E3FB",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58363,
+    "file_offset": 107531,
+    "length": 7,
+    "raw_hex": "00062621281436",
+    "raw_jp": "あきらめるな！",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E403",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58371,
+    "file_offset": 107539,
+    "length": 14,
+    "raw_hex": "0B0001193A042B2E12140136FD3D",
+    "raw_jp": "しあいは おわってない！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 12,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E412",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58386,
+    "file_offset": 107554,
+    "length": 8,
+    "raw_hex": "1909290526142D59",
+    "raw_jp": "はこれからなんだ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E41B",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58395,
+    "file_offset": 107563,
+    "length": 5,
+    "raw_hex": "24020B3102",
+    "raw_jp": "ゆうしょう",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E421",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58401,
+    "file_offset": 107569,
+    "length": 3,
+    "raw_hex": "0D0501",
+    "raw_jp": "せかい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E425",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58405,
+    "file_offset": 107573,
+    "length": 4,
+    "raw_hex": "5936FD3D",
+    "raw_jp": "だ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 2,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E42A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58410,
+    "file_offset": 107578,
+    "length": 24,
+    "raw_hex": "3CFC1C2E3A09180B000134F9372202010F5906595736FD3D",
+    "raw_jp": "「[CTRL:FC]へっ このしあい、[CTRL:F9:37]もういただきだぜ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 22,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E443",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58435,
+    "file_offset": 107603,
+    "length": 39,
+    "raw_hex": "3CFC002D0B2D0C2818193A19230157F933042918859F8EA78BB0489319F934151E01632536FD3D",
+    "raw_jp": "「[CTRL:FC]あんしんするのは はやいぜ[CTRL:F9:33]おれのカミソリシュートは[CTRL:F9:34]にまいばよ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 15,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 29,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 37,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E46B",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58475,
+    "file_offset": 107643,
+    "length": 8,
+    "raw_hex": "F6213A1F122A2536",
+    "raw_jp": "[CTRL:F6]め みてろよ！",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F6",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E474",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58484,
+    "file_offset": 107652,
+    "length": 4,
+    "raw_hex": "0B050B34",
+    "raw_jp": "しかし、",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E479",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58489,
+    "file_offset": 107657,
+    "length": 5,
+    "raw_hex": "8C8581A6E5",
+    "raw_jp": "スカイラブ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E47F",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58495,
+    "file_offset": 107663,
+    "length": 6,
+    "raw_hex": "99A78848AD19",
+    "raw_jp": "ハリケーンは",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E486",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58502,
+    "file_offset": 107670,
+    "length": 7,
+    "raw_hex": "2012065957FD3D",
+    "raw_jp": "むてきだぜ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E48E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58510,
+    "file_offset": 107678,
+    "length": 4,
+    "raw_hex": "18650619",
+    "raw_jp": "のぶきは",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E493",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58515,
+    "file_offset": 107683,
+    "length": 9,
+    "raw_hex": "5908552F140157FD3D",
+    "raw_jp": "だけじゃないぜ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E49D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58525,
+    "file_offset": 107693,
+    "length": 21,
+    "raw_hex": "3CFC1B2E3AF622F9380F010B0F091314018F81FD3D",
+    "raw_jp": "「[CTRL:FC]ふっ [CTRL:F6]も[CTRL:F9:38]たいしたことないタイ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 5,
+        "opcode": "F6",
+        "operands_hex": ""
+      },
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 19,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E4B3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58547,
+    "file_offset": 107715,
+    "length": 20,
+    "raw_hex": "3CFC5D29340E2A0E2A3A1D2D062C590C8F81FD3D",
+    "raw_jp": "「[CTRL:FC]どれ、そろそろ ほんきをだすタイ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 18,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E4C8",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58568,
+    "file_offset": 107736,
+    "length": 35,
+    "raw_hex": "3CFC1B2E3A2319270929512601F93519530F034F1401133A04220B2A0714018F81FD3D",
+    "raw_jp": "「[CTRL:FC]ふっ やはりこれぐらい[CTRL:F9:35]はごたえがないと おもしろくないタイ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 13,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 33,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E4EC",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58604,
+    "file_offset": 107772,
+    "length": 34,
+    "raw_hex": "3CFC250B3409181E1EF62CF9340F040B34082E0B31025CF936FA432C0F040C36FD3D",
+    "raw_jp": "「[CTRL:FC]よし、このまま[CTRL:F6]を[CTRL:F9:34]たおし、けっしょうで[CTRL:F9:36][CTRL:FA:43]をたおす！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 9,
+        "opcode": "F6",
+        "operands_hex": ""
+      },
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 23,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 25,
+        "opcode": "FA",
+        "operands_hex": "43"
+      },
+      {
+        "offset": 32,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E50F",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58639,
+    "file_offset": 107807,
+    "length": 29,
+    "raw_hex": "3CFC0A0C4F591434F6F936594F349048A0AB48875C191E08140157FD3D",
+    "raw_jp": "「[CTRL:FC]さすがだな、[CTRL:F6][CTRL:F9:36]だが、チームワークではまけないぜ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 8,
+        "opcode": "F6",
+        "operands_hex": ""
+      },
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 27,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E52D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58669,
+    "file_offset": 107837,
+    "length": 15,
+    "raw_hex": "3CFC0429191E082D5836FA0136FD3D",
+    "raw_jp": "「[CTRL:FC]おれはまけんぞ！[CTRL:FA:01]！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 10,
+        "opcode": "FA",
+        "operands_hex": "01"
+      },
+      {
+        "offset": 13,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E53D",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58685,
+    "file_offset": 107853,
+    "length": 27,
+    "raw_hex": "3CFCFA013425020B2F0B140157F935041E032C3A651018210CFD3D",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:01]、ようしゃしないぜ[CTRL:F9:35]おまえを ぶちのめす[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "01"
+      },
+      {
+        "offset": 13,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 25,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E559",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58713,
+    "file_offset": 107881,
+    "length": 8,
+    "raw_hex": "3CFC1E0814015736",
+    "raw_jp": "「[CTRL:FC]まけないぜ！",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E562",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58722,
+    "file_offset": 107890,
+    "length": 5,
+    "raw_hex": "3CFC042918",
+    "raw_jp": "「[CTRL:FC]おれの",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E568",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58728,
+    "file_offset": 107896,
+    "length": 8,
+    "raw_hex": "092905265936FD3D",
+    "raw_jp": "これからだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E571",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58737,
+    "file_offset": 107905,
+    "length": 17,
+    "raw_hex": "1E0814018AAE854859F9370D212836FD3D",
+    "raw_jp": "まけないサッカーだ[CTRL:F9:37]せめる！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 15,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E583",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58755,
+    "file_offset": 107923,
+    "length": 10,
+    "raw_hex": "3ACFAE915C010902FD3D",
+    "raw_jp": " ガッツでいこう[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 8,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E58E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58766,
+    "file_offset": 107934,
+    "length": 23,
+    "raw_hex": "3CFC2406511518092D553102F9361F0D1223285736FD3D",
+    "raw_jp": "「[CTRL:FC]ゆきぐにのこんじょう[CTRL:F9:36]みせてやるぜ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 12,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 21,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5A6",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58790,
+    "file_offset": 107958,
+    "length": 12,
+    "raw_hex": "3CFC1B2D3A00183F3E632D22",
+    "raw_jp": "「[CTRL:FC]ふん あの10ばんも",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5B3",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58803,
+    "file_offset": 107971,
+    "length": 8,
+    "raw_hex": "122D0A01FA1C0A1E",
+    "raw_jp": "てんさい[CTRL:FA:1C]さま",
+    "controls": [
+      {
+        "offset": 4,
+        "opcode": "FA",
+        "operands_hex": "1C"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5BC",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58812,
+    "file_offset": 107980,
+    "length": 11,
+    "raw_hex": "12065C1914052E0F14FD3D",
+    "raw_jp": "てきではなかったな[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5C8",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58824,
+    "file_offset": 107992,
+    "length": 22,
+    "raw_hex": "1E08282B0814012D59F937062607150109025736FD3D",
+    "raw_jp": "まけるわけないんだ[CTRL:F9:37]きらくにいこうぜ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 20,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5DF",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58847,
+    "file_offset": 108015,
+    "length": 12,
+    "raw_hex": "3CFC091884A94F0128055027",
+    "raw_jp": "「[CTRL:FC]このオレがいるかぎり",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5EC",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58860,
+    "file_offset": 108028,
+    "length": 4,
+    "raw_hex": "D5AFECAD",
+    "raw_jp": "ジャポン",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5F1",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58865,
+    "file_offset": 108033,
+    "length": 5,
+    "raw_hex": "18D348A819",
+    "raw_jp": "のゴールは",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E5F7",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58871,
+    "file_offset": 108039,
+    "length": 8,
+    "raw_hex": "24280A140136FD3D",
+    "raw_jp": "ゆるさない！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E600",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58880,
+    "file_offset": 108048,
+    "length": 13,
+    "raw_hex": "2B2926FA464F0621282D59FD3D",
+    "raw_jp": "われら[CTRL:FA:46]がきめるんだ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 3,
+        "opcode": "FA",
+        "operands_hex": "46"
+      },
+      {
+        "offset": 11,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E60E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58894,
+    "file_offset": 108062,
+    "length": 31,
+    "raw_hex": "3CFCE8489BB287938648E8481814150508F931092901553102181307122D19",
+    "raw_jp": "「[CTRL:FC]パーフェクトキーパーのなにかけ[CTRL:F9:31]これいじょうのとくてんは",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 17,
+        "opcode": "F9",
+        "operands_hex": "31"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E62E",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58926,
+    "file_offset": 108094,
+    "length": 22,
+    "raw_hex": "3CFC5C1209013AFA98F938D1A682ADDD5C0018130618",
+    "raw_jp": "「[CTRL:FC]でてこい [CTRL:FA:98][CTRL:F9:38]グラウンドであのときの",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 7,
+        "opcode": "FA",
+        "operands_hex": "98"
+      },
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "38"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E645",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58949,
+    "file_offset": 108117,
+    "length": 15,
+    "raw_hex": "3CFC4F2E0B3007150A2D055C061401",
+    "raw_jp": "「[CTRL:FC]がっしゅくにさんかできない",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E655",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58965,
+    "file_offset": 108133,
+    "length": 13,
+    "raw_hex": "082E102F072C1108122328FD3D",
+    "raw_jp": "けっちゃくをつけてやる[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E663",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 58979,
+    "file_offset": 108147,
+    "length": 31,
+    "raw_hex": "3CFC2B2926FA4E4FF938001824020B310285AEEA2CF93512150C282D59FD3D",
+    "raw_jp": "「[CTRL:FC]われら[CTRL:FA:4E]が[CTRL:F9:38]あのゆうしょうカップを[CTRL:F9:35]てにするんだ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 5,
+        "opcode": "FA",
+        "operands_hex": "4E"
+      },
+      {
+        "offset": 8,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 21,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 29,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E683",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59011,
+    "file_offset": 108179,
+    "length": 6,
+    "raw_hex": "3CFC23281434",
+    "raw_jp": "「[CTRL:FC]やるな、",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E68A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59018,
+    "file_offset": 108186,
+    "length": 5,
+    "raw_hex": "082E0B3102",
+    "raw_jp": "けっしょう",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E690",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59024,
+    "file_offset": 108192,
+    "length": 9,
+    "raw_hex": "051302340513025734",
+    "raw_jp": "かとう、かとうぜ、",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E69A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59034,
+    "file_offset": 108202,
+    "length": 35,
+    "raw_hex": "3CFC0D050194ADE3483F185419F934FA4F183A0E0B120918F93484A91822185936FD3D",
+    "raw_jp": "「[CTRL:FC]せかいナンバー1のざは[CTRL:F9:34][CTRL:FA:4F]の そしてこの[CTRL:F9:34]オレのものだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 13,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 15,
+        "opcode": "FA",
+        "operands_hex": "4F"
+      },
+      {
+        "offset": 24,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 33,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E6BE",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59070,
+    "file_offset": 108238,
+    "length": 35,
+    "raw_hex": "3CFC142D123A17632759F93809294FA39E93D99E8B8113F9350102231114180539FD3D",
+    "raw_jp": "「[CTRL:FC]なんて ねばりだ[CTRL:F9:38]これがヤマトダマシイと[CTRL:F9:35]いうやつなのか…[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 10,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 23,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 33,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E6E2",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59106,
+    "file_offset": 108274,
+    "length": 10,
+    "raw_hex": "3CFCFA4F19FABB145D15",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:4F]は[CTRL:FA:BB]などに",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "4F"
+      },
+      {
+        "offset": 5,
+        "opcode": "FA",
+        "operands_hex": "BB"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E6ED",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59117,
+    "file_offset": 108285,
+    "length": 11,
+    "raw_hex": "1E08282B08150105140139",
+    "raw_jp": "まけるわけにいかない…",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E6F9",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59129,
+    "file_offset": 108297,
+    "length": 16,
+    "raw_hex": "0514265624020B31020C282D5936FD3D",
+    "raw_jp": "かならずゆうしょうするんだ！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 14,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E70A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59146,
+    "file_offset": 108314,
+    "length": 30,
+    "raw_hex": "3CFCFA98130102231122F9380F010B0F23115C19140114F9359BAE39FD3D",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:98]というやつも[CTRL:F9:38]たいしたやつではないな[CTRL:F9:35]フッ…[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "98"
+      },
+      {
+        "offset": 10,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 23,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 28,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E729",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59177,
+    "file_offset": 108345,
+    "length": 8,
+    "raw_hex": "4F2D632E1217FD3D",
+    "raw_jp": "がんばってね[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E732",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59186,
+    "file_offset": 108354,
+    "length": 25,
+    "raw_hex": "002A0222184F3400183F3E632D15F93205121401180539FD3D",
+    "raw_jp": "あろうものが、あの10ばんに[CTRL:F9:32]かてないのか…[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 14,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 23,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E74C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59212,
+    "file_offset": 108380,
+    "length": 23,
+    "raw_hex": "3CFC9AAFAE9D4836F93A232E0F5736E681E4483636FD3D",
+    "raw_jp": "「[CTRL:FC]ヒャッホー！[CTRL:F9:3A]やったぜ！ベイビー！！[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 8,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 21,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E764",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59236,
+    "file_offset": 108404,
+    "length": 7,
+    "raw_hex": "3CFCFA01072D3A",
+    "raw_jp": "「[CTRL:FC][CTRL:FA:01]くん ",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "FA",
+        "operands_hex": "01"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E76C",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59244,
+    "file_offset": 108412,
+    "length": 13,
+    "raw_hex": "063102183A8C8980A1A225FD3D",
+    "raw_jp": "きょうの スコアメモよ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E77A",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59258,
+    "file_offset": 108426,
+    "length": 10,
+    "raw_hex": "3CFC0A0C4F591434FA98",
+    "raw_jp": "「[CTRL:FC]さすがだな、[CTRL:FA:98]",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 8,
+        "opcode": "FA",
+        "operands_hex": "98"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_halftime_E785",
+    "section": "halftime",
+    "bank": 6,
+    "text_cpu_address": 59269,
+    "file_offset": 108437,
+    "length": 40,
+    "raw_hex": "FB193A130715F93521592E0F0D2D0B3018F9370114019048A0594FF93824592D19062D221159FD58",
+    "raw_jp": "[CTRL:FB]は とくに[CTRL:F9:35]めだったせんしゅの[CTRL:F9:37]いないチームだが[CTRL:F9:38]ゆだんはきんもつだ[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 17,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 27,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 38,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_E7DC",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 59356,
+    "file_offset": 108524,
+    "length": 58,
+    "raw_hex": "FC7275153AFA1A2C072B0328F9320B000115225C563415071E295110F9322C012E0F1822349048A015060001F9322C0129280F21592E0F2DFD59",
+    "raw_jp": "[CTRL:FC]GKに [CTRL:FA:1A]をくわえる[CTRL:F9:32]しあいにもでず、にくまれぐち[CTRL:F9:32]をいったのも、チームにきあい[CTRL:F9:32]をいれるためだったん[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 5,
+        "opcode": "FA",
+        "operands_hex": "1A"
+      },
+      {
+        "offset": 12,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 28,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 44,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 56,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_E817",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 59415,
+    "file_offset": 108583,
+    "length": 30,
+    "raw_hex": "3CFC041E0326360E2D140913552FF93424020B3102145D5C06140158FD3D",
+    "raw_jp": "「[CTRL:FC]おまえら！そんなことじゃ[CTRL:F9:34]ゆうしょうなどできないぞ[CTRL:FD]」",
+    "controls": [
+      {
+        "offset": 1,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 14,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 28,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_ED09",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60681,
+    "file_offset": 109849,
+    "length": 44,
+    "raw_hex": "09189048A019F93A09552D09552D18DDA7E5A84FF934021E010F213A09552D5015F9350F2528212D4F00FD28",
+    "raw_jp": "このチームは[CTRL:F9:3A]こじんこじんのドリブルが[CTRL:F9:34]うまいため こじんぎに[CTRL:F9:35]たよるめんがあ[CTRL:FD]る",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 20,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 33,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 42,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_ED36",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60726,
+    "file_offset": 109894,
+    "length": 14,
+    "raw_hex": "FC0507559E48872C04090F28FD14",
+    "raw_jp": "[CTRL:FC]かくじマークをおこたる[CTRL:FD]な",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 12,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_ED7F",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60799,
+    "file_offset": 109967,
+    "length": 48,
+    "raw_hex": "09189048A019F93A808FA7220E090E095CF9378BB0489327310722011E1A131159F9324F3424592D0B1219592159FD58",
+    "raw_jp": "このチームは[CTRL:F9:3A]アタリもそこそこで[CTRL:F9:37]シュートりょくもいまひとつだ[CTRL:F9:32]が、ゆだんしてはだめだ[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 17,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 33,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 46,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EDFE",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60926,
+    "file_offset": 110094,
+    "length": 39,
+    "raw_hex": "09189048A019F93AD348A81E03052618F9388582AD8F48808FAE872CF936130701130B1201FD28",
+    "raw_jp": "このチームは[CTRL:F9:3A]ゴールまえからの[CTRL:F9:38]カウンターアタックを[CTRL:F9:36]とくいとしてい[CTRL:FD]る",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 16,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 28,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 37,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE26",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60966,
+    "file_offset": 110134,
+    "length": 19,
+    "raw_hex": "FCAAADD1E88C2CF93A13040B121901052DFD58",
+    "raw_jp": "[CTRL:FC]ロングパスを[CTRL:F9:3A]とおしてはいかん[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 17,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE3A",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60986,
+    "file_offset": 110154,
+    "length": 10,
+    "raw_hex": "59291319140B1E0C0537",
+    "raw_jp": "だれとはなしますか？",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE45",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 60997,
+    "file_offset": 110165,
+    "length": 7,
+    "raw_hex": "483A3A3A3A3A48",
+    "raw_jp": "ー     ー",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE4D",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61005,
+    "file_offset": 110173,
+    "length": 9,
+    "raw_hex": "A9E3485C3A03262D5C",
+    "raw_jp": "レバーで えらんで",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE57",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61015,
+    "file_offset": 110183,
+    "length": 9,
+    "raw_hex": "6DE78FAD5C3A19140C",
+    "raw_jp": "Aボタンで はなす",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE61",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61025,
+    "file_offset": 110193,
+    "length": 26,
+    "raw_hex": "59013F4405013A572D09071030024F070D018AAE85480F010501",
+    "raw_jp": "だい16かい ぜんこくちゅうがくせいサッカーたいかい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE7C",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61052,
+    "file_offset": 110220,
+    "length": 24,
+    "raw_hex": "3A3A59013F05013A9BA6AD8C09070A017DA4488C0F010501",
+    "raw_jp": "  だい1かい フランスこくさいJユースたいかい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE95",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61077,
+    "file_offset": 110245,
+    "length": 8,
+    "raw_hex": "59013A3F3A0B0001",
+    "raw_jp": "だい 1 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EE9E",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61086,
+    "file_offset": 110254,
+    "length": 8,
+    "raw_hex": "59013A403A0B0001",
+    "raw_jp": "だい 2 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEA7",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61095,
+    "file_offset": 110263,
+    "length": 8,
+    "raw_hex": "59013A413A0B0001",
+    "raw_jp": "だい 3 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEB0",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61104,
+    "file_offset": 110272,
+    "length": 8,
+    "raw_hex": "59013A423A0B0001",
+    "raw_jp": "だい 4 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEB9",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61113,
+    "file_offset": 110281,
+    "length": 8,
+    "raw_hex": "59013A433A0B0001",
+    "raw_jp": "だい 5 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEC2",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61122,
+    "file_offset": 110290,
+    "length": 8,
+    "raw_hex": "59013A443A0B0001",
+    "raw_jp": "だい 6 しあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EECB",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61131,
+    "file_offset": 110299,
+    "length": 8,
+    "raw_hex": "55302D082E0B3102",
+    "raw_jp": "じゅんけっしょう",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EED4",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61140,
+    "file_offset": 110308,
+    "length": 8,
+    "raw_hex": "082E0B31023A0D2D",
+    "raw_jp": "けっしょう せん",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEDD",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61149,
+    "file_offset": 110317,
+    "length": 8,
+    "raw_hex": "292D0B3002550001",
+    "raw_jp": "れんしゅうじあい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EEE6",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61158,
+    "file_offset": 110326,
+    "length": 7,
+    "raw_hex": "3A3A3A3A3A3A3A",
+    "raw_jp": "       ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF01",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61185,
+    "file_offset": 110353,
+    "length": 6,
+    "raw_hex": "A748D11A3102",
+    "raw_jp": "リーグひょう",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF16",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61206,
+    "file_offset": 110374,
+    "length": 7,
+    "raw_hex": "4A4A4A4A4A4A4A",
+    "raw_jp": "───────",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF1E",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61214,
+    "file_offset": 110382,
+    "length": 15,
+    "raw_hex": "A1ADE34890B2ADD52C3A0B1E0C0537",
+    "raw_jp": "メンバーチェンジを しますか？",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF2E",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61230,
+    "file_offset": 110398,
+    "length": 3,
+    "raw_hex": "3A1901",
+    "raw_jp": " はい",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF32",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61234,
+    "file_offset": 110402,
+    "length": 3,
+    "raw_hex": "010103",
+    "raw_jp": "いいえ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF36",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61238,
+    "file_offset": 110406,
+    "length": 11,
+    "raw_hex": "250D2D2C393A1102050B0F",
+    "raw_jp": "よせんを… つうかした",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "bank6_extra_EF42",
+    "section": "extra",
+    "bank": 6,
+    "text_cpu_address": 61250,
+    "file_offset": 110418,
+    "length": 9,
+    "raw_hex": "250D2D2C393A04100F",
+    "raw_jp": "よせんを… おちた",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

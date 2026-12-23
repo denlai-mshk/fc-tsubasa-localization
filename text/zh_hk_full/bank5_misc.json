@@ -1,0 +1,27 @@
+[
+  {
+    "id": "enemy_turn",
+    "raw_jp": "てきの  ばん",
+    "zh_hk": "對手回合"
+  },
+  {
+    "id": "miss_kick",
+    "raw_jp": "「おっと！ これは ミスキックだ！」",
+    "zh_hk": "「哎呀！呢腳踢歪咗！」"
+  },
+  {
+    "id": "pk_select_prompt",
+    "raw_jp": "PKせんのメンバーをえらんでください",
+    "zh_hk": "請揀互射十二碼嘅球員"
+  },
+  {
+    "id": "pk_select_shoot",
+    "raw_jp": "シュート",
+    "zh_hk": "射門"
+  },
+  {
+    "id": "pk_select_header",
+    "raw_jp": "PKせんのメンバー",
+    "zh_hk": "互射十二碼名單"
+  }
+]

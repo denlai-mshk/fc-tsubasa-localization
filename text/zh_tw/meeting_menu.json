@@ -1,0 +1,18 @@
+[
+  {
+    "id": "meeting_info",
+    "zh_hk": "情報"
+  },
+  {
+    "id": "meeting_score_memo",
+    "zh_hk": "紀錄"
+  },
+  {
+    "id": "meeting_starting_lineup",
+    "zh_hk": "先發"
+  },
+  {
+    "id": "meeting_kickoff",
+    "zh_hk": "開賽"
+  }
+]

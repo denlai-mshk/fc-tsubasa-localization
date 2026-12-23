@@ -1,0 +1,1214 @@
+[
+  {
+    "id": "match_overlay_00",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63656,
+    "descriptor_cpu_address": 63748,
+    "descriptor_prefix": 17,
+    "text_cpu_address": 63749,
+    "file_offset": 47381,
+    "length": 2,
+    "raw_hex": "FFF0",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F0]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F0",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_01",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63658,
+    "descriptor_cpu_address": 63753,
+    "descriptor_prefix": 17,
+    "text_cpu_address": 63754,
+    "file_offset": 47386,
+    "length": 2,
+    "raw_hex": "FFFD",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FD]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_02",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63660,
+    "descriptor_cpu_address": 63758,
+    "descriptor_prefix": 49,
+    "text_cpu_address": 63759,
+    "file_offset": 47391,
+    "length": 2,
+    "raw_hex": "FFFE",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FE]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FE",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_03",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63662,
+    "descriptor_cpu_address": 63763,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63764,
+    "file_offset": 47396,
+    "length": 6,
+    "raw_hex": "5D020C283A37",
+    "terminator": "FFFF",
+    "raw_jp": "どうする ？",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_04",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63664,
+    "descriptor_cpu_address": 63772,
+    "descriptor_prefix": 2,
+    "text_cpu_address": 63773,
+    "file_offset": 47405,
+    "length": 2,
+    "raw_hex": "FFF2",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F2]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F2",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_05",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63666,
+    "descriptor_cpu_address": 63777,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63778,
+    "file_offset": 47410,
+    "length": 5,
+    "raw_hex": "FFFC50FFF3",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:50][CTRL:F3]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "50"
+      },
+      {
+        "offset": 3,
+        "opcode": "F3",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_06",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63668,
+    "descriptor_cpu_address": 63785,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 63786,
+    "file_offset": 47418,
+    "length": 5,
+    "raw_hex": "FFFC51FFF4",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:51][CTRL:F4]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "51"
+      },
+      {
+        "offset": 3,
+        "opcode": "F4",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_07",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63670,
+    "descriptor_cpu_address": 63793,
+    "descriptor_prefix": 97,
+    "text_cpu_address": 63794,
+    "file_offset": 47426,
+    "length": 5,
+    "raw_hex": "FFFC52FFF5",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:52][CTRL:F5]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "52"
+      },
+      {
+        "offset": 3,
+        "opcode": "F5",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_08",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63672,
+    "descriptor_cpu_address": 63801,
+    "descriptor_prefix": 129,
+    "text_cpu_address": 63802,
+    "file_offset": 47434,
+    "length": 5,
+    "raw_hex": "FFFC53FFF6",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:53][CTRL:F6]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "53"
+      },
+      {
+        "offset": 3,
+        "opcode": "F6",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_09",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63674,
+    "descriptor_cpu_address": 63809,
+    "descriptor_prefix": 1,
+    "text_cpu_address": 63810,
+    "file_offset": 47442,
+    "length": 6,
+    "raw_hex": "592915E88C37",
+    "terminator": "FFFF",
+    "raw_jp": "だれにパス？",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0A",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63676,
+    "descriptor_cpu_address": 63818,
+    "descriptor_prefix": 34,
+    "text_cpu_address": 63819,
+    "file_offset": 47451,
+    "length": 2,
+    "raw_hex": "FFE4",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:E4]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "E4",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0B",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63678,
+    "descriptor_cpu_address": 63823,
+    "descriptor_prefix": 66,
+    "text_cpu_address": 63824,
+    "file_offset": 47456,
+    "length": 2,
+    "raw_hex": "FFE4",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:E4]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "E4",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0C",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63680,
+    "descriptor_cpu_address": 63828,
+    "descriptor_prefix": 98,
+    "text_cpu_address": 63829,
+    "file_offset": 47461,
+    "length": 2,
+    "raw_hex": "FFE4",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:E4]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "E4",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0D",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63682,
+    "descriptor_cpu_address": 63833,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63834,
+    "file_offset": 47466,
+    "length": 5,
+    "raw_hex": "FFFC50FFEC",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:50][CTRL:EC]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "50"
+      },
+      {
+        "offset": 3,
+        "opcode": "EC",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0E",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63684,
+    "descriptor_cpu_address": 63841,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 63842,
+    "file_offset": 47474,
+    "length": 5,
+    "raw_hex": "FFFC54FFED",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:54][CTRL:ED]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "54"
+      },
+      {
+        "offset": 3,
+        "opcode": "ED",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_0F",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63686,
+    "descriptor_cpu_address": 63849,
+    "descriptor_prefix": 97,
+    "text_cpu_address": 63850,
+    "file_offset": 47482,
+    "length": 5,
+    "raw_hex": "FFFC55FFEE",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:55][CTRL:EE]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "55"
+      },
+      {
+        "offset": 3,
+        "opcode": "EE",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_10",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63688,
+    "descriptor_cpu_address": 63857,
+    "descriptor_prefix": 129,
+    "text_cpu_address": 63858,
+    "file_offset": 47490,
+    "length": 5,
+    "raw_hex": "FFFC56FFEF",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:56][CTRL:EF]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "56"
+      },
+      {
+        "offset": 3,
+        "opcode": "EF",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_11",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63690,
+    "descriptor_cpu_address": 63865,
+    "descriptor_prefix": 3,
+    "text_cpu_address": 63866,
+    "file_offset": 47498,
+    "length": 6,
+    "raw_hex": "5D020C283A37",
+    "terminator": "FFFF",
+    "raw_jp": "どうする ？",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_12",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63692,
+    "descriptor_cpu_address": 63874,
+    "descriptor_prefix": 34,
+    "text_cpu_address": 63875,
+    "file_offset": 47507,
+    "length": 2,
+    "raw_hex": "FFF1",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F1]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F1",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_13",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63694,
+    "descriptor_cpu_address": 63879,
+    "descriptor_prefix": 66,
+    "text_cpu_address": 63880,
+    "file_offset": 47512,
+    "length": 2,
+    "raw_hex": "FFF1",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F1]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F1",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_14",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63696,
+    "descriptor_cpu_address": 63884,
+    "descriptor_prefix": 98,
+    "text_cpu_address": 63885,
+    "file_offset": 47517,
+    "length": 2,
+    "raw_hex": "FFF1",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F1]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F1",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_15",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63698,
+    "descriptor_cpu_address": 63889,
+    "descriptor_prefix": 130,
+    "text_cpu_address": 63890,
+    "file_offset": 47522,
+    "length": 2,
+    "raw_hex": "FFF1",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F1]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F1",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_16",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63700,
+    "descriptor_cpu_address": 63894,
+    "descriptor_prefix": 2,
+    "text_cpu_address": 63895,
+    "file_offset": 47527,
+    "length": 2,
+    "raw_hex": "FFF7",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:F7]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "F7",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_17",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63702,
+    "descriptor_cpu_address": 63899,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63900,
+    "file_offset": 47532,
+    "length": 5,
+    "raw_hex": "FFFC50FFF8",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:50][CTRL:F8]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "50"
+      },
+      {
+        "offset": 3,
+        "opcode": "F8",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_18",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63704,
+    "descriptor_cpu_address": 63907,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 63908,
+    "file_offset": 47540,
+    "length": 5,
+    "raw_hex": "FFFC51FFF9",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:51][CTRL:F9]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "51"
+      },
+      {
+        "offset": 3,
+        "opcode": "F9",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_19",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63706,
+    "descriptor_cpu_address": 63915,
+    "descriptor_prefix": 97,
+    "text_cpu_address": 63916,
+    "file_offset": 47548,
+    "length": 5,
+    "raw_hex": "FFFC52FFFA",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:52][CTRL:FA]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "52"
+      },
+      {
+        "offset": 3,
+        "opcode": "FA",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1A",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63708,
+    "descriptor_cpu_address": 63923,
+    "descriptor_prefix": 129,
+    "text_cpu_address": 63924,
+    "file_offset": 47556,
+    "length": 5,
+    "raw_hex": "FFFC53FFFB",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:53][CTRL:FB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "53"
+      },
+      {
+        "offset": 3,
+        "opcode": "FB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1B",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63710,
+    "descriptor_cpu_address": 63931,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63932,
+    "file_offset": 47564,
+    "length": 2,
+    "raw_hex": "FFEB",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:EB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "EB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1C",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63712,
+    "descriptor_cpu_address": 63936,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 63937,
+    "file_offset": 47569,
+    "length": 2,
+    "raw_hex": "FFEB",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:EB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "EB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1D",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63714,
+    "descriptor_cpu_address": 63941,
+    "descriptor_prefix": 97,
+    "text_cpu_address": 63942,
+    "file_offset": 47574,
+    "length": 2,
+    "raw_hex": "FFEB",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:EB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "EB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1E",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63716,
+    "descriptor_cpu_address": 63946,
+    "descriptor_prefix": 129,
+    "text_cpu_address": 63947,
+    "file_offset": 47579,
+    "length": 2,
+    "raw_hex": "FFEB",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:EB]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "EB",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_1F",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63718,
+    "descriptor_cpu_address": 63951,
+    "descriptor_prefix": 2,
+    "text_cpu_address": 63952,
+    "file_offset": 47584,
+    "length": 2,
+    "raw_hex": "FFEA",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:EA]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "EA",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_20",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63720,
+    "descriptor_cpu_address": 63956,
+    "descriptor_prefix": 38,
+    "text_cpu_address": 63957,
+    "file_offset": 47589,
+    "length": 3,
+    "raw_hex": "FFFC59",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:59]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "59"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_21",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63722,
+    "descriptor_cpu_address": 63962,
+    "descriptor_prefix": 70,
+    "text_cpu_address": 63963,
+    "file_offset": 47595,
+    "length": 3,
+    "raw_hex": "FFFC59",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:59]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "59"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_22",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63724,
+    "descriptor_cpu_address": 63968,
+    "descriptor_prefix": 102,
+    "text_cpu_address": 63969,
+    "file_offset": 47601,
+    "length": 3,
+    "raw_hex": "FFFC59",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:59]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "59"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_23",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63726,
+    "descriptor_cpu_address": 63974,
+    "descriptor_prefix": 134,
+    "text_cpu_address": 63975,
+    "file_offset": 47607,
+    "length": 3,
+    "raw_hex": "FFFC59",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:59]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "59"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_24",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63728,
+    "descriptor_cpu_address": 63980,
+    "descriptor_prefix": 2,
+    "text_cpu_address": 63981,
+    "file_offset": 47613,
+    "length": 2,
+    "raw_hex": "FFE5",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:E5]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "E5",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_25",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63730,
+    "descriptor_cpu_address": 63985,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 63986,
+    "file_offset": 47618,
+    "length": 5,
+    "raw_hex": "FFFC50FFE6",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:50][CTRL:E6]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "50"
+      },
+      {
+        "offset": 3,
+        "opcode": "E6",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_26",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63732,
+    "descriptor_cpu_address": 63993,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 63994,
+    "file_offset": 47626,
+    "length": 10,
+    "raw_hex": "FFFC5A3A3A3A3A3AFFE7",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:5A]     [CTRL:E7]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "5A"
+      },
+      {
+        "offset": 8,
+        "opcode": "E7",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_27",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63734,
+    "descriptor_cpu_address": 64006,
+    "descriptor_prefix": 97,
+    "text_cpu_address": 64007,
+    "file_offset": 47639,
+    "length": 9,
+    "raw_hex": "FFFC343A3A3A3AFFE8",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:34]    [CTRL:E8]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 7,
+        "opcode": "E8",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_28",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63736,
+    "descriptor_cpu_address": 64018,
+    "descriptor_prefix": 129,
+    "text_cpu_address": 64019,
+    "file_offset": 47651,
+    "length": 5,
+    "raw_hex": "FFFC52FFE9",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:52][CTRL:E9]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "52"
+      },
+      {
+        "offset": 3,
+        "opcode": "E9",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_29",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63738,
+    "descriptor_cpu_address": 64026,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 64027,
+    "file_offset": 47659,
+    "length": 3,
+    "raw_hex": "FFFC62",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:62]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "62"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_2A",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63740,
+    "descriptor_cpu_address": 64032,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 64033,
+    "file_offset": 47665,
+    "length": 3,
+    "raw_hex": "FFFC63",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:63]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "63"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_2B",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63742,
+    "descriptor_cpu_address": 64038,
+    "descriptor_prefix": 1,
+    "text_cpu_address": 64039,
+    "file_offset": 47671,
+    "length": 3,
+    "raw_hex": "FFFC66",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FC:66]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": "66"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_2C",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63744,
+    "descriptor_cpu_address": 64044,
+    "descriptor_prefix": 33,
+    "text_cpu_address": 64045,
+    "file_offset": 47677,
+    "length": 2,
+    "raw_hex": "FFFD",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FD]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  },
+  {
+    "id": "match_overlay_2D",
+    "bank": 2,
+    "renderer": "match_overlay_escaped",
+    "table_cpu_address": 63746,
+    "descriptor_cpu_address": 64049,
+    "descriptor_prefix": 65,
+    "text_cpu_address": 64050,
+    "file_offset": 47682,
+    "length": 2,
+    "raw_hex": "FFFE",
+    "terminator": "FFFF",
+    "raw_jp": "[CTRL:FE]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FE",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": "",
+    "coverage_status": "source_stream_and_control_readers_verified",
+    "scene_screenshot_verified": false
+  }
+]

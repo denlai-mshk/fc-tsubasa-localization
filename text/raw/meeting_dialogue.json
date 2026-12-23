@@ -1,0 +1,16 @@
+[
+  {
+    "id": "meeting_listen",
+    "bank": 6,
+    "renderer": "queued",
+    "text_cpu_address": 61192,
+    "file_offset": 110360,
+    "length": 8,
+    "raw_hex": "250B3A1F2D140608",
+    "terminator": "FF",
+    "raw_jp": "よし みんなきけ",
+    "controls": [],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

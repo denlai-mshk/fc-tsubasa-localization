@@ -1,0 +1,10 @@
+# 發行補丁 (BPS Patch Files)
+1ba36f4486ef63edf4ee504f92f047045a9e7670bc48b7fabc3c46decd5e72a9  ct1_hk_full.bps
+37ba72b36c6dd73ed3509fb5a1018496fe5ae23889537c98553634d3d99f97e2  ct1_tw_full.bps
+
+# 所需原版日文 ROM（本專案不提供，請自行備份校驗）
+a5f04fa7c50135826ca3bf15155997c6d2f1029305ace135f8d8a0bfd7ba9563  Captain Tsubasa (Japan).nes
+
+# 套用補丁後之預期 ROM 校驗碼
+d750b68e8b457ab64e4129300023f393891b06db235e2a79e6a7cfee2587b1b2  Captain_Tsubasa_HK_full.nes
+fd41e9f0e9dcb17cecfe3582fc52893cb8d0ee125a4947247de06b720c5cc5d1  Captain_Tsubasa_TW_full.nes

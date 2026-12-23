@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "story_message_00",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57344,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59446,
+    "file_offset": 108614,
+    "length": 54,
+    "raw_hex": "86AFEA92AD183A010B5919F93514051405189287958BAFAD59F9340E2913717B180F080118F936D981E4ADD19CAEDD15062C1108FD2A",
+    "terminator": "FF",
+    "raw_jp": "キャプテンの いしだは[CTRL:F9:35]なかなかのテクニシャンだ[CTRL:F9:34]それとFWのたけいの[CTRL:F9:36]ダイビングヘッドにきをつけ[CTRL:FD]ろ",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 25,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 37,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 52,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_01",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57348,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59501,
+    "file_offset": 108669,
+    "length": 38,
+    "raw_hex": "FB19F9371E2227189048A05CF9386F7118FA0E1983488C532A0B18F932011F31024F0028FD58",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FB]は[CTRL:F9:37]まもりのチームで[CTRL:F9:38]DFの[CTRL:FA:0E]はエースごろしの[CTRL:F9:32]いみょうがある[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 12,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 17,
+        "opcode": "FA",
+        "operands_hex": "0E"
+      },
+      {
+        "offset": 27,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 36,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_02",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57352,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59540,
+    "file_offset": 108708,
+    "length": 32,
+    "raw_hex": "0F106314063102590118F93607021030028AAE854819F936250210300201FD59",
+    "terminator": "FF",
+    "raw_jp": "たちばなきょうだいの[CTRL:F9:36]くうちゅうサッカーは[CTRL:F9:36]ようちゅうい[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 10,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 22,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 30,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_03",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57356,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59573,
+    "file_offset": 108741,
+    "length": 36,
+    "raw_hex": "FB19F939FA1418010F21012B716E18F9330D2D0B304F3A46152D22F93601289048A0FD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FB]は[CTRL:F9:39][CTRL:FA:14]のいためいわFCの[CTRL:F9:33]せんしゅが 8にんも[CTRL:F9:36]いるチーム[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 4,
+        "opcode": "FA",
+        "operands_hex": "14"
+      },
+      {
+        "offset": 15,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 27,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 34,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_04",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57360,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59610,
+    "file_offset": 108778,
+    "length": 48,
+    "raw_hex": "FB193A092D0F010501F93519110B301155310218F9379048A0594F3A0B2E122D3E13F9341E2227180011019048A0FD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FB]は こんたいかい[CTRL:F9:35]はつしゅつじょうの[CTRL:F9:37]チームだが しってん0と[CTRL:F9:34]まもりのあついチーム[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 20,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 34,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 46,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_05",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57364,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59659,
+    "file_offset": 108827,
+    "length": 45,
+    "raw_hex": "FB19F93C9048A0EAA9814F6311512D59F9340E291586AFEA92AD18FA1319F9328648EA27310794ADE3483FFD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FB]は[CTRL:F9:3C]チームプレイがばつぐんだ[CTRL:F9:34]それにキャプテンの[CTRL:FA:13]は[CTRL:F9:32]キープりょくナンバー1[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "F9",
+        "operands_hex": "3C"
+      },
+      {
+        "offset": 16,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 27,
+        "opcode": "FA",
+        "operands_hex": "13"
+      },
+      {
+        "offset": 30,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 43,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_06",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57368,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59705,
+    "file_offset": 108873,
+    "length": 50,
+    "raw_hex": "09091E5C060F26F939091E0501091319012B2DF9362212281005262C0C6612590B12F933572D2731075C0F0F05022D59FD36",
+    "terminator": "FF",
+    "raw_jp": "ここまできたら[CTRL:F9:39]こまかいことはいわん[CTRL:F9:36]もてるちからをすべてだして[CTRL:F9:33]ぜんりょくでたたかうんだ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 19,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 34,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 48,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_07",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57372,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 59756,
+    "file_offset": 108924,
+    "length": 40,
+    "raw_hex": "2B292B29184F2E0B300722F935FA433A09021302651318F9340B00012C18090C181F13142E0FFD35",
+    "terminator": "FF",
+    "raw_jp": "われわれのがっしゅくも[CTRL:F9:35][CTRL:FA:43] こうとうぶとの[CTRL:F9:34]しあいをのこすのみとなった[CTRL:FD]。",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 13,
+        "opcode": "FA",
+        "operands_hex": "43"
+      },
+      {
+        "offset": 23,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 38,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_08",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57376,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 59797,
+    "file_offset": 108965,
+    "length": 50,
+    "raw_hex": "FC0929072601189048A013F93601010B3102654F5C0614071219F933A548AAAEE8032D0D013A1A131122F93205121401FD58",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]これくらいのチームと[CTRL:F9:36]いいしょうぶができなくては[CTRL:F9:33]ヨーロッパえんせい ひとつも[CTRL:F9:32]かてない[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 26,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 42,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 48,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_09",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57380,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 59848,
+    "file_offset": 109016,
+    "length": 54,
+    "raw_hex": "FC0E290526011E1E5C894890130B12F93209189048A02C1F12060FF936FA1922340D2D0B30130B12F93413022A070C280913150BFD0F",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]それからいままでコーチとして[CTRL:F9:32]このチームをみてきた[CTRL:F9:36][CTRL:FA:19]も、せんしゅとして[CTRL:F9:34]とうろくすることにし[CTRL:FD]た",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 15,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 27,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 29,
+        "opcode": "FA",
+        "operands_hex": "19"
+      },
+      {
+        "offset": 40,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 52,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0A",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57384,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59903,
+    "file_offset": 109071,
+    "length": 7,
+    "raw_hex": "FC01553102FD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]いじょう[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 5,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0B",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57388,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59310,
+    "file_offset": 108478,
+    "length": 17,
+    "raw_hex": "9F4892B3ADD12CF939195521281E03FD15",
+    "terminator": "FF",
+    "raw_jp": "ミーティングを[CTRL:F9:39]はじめるまえ[CTRL:FD]に",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 15,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0C",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57392,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59328,
+    "file_offset": 108496,
+    "length": 27,
+    "raw_hex": "2507232E0F58F93A0A2615A9E6A84FF9390F051E2E0F250259FD14",
+    "terminator": "FF",
+    "raw_jp": "よくやったぞ[CTRL:F9:3A]さらにレベルが[CTRL:F9:39]たかまったようだ[CTRL:FD]な",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 15,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 25,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0D",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57396,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60545,
+    "file_offset": 109713,
+    "length": 58,
+    "raw_hex": "09180F0105014F042B2963F9351F2D14131E0F042B052959085DF93309180A0622E78719572D151D2D5CF9321A181E282C11080F0F050225FD36",
+    "terminator": "FF",
+    "raw_jp": "このたいかいがおわれば[CTRL:F9:35]みんなとまたおわかれだけど[CTRL:F9:33]このさきもボクはぜんにほんで[CTRL:F9:32]ひのまるをつけたたかうよ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 26,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 42,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 56,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0E",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57400,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60114,
+    "file_offset": 109282,
+    "length": 48,
+    "raw_hex": "FA2034FA21F93609181B0F2718EAA9812C0E0B0BF933103002632D3409102618EB488C5CF9320B00012C1909652DFD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FA:20]、[CTRL:FA:21][CTRL:F9:36]このふたりのプレイをそしし[CTRL:F9:33]ちゅうばん、こちらのペースで[CTRL:F9:32]しあいをはこぶん[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FA",
+        "operands_hex": "20"
+      },
+      {
+        "offset": 3,
+        "opcode": "FA",
+        "operands_hex": "21"
+      },
+      {
+        "offset": 5,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 20,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 36,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 46,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_0F",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57404,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59705,
+    "file_offset": 108873,
+    "length": 50,
+    "raw_hex": "09091E5C060F26F939091E0501091319012B2DF9362212281005262C0C6612590B12F933572D2731075C0F0F05022D59FD36",
+    "terminator": "FF",
+    "raw_jp": "ここまできたら[CTRL:F9:39]こまかいことはいわん[CTRL:F9:36]もてるちからをすべてだして[CTRL:F9:33]ぜんりょくでたたかうんだ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 19,
+        "opcode": "F9",
+        "operands_hex": "36"
+      },
+      {
+        "offset": 34,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 48,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_10",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57408,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60163,
+    "file_offset": 109331,
+    "length": 17,
+    "raw_hex": "1F2D14F93D1E560B310D2D2C051302FD36",
+    "terminator": "FF",
+    "raw_jp": "みんな[CTRL:F9:3D]まずしょせんをかとう[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 3,
+        "opcode": "F9",
+        "operands_hex": "3D"
+      },
+      {
+        "offset": 15,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_11",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57412,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60181,
+    "file_offset": 109349,
+    "length": 19,
+    "raw_hex": "250B3A0E2A0E2AF93901090257341F2D14FD36",
+    "terminator": "FF",
+    "raw_jp": "よし そろそろ[CTRL:F9:39]いこうぜ、みんな[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 7,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 17,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_12",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57416,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60201,
+    "file_offset": 109369,
+    "length": 25,
+    "raw_hex": "13020B133A061907590819F93504290F10221E08140157FD36",
+    "terminator": "FF",
+    "raw_jp": "とうしと きはくだけは[CTRL:F9:35]おれたちもまけないぜ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 23,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_13",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57420,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60227,
+    "file_offset": 109395,
+    "length": 22,
+    "raw_hex": "00183A8AA889ADE419F93704294F180B12232857FD36",
+    "terminator": "FF",
+    "raw_jp": "あの サルコンビは[CTRL:F9:37]おれがのしてやるぜ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 20,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_14",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57424,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60250,
+    "file_offset": 109418,
+    "length": 27,
+    "raw_hex": "0F010501223A103002632D59F934062C1A060B211201090257FD36",
+    "terminator": "FF",
+    "raw_jp": "たいかいも ちゅうばんだ[CTRL:F9:34]きをひきしめていこうぜ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 12,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 25,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_15",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57428,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60278,
+    "file_offset": 109446,
+    "length": 28,
+    "raw_hex": "092905264F3A1D2D130218F9350F0F050159F93B0107571F2D14FD36",
+    "terminator": "FF",
+    "raw_jp": "これからが ほんとうの[CTRL:F9:35]たたかいだ[CTRL:F9:3B]いくぜみんな[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 18,
+        "opcode": "F9",
+        "operands_hex": "3B"
+      },
+      {
+        "offset": 26,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_16",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57432,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60307,
+    "file_offset": 109475,
+    "length": 23,
+    "raw_hex": "0929150512633A082E0B310259F933CFADE3AA8257FD36",
+    "terminator": "FF",
+    "raw_jp": "これにかてば けっしょうだ[CTRL:F9:33]ガンバロウぜ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 13,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 21,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_17",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57436,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60331,
+    "file_offset": 109499,
+    "length": 26,
+    "raw_hex": "1F2D143409180B0001F937052E127A412C3A0510132A0236FD36",
+    "terminator": "FF",
+    "raw_jp": "みんな、このしあい[CTRL:F9:37]かってV3を かちとろう！[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 24,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_18",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57440,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60494,
+    "file_offset": 109662,
+    "length": 11,
+    "raw_hex": "25B549490B3A010902FD36",
+    "terminator": "FF",
+    "raw_jp": "よォ……し いこう[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_19",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57444,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60358,
+    "file_offset": 109526,
+    "length": 22,
+    "raw_hex": "250B1F2D14F93B250D2DD1A848EA2C0510160758FD36",
+    "terminator": "FF",
+    "raw_jp": "よしみんな[CTRL:F9:3B]よせんグループをかちぬくぞ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 5,
+        "opcode": "F9",
+        "operands_hex": "3B"
+      },
+      {
+        "offset": 20,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1A",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57448,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60381,
+    "file_offset": 109549,
+    "length": 24,
+    "raw_hex": "151D2D1859011A3102130B12F9340F1820583A1F2D14FD36",
+    "terminator": "FF",
+    "raw_jp": "にほんのだいひょうとして[CTRL:F9:34]たのむぞ みんな[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 12,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 22,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1B",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57452,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60406,
+    "file_offset": 109574,
+    "length": 44,
+    "raw_hex": "0F13033F3E6A2D0B05F937EAA9815C0614071222F937E78719572D2731072CF93711070B120F0F050225FD36",
+    "terminator": "FF",
+    "raw_jp": "たとえ10ぷんしか[CTRL:F9:37]プレイできなくても[CTRL:F9:37]ボクはぜんりょくを[CTRL:F9:37]つくしてたたかうよ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 20,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 31,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 42,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1C",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57456,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60451,
+    "file_offset": 109619,
+    "length": 19,
+    "raw_hex": "572D151D2DD348A819F93704294F1E2228FD36",
+    "terminator": "FF",
+    "raw_jp": "ぜんにほんゴールは[CTRL:F9:37]おれがまもる[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 17,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1D",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57460,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60471,
+    "file_offset": 109639,
+    "length": 22,
+    "raw_hex": "0107571F2D14F93A0600012C0129123A0D212858FD36",
+    "terminator": "FF",
+    "raw_jp": "いくぜみんな[CTRL:F9:3A]きあいをいれて せめるぞ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 20,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1E",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57464,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60494,
+    "file_offset": 109662,
+    "length": 11,
+    "raw_hex": "25B549490B3A010902FD36",
+    "terminator": "FF",
+    "raw_jp": "よォ……し いこう[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_1F",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57468,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60506,
+    "file_offset": 109674,
+    "length": 38,
+    "raw_hex": "1F2D143A09180B0001F937AB48A8DD85AEEA082E0B310218F9331122275C3A0F0F050258FD36",
+    "terminator": "FF",
+    "raw_jp": "みんな このしあい[CTRL:F9:37]ワールドカップけっしょうの[CTRL:F9:33]つもりで たたかうぞ[CTRL:FD]！",
+    "controls": [
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 24,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 36,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_20",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57472,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 59911,
+    "file_offset": 109079,
+    "length": 55,
+    "raw_hex": "20090215198AAE854818122D0A01F9329BB4AD48FA1C4F012809135CF932888F19562918090252062731074FF9320028592A023559FD4F",
+    "terminator": "FF",
+    "raw_jp": "むこうにはサッカーのてんさい[CTRL:F9:32]ファンー[CTRL:FA:1C]がいることで[CTRL:F9:32]ケタはずれのこうげきりょくが[CTRL:F9:32]あるだろう。だ[CTRL:FD]が",
+    "controls": [
+      {
+        "offset": 14,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 20,
+        "opcode": "FA",
+        "operands_hex": "1C"
+      },
+      {
+        "offset": 28,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 44,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 53,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_21",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57476,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 59967,
+    "file_offset": 109135,
+    "length": 27,
+    "raw_hex": "FCFA1C2C040A032809134FF9345C062963340B310206190028FD58",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC][CTRL:FA:1C]をおさえることが[CTRL:F9:34]できれば、しょうきはある[CTRL:FD]ぞ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 1,
+        "opcode": "FA",
+        "operands_hex": "1C"
+      },
+      {
+        "offset": 11,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 25,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_22",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57480,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 59995,
+    "file_offset": 109163,
+    "length": 44,
+    "raw_hex": "142D66019048A019F93809552D501504011219F9370C51290F1005262C222E120128F933050755000112FD2C",
+    "terminator": "FF",
+    "raw_jp": "なんべいチームは[CTRL:F9:38]こじんぎにおいては[CTRL:F9:37]すぐれたちからをもっている[CTRL:F9:33]かくじあいて[CTRL:FD]を",
+    "controls": [
+      {
+        "offset": 8,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 19,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 34,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 42,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_23",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57484,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60040,
+    "file_offset": 109208,
+    "length": 17,
+    "raw_hex": "FC9B2748150B14012502150C282DFD59FD",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]フりーにしないようにするん[CTRL:FD]だ[CTRL:FD]",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 14,
+        "opcode": "FD",
+        "operands_hex": ""
+      },
+      {
+        "offset": 16,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_24",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57488,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 60058,
+    "file_offset": 109226,
+    "length": 41,
+    "raw_hex": "00011219F93C1E222715193A572E0F0118F935550B2D2C222E120128F9370E092C5D020D212805FD4F",
+    "terminator": "FF",
+    "raw_jp": "あいては[CTRL:F9:3C]まもりには ぜったいの[CTRL:F9:35]じしんをもっている[CTRL:F9:37]そこをどうせめるか[CTRL:FD]が",
+    "controls": [
+      {
+        "offset": 4,
+        "opcode": "F9",
+        "operands_hex": "3C"
+      },
+      {
+        "offset": 17,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 28,
+        "opcode": "F9",
+        "operands_hex": "37"
+      },
+      {
+        "offset": 39,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_25",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57492,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60100,
+    "file_offset": 109268,
+    "length": 13,
+    "raw_hex": "FC09180B000118EC81AD93FD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]このしあいのポイント[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 11,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_26",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57496,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 60604,
+    "file_offset": 109772,
+    "length": 30,
+    "raw_hex": "FB19F9398AAE854818670907590815F935061D2D4F0B2E05270B1201FD28",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FB]は[CTRL:F9:39]サッカーのぼこくだけに[CTRL:F9:35]きほんがしっかりしてい[CTRL:FD]る",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FB",
+        "operands_hex": ""
+      },
+      {
+        "offset": 2,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 15,
+        "opcode": "F9",
+        "operands_hex": "35"
+      },
+      {
+        "offset": 28,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_27",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57500,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60635,
+    "file_offset": 109803,
+    "length": 45,
+    "raw_hex": "FC05070D2D0B3018F9398BB0489327310722F938112501185CD348A81B062D5CF9348BB0489319020F0D28FD14",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]かくせんしゅの[CTRL:F9:39]シュートりょくも[CTRL:F9:38]つよいのでゴールふきんで[CTRL:F9:34]シュートはうたせる[CTRL:FD]な",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 8,
+        "opcode": "F9",
+        "operands_hex": "39"
+      },
+      {
+        "offset": 18,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 32,
+        "opcode": "F9",
+        "operands_hex": "34"
+      },
+      {
+        "offset": 43,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_28",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57504,
+    "table_flags_hex": "FE13",
+    "text_cpu_address": 60741,
+    "file_offset": 109909,
+    "length": 36,
+    "raw_hex": "09189048A019F93A90AFAD8C131F28233A2202291115F932090252062C0B05081207FD28",
+    "terminator": "FF",
+    "raw_jp": "このチームは[CTRL:F9:3A]チャンスとみるや もうれつに[CTRL:F9:32]こうげきをしかけてく[CTRL:FD]る",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 22,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 34,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_29",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57508,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60778,
+    "file_offset": 109946,
+    "length": 20,
+    "raw_hex": "FC00011218EB488C15F93818260D14010913FD59",
+    "terminator": "FF",
+    "raw_jp": "[CTRL:FC]あいてのペースに[CTRL:F9:38]のらせないこと[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 0,
+        "opcode": "FC",
+        "operands_hex": ""
+      },
+      {
+        "offset": 9,
+        "opcode": "F9",
+        "operands_hex": "38"
+      },
+      {
+        "offset": 18,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_2A",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57512,
+    "table_flags_hex": "FF13",
+    "text_cpu_address": 60848,
+    "file_offset": 110016,
+    "length": 45,
+    "raw_hex": "E88CEAA9814F130701149048A059F9320E2959089048A018E3A6AD8C22F933250713291201281301020913FD59",
+    "terminator": "FF",
+    "raw_jp": "パスプレイがとくいなチームだ[CTRL:F9:32]それだけチームのバランスも[CTRL:F9:33]よくとれているということ[CTRL:FD]だ",
+    "controls": [
+      {
+        "offset": 14,
+        "opcode": "F9",
+        "operands_hex": "32"
+      },
+      {
+        "offset": 29,
+        "opcode": "F9",
+        "operands_hex": "33"
+      },
+      {
+        "offset": 43,
+        "opcode": "FD",
+        "operands_hex": ""
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "story_message_2B",
+    "bank": 6,
+    "renderer": "typewriter",
+    "table_cpu_address": 57516,
+    "table_flags_hex": "1636",
+    "text_cpu_address": 60894,
+    "file_offset": 110062,
+    "length": 31,
+    "raw_hex": "09189048A019F93A09552D503A0B300F0118F936ABAD9EADEAA9819048A059",
+    "terminator": "FF",
+    "raw_jp": "このチームは[CTRL:F9:3A]こじんぎ しゅたいの[CTRL:F9:36]ワンマンプレイチームだ",
+    "controls": [
+      {
+        "offset": 6,
+        "opcode": "F9",
+        "operands_hex": "3A"
+      },
+      {
+        "offset": 18,
+        "opcode": "F9",
+        "operands_hex": "36"
+      }
+    ],
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "dialogue_01_00",
+    "zh_hk": "青年隊宿舍："
+  },
+  {
+    "id": "dialogue_01_01",
+    "zh_hk": "大空翼的好搭檔岬太郎"
+  },
+  {
+    "id": "dialogue_01_02",
+    "zh_hk": "就住在法國。只要讓他"
+  },
+  {
+    "id": "dialogue_01_03",
+    "zh_hk": "加入球隊，戰力肯定"
+  },
+  {
+    "id": "dialogue_01_04",
+    "zh_hk": "大增！要去找他嗎？"
+  },
+  {
+    "id": "dialogue_01_05",
+    "zh_hk": "是"
+  },
+  {
+    "id": "dialogue_01_06",
+    "zh_hk": "否"
+  },
+  {
+    "id": "dialogue_02_00",
+    "zh_hk": "「大空翼！12點有比賽啊！」"
+  },
+  {
+    "id": "dialogue_03_00",
+    "zh_hk": "怎麼辦？"
+  },
+  {
+    "id": "dialogue_03_01",
+    "zh_hk": "移動"
+  },
+  {
+    "id": "dialogue_03_02",
+    "zh_hk": "打聽"
+  },
+  {
+    "id": "dialogue_03_03",
+    "zh_hk": "調查"
+  },
+  {
+    "id": "dialogue_03_04",
+    "zh_hk": "放棄"
+  },
+  {
+    "id": "dialogue_04_00",
+    "zh_hk": "去哪裡？"
+  },
+  {
+    "id": "dialogue_04_01",
+    "zh_hk": "宿舍"
+  },
+  {
+    "id": "dialogue_04_02",
+    "zh_hk": "巴黎市內"
+  },
+  {
+    "id": "dialogue_04_03",
+    "zh_hk": "球場"
+  },
+  {
+    "id": "dialogue_04_04",
+    "zh_hk": "美術館"
+  },
+  {
+    "id": "dialogue_05_00",
+    "zh_hk": "去哪裡？"
+  },
+  {
+    "id": "dialogue_05_01",
+    "zh_hk": "宿舍"
+  },
+  {
+    "id": "dialogue_05_02",
+    "zh_hk": "巴黎市內"
+  },
+  {
+    "id": "dialogue_05_03",
+    "zh_hk": "蒙馬特"
+  },
+  {
+    "id": "dialogue_05_04",
+    "zh_hk": "球場"
+  },
+  {
+    "id": "dialogue_05_05",
+    "zh_hk": "美術館"
+  },
+  {
+    "id": "dialogue_06_00",
+    "zh_hk": "去哪裡？"
+  },
+  {
+    "id": "dialogue_06_01",
+    "zh_hk": "宿舍"
+  },
+  {
+    "id": "dialogue_06_02",
+    "zh_hk": "巴黎市內"
+  },
+  {
+    "id": "dialogue_06_03",
+    "zh_hk": "蒙馬特"
+  },
+  {
+    "id": "dialogue_06_04",
+    "zh_hk": "公園"
+  },
+  {
+    "id": "dialogue_06_05",
+    "zh_hk": "球場"
+  },
+  {
+    "id": "dialogue_06_06",
+    "zh_hk": "美術館"
+  },
+  {
+    "id": "dialogue_07_00",
+    "zh_hk": "宿舍"
+  },
+  {
+    "id": "dialogue_07_01",
+    "zh_hk": "去哪裡？"
+  },
+  {
+    "id": "dialogue_07_02",
+    "zh_hk": "巴黎市內"
+  },
+  {
+    "id": "dialogue_07_03",
+    "zh_hk": "蒙馬特"
+  },
+  {
+    "id": "dialogue_07_04",
+    "zh_hk": "公園"
+  },
+  {
+    "id": "dialogue_07_05",
+    "zh_hk": "球場"
+  },
+  {
+    "id": "dialogue_07_06",
+    "zh_hk": "美術館"
+  },
+  {
+    "id": "dialogue_07_07",
+    "zh_hk": "艾菲爾鐵塔"
+  },
+  {
+    "id": "dialogue_08_00",
+    "zh_hk": "已經來了"
+  },
+  {
+    "id": "dialogue_09_00",
+    "zh_hk": "回到了宿舍"
+  },
+  {
+    "id": "dialogue_0A_00",
+    "zh_hk": "「巴黎市內……」"
+  },
+  {
+    "id": "dialogue_0B_00",
+    "zh_hk": "「蒙馬特山丘……」"
+  },
+  {
+    "id": "dialogue_0C_00",
+    "zh_hk": "「公園……」"
+  },
+  {
+    "id": "dialogue_0D_00",
+    "zh_hk": "「王子公園球場……」"
+  },
+  {
+    "id": "dialogue_0E_00",
+    "zh_hk": "「羅浮宮美術館……」"
+  },
+  {
+    "id": "dialogue_0F_00",
+    "zh_hk": "「啊，是艾菲爾鐵塔！」"
+  },
+  {
+    "id": "dialogue_10_00",
+    "zh_hk": "「會不會在別的地方？」"
+  },
+  {
+    "id": "dialogue_11_00",
+    "zh_hk": "一個人也沒有"
+  },
+  {
+    "id": "dialogue_12_00",
+    "zh_hk": "什麼也沒有"
+  },
+  {
+    "id": "dialogue_13_00",
+    "zh_hk": "有人在，要問什麼？"
+  },
+  {
+    "id": "dialogue_13_01",
+    "zh_hk": "岬太郎的事"
+  },
+  {
+    "id": "dialogue_13_02",
+    "zh_hk": "皮耶爾的事"
+  },
+  {
+    "id": "dialogue_14_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_14_01",
+    "zh_hk": "「皮耶爾是法國青年隊"
+  },
+  {
+    "id": "dialogue_14_02",
+    "zh_hk": "的隊長。」"
+  },
+  {
+    "id": "dialogue_15_00",
+    "zh_hk": "小孩："
+  },
+  {
+    "id": "dialogue_15_01",
+    "zh_hk": "「岬太郎的話，常在蒙馬特"
+  },
+  {
+    "id": "dialogue_15_02",
+    "zh_hk": "山丘那邊踢足球喔。」"
+  },
+  {
+    "id": "dialogue_16_00",
+    "zh_hk": "小孩："
+  },
+  {
+    "id": "dialogue_16_01",
+    "zh_hk": "「皮耶爾之前在找岬太郎，"
+  },
+  {
+    "id": "dialogue_16_02",
+    "zh_hk": "只要找到皮耶爾，"
+  },
+  {
+    "id": "dialogue_16_03",
+    "zh_hk": "應該就能見到岬太郎了。」"
+  },
+  {
+    "id": "dialogue_17_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_17_01",
+    "zh_hk": "「岬太郎？不認識，會不會是"
+  },
+  {
+    "id": "dialogue_17_02",
+    "zh_hk": "剛才那個日本人？」"
+  },
+  {
+    "id": "dialogue_18_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_18_01",
+    "zh_hk": "「剛才他在附近公園"
+  },
+  {
+    "id": "dialogue_18_02",
+    "zh_hk": "和一個日本人比足球呢。"
+  },
+  {
+    "id": "dialogue_18_03",
+    "zh_hk": "不過最後沒分出勝負。」"
+  },
+  {
+    "id": "dialogue_19_00",
+    "zh_hk": "片桐："
+  },
+  {
+    "id": "dialogue_19_01",
+    "zh_hk": "「我邀請過岬太郎加入"
+  },
+  {
+    "id": "dialogue_19_02",
+    "zh_hk": "全日本，但他因為和你們"
+  },
+  {
+    "id": "dialogue_19_03",
+    "zh_hk": "分開了好一段時間，"
+  },
+  {
+    "id": "dialogue_19_04",
+    "zh_hk": "似乎還在猶豫。」"
+  },
+  {
+    "id": "dialogue_19_05",
+    "zh_hk": "「不過岬太郎見到你，"
+  },
+  {
+    "id": "dialogue_19_06",
+    "zh_hk": "一定會下定決心的。」"
+  },
+  {
+    "id": "dialogue_1A_00",
+    "zh_hk": "片桐："
+  },
+  {
+    "id": "dialogue_1A_01",
+    "zh_hk": "「皮耶爾聽到岬太郎的傳聞"
+  },
+  {
+    "id": "dialogue_1A_02",
+    "zh_hk": "才來到這裡。不過他說"
+  },
+  {
+    "id": "dialogue_1A_03",
+    "zh_hk": "要在球場上分出勝負，"
+  },
+  {
+    "id": "dialogue_1A_04",
+    "zh_hk": "就回球場去了。」"
+  },
+  {
+    "id": "dialogue_1B_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_1B_01",
+    "zh_hk": "「不認識這個人喔。」"
+  },
+  {
+    "id": "dialogue_1C_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_1C_01",
+    "zh_hk": "「皮耶爾的話，在球場裡面喔。」"
+  },
+  {
+    "id": "dialogue_1D_00",
+    "zh_hk": "一郎："
+  },
+  {
+    "id": "dialogue_1D_01",
+    "zh_hk": "「太郎就拜託你多關照了。"
+  },
+  {
+    "id": "dialogue_1D_02",
+    "zh_hk": "看來他已經下定決心"
+  },
+  {
+    "id": "dialogue_1D_03",
+    "zh_hk": "加入全日本了。到艾菲爾鐵塔"
+  },
+  {
+    "id": "dialogue_1D_04",
+    "zh_hk": "那邊，大概就能見到他。」"
+  },
+  {
+    "id": "dialogue_1E_00",
+    "zh_hk": "一郎："
+  },
+  {
+    "id": "dialogue_1E_01",
+    "zh_hk": "「皮耶爾？嗯……你說什麼？」"
+  },
+  {
+    "id": "dialogue_1F_00",
+    "zh_hk": "要調查哪裡？"
+  },
+  {
+    "id": "dialogue_1F_01",
+    "zh_hk": "游標"
+  },
+  {
+    "id": "dialogue_1F_02",
+    "zh_hk": "周圍"
+  },
+  {
+    "id": "dialogue_20_00",
+    "zh_hk": "「這裡是巴黎郊外"
+  },
+  {
+    "id": "dialogue_20_01",
+    "zh_hk": "我們住的宿舍。」"
+  },
+  {
+    "id": "dialogue_21_00",
+    "zh_hk": "小孩："
+  },
+  {
+    "id": "dialogue_21_01",
+    "zh_hk": "「……果然還是法國會奪冠！」"
+  },
+  {
+    "id": "dialogue_21_02",
+    "zh_hk": "「大賽的時候"
+  },
+  {
+    "id": "dialogue_21_03",
+    "zh_hk": "一定要替法國隊加油喔！」"
+  },
+  {
+    "id": "dialogue_22_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_22_01",
+    "zh_hk": "「剛才那場對決，皮耶爾很厲害，"
+  },
+  {
+    "id": "dialogue_22_02",
+    "zh_hk": "那個日本人也很了不起呢！」"
+  },
+  {
+    "id": "dialogue_23_00",
+    "zh_hk": "「啊，片桐先生！」"
+  },
+  {
+    "id": "dialogue_23_01",
+    "zh_hk": "「喔，大空翼，怎麼了？」"
+  },
+  {
+    "id": "dialogue_24_00",
+    "zh_hk": "「有三個入口喔。」"
+  },
+  {
+    "id": "dialogue_25_00",
+    "zh_hk": "「啊，岬太郎的爸爸！」"
+  },
+  {
+    "id": "dialogue_25_01",
+    "zh_hk": "「嗨，看起來很有精神呢！"
+  },
+  {
+    "id": "dialogue_25_02",
+    "zh_hk": "見到太郎了嗎？」"
+  },
+  {
+    "id": "dialogue_26_00",
+    "zh_hk": "「果然很宏偉啊！」"
+  },
+  {
+    "id": "dialogue_27_00",
+    "zh_hk": "「喂，去看巴黎相撲賽了沒？」"
+  },
+  {
+    "id": "dialogue_27_01",
+    "zh_hk": "「看了，特庫摩山好帥喔！」"
+  },
+  {
+    "id": "dialogue_28_00",
+    "zh_hk": "「好長的樓梯啊。」"
+  },
+  {
+    "id": "dialogue_29_00",
+    "zh_hk": "片桐："
+  },
+  {
+    "id": "dialogue_29_01",
+    "zh_hk": "「嗯，這個嗎？說起來"
+  },
+  {
+    "id": "dialogue_29_02",
+    "zh_hk": "沒有這張門票"
+  },
+  {
+    "id": "dialogue_29_03",
+    "zh_hk": "可進不了球場，也給你吧。」"
+  },
+  {
+    "id": "dialogue_2A_00",
+    "zh_hk": "大叔："
+  },
+  {
+    "id": "dialogue_2A_01",
+    "zh_hk": "「沒有門票不能進去喔！」"
+  },
+  {
+    "id": "dialogue_2B_00",
+    "zh_hk": "一郎："
+  },
+  {
+    "id": "dialogue_2B_01",
+    "zh_hk": "「藝術就是爆炸！」"
+  },
+  {
+    "id": "dialogue_2C_00",
+    "zh_hk": "「沒辦法，到別處找找吧。」"
+  },
+  {
+    "id": "dialogue_2D_00",
+    "zh_hk": "「對了！我拿到門票了！"
+  },
+  {
+    "id": "dialogue_2D_01",
+    "zh_hk": "這樣就能進去了！」"
+  },
+  {
+    "id": "dialogue_2E_00",
+    "zh_hk": "「找到了！那個10號就是皮耶爾！"
+  },
+  {
+    "id": "dialogue_2E_01",
+    "zh_hk": "皮耶爾！」"
+  },
+  {
+    "id": "dialogue_2F_00",
+    "zh_hk": "皮耶爾："
+  },
+  {
+    "id": "dialogue_2F_01",
+    "zh_hk": "「能和我踢成平分秋色，"
+  },
+  {
+    "id": "dialogue_2F_02",
+    "zh_hk": "那傢伙的球技是真本事。"
+  },
+  {
+    "id": "dialogue_2F_03",
+    "zh_hk": "這場勝負就留到"
+  },
+  {
+    "id": "dialogue_2F_04",
+    "zh_hk": "青年隊大賽再分吧，大空翼！」"
+  },
+  {
+    "id": "dialogue_30_00",
+    "zh_hk": "皮耶爾："
+  },
+  {
+    "id": "dialogue_30_01",
+    "zh_hk": "「我家很有錢喔，"
+  },
+  {
+    "id": "dialogue_30_02",
+    "zh_hk": "大空翼，當有錢人可好了。」"
+  },
+  {
+    "id": "dialogue_31_00",
+    "zh_hk": "「您好，"
+  },
+  {
+    "id": "dialogue_31_01",
+    "zh_hk": "這裡是皮耶爾熱線"
+  },
+  {
+    "id": "dialogue_31_02",
+    "zh_hk": "打這支電話會有好事喔！"
+  },
+  {
+    "id": "dialogue_31_03",
+    "zh_hk": "03-256-2525"
+  },
+  {
+    "id": "dialogue_31_04",
+    "zh_hk": "那就掰掰囉！"
+  },
+  {
+    "id": "dialogue_32_00",
+    "zh_hk": "「咦！！」"
+  },
+  {
+    "id": "dialogue_33_00",
+    "zh_hk": "「岬太郎！！」"
+  },
+  {
+    "id": "dialogue_33_01",
+    "zh_hk": "「大空翼！！」"
+  },
+  {
+    "id": "dialogue_34_00",
+    "zh_hk": "「沒錯！是岬太郎！」"
+  },
+  {
+    "id": "dialogue_34_01",
+    "zh_hk": "「啊哈哈哈。」"
+  },
+  {
+    "id": "dialogue_35_00",
+    "zh_hk": "「大空翼與岬太郎"
+  },
+  {
+    "id": "dialogue_35_01",
+    "zh_hk": "闊別三年終於重逢。」"
+  },
+  {
+    "id": "dialogue_36_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_36_01",
+    "zh_hk": "「他在這一帶的業餘球友間"
+  },
+  {
+    "id": "dialogue_36_02",
+    "zh_hk": "算是小有名氣呢。」"
+  },
+  {
+    "id": "dialogue_37_00",
+    "zh_hk": "「嗯，景色真好！」"
+  },
+  {
+    "id": "dialogue_38_00",
+    "zh_hk": "「岬太郎，等著我！"
+  },
+  {
+    "id": "dialogue_38_01",
+    "zh_hk": "我一定會找到你！」"
+  },
+  {
+    "id": "dialogue_39_00",
+    "zh_hk": "「糟了！比賽時間到了！」"
+  },
+  {
+    "id": "dialogue_3A_00",
+    "zh_hk": "女人："
+  },
+  {
+    "id": "dialogue_3A_01",
+    "zh_hk": "「你是說那個可愛的小弟弟呀。"
+  },
+  {
+    "id": "dialogue_3A_02",
+    "zh_hk": "他應該差不多"
+  },
+  {
+    "id": "dialogue_3A_03",
+    "zh_hk": "快到這裡來了。」"
+  },
+  {
+    "id": "dialogue_3B_00",
+    "zh_hk": "女人："
+  },
+  {
+    "id": "dialogue_3B_01",
+    "zh_hk": "「皮耶爾，啊，我的皮耶爾！"
+  },
+  {
+    "id": "dialogue_3B_02",
+    "zh_hk": "不過施奈德也很不錯，"
+  },
+  {
+    "id": "dialogue_3B_03",
+    "zh_hk": "還有舍斯特也好可愛喔。」"
+  },
+  {
+    "id": "dialogue_3C_00",
+    "zh_hk": "真的要放棄嗎？"
+  },
+  {
+    "id": "dialogue_3C_01",
+    "zh_hk": "放棄  A鍵"
+  },
+  {
+    "id": "dialogue_3C_02",
+    "zh_hk": "繼續  B鍵"
+  },
+  {
+    "id": "dialogue_3D_00",
+    "zh_hk": "「嘿！今天也精神十足地盤球嗎！"
+  },
+  {
+    "id": "dialogue_3D_01",
+    "zh_hk": "全國中學生足球大賽即將"
+  },
+  {
+    "id": "dialogue_3D_02",
+    "zh_hk": "開賽啦！哎呀，現場實況由神秘的"
+  },
+  {
+    "id": "dialogue_3D_03",
+    "zh_hk": "特派播報員小貝為大家送上！"
+  },
+  {
+    "id": "dialogue_3D_04",
+    "zh_hk": "……累壞了。」"
+  },
+  {
+    "id": "dialogue_3E_00",
+    "zh_hk": "「晴朗的天空無邊無際，這裡是"
+  },
+  {
+    "id": "dialogue_3E_01",
+    "zh_hk": "王子公園球場。第一屆法國"
+  },
+  {
+    "id": "dialogue_3E_02",
+    "zh_hk": "國際青年足球大賽終於開幕！"
+  },
+  {
+    "id": "dialogue_3E_03",
+    "zh_hk": "究竟哪支球隊會奪冠！？"
+  },
+  {
+    "id": "dialogue_3E_04",
+    "zh_hk": "負責解說的是從日本來撈金的主播"
+  },
+  {
+    "id": "dialogue_3E_05",
+    "zh_hk": "查理高橋，由我為您轉播。」"
+  },
+  {
+    "id": "dialogue_3F_00",
+    "zh_hk": "男人："
+  },
+  {
+    "id": "dialogue_3F_01",
+    "zh_hk": "「姓岬的畫家的話，"
+  },
+  {
+    "id": "dialogue_3F_02",
+    "zh_hk": "我常在美術館看到他……」"
+  }
+]

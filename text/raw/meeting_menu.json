@@ -1,0 +1,77 @@
+[
+  {
+    "id": "meeting_info",
+    "bank": 6,
+    "renderer": "queued",
+    "text_cpu_address": 61166,
+    "file_offset": 110334,
+    "length": 5,
+    "raw_hex": "5531021D02",
+    "terminator": "FF",
+    "raw_jp": "じょうほう",
+    "controls": [],
+    "unresolved_codes": [],
+    "layouts": {
+      "3": 8310,
+      "4": 8310
+    },
+    "field_pixels": 48,
+    "zh_hk": ""
+  },
+  {
+    "id": "meeting_score_memo",
+    "bank": 6,
+    "renderer": "queued",
+    "text_cpu_address": 61172,
+    "file_offset": 110340,
+    "length": 5,
+    "raw_hex": "8C8980A1A2",
+    "terminator": "FF",
+    "raw_jp": "スコアメモ",
+    "controls": [],
+    "unresolved_codes": [],
+    "layouts": {
+      "3": 8374,
+      "4": 8374
+    },
+    "field_pixels": 48,
+    "zh_hk": ""
+  },
+  {
+    "id": "meeting_starting_lineup",
+    "bank": 6,
+    "renderer": "queued",
+    "text_cpu_address": 61201,
+    "file_offset": 110369,
+    "length": 4,
+    "raw_hex": "8C8FA1AD",
+    "terminator": "FF",
+    "raw_jp": "スタメン",
+    "controls": [],
+    "unresolved_codes": [],
+    "layouts": {
+      "4": 8438
+    },
+    "field_pixels": 48,
+    "zh_hk": ""
+  },
+  {
+    "id": "meeting_kickoff",
+    "bank": 6,
+    "renderer": "queued",
+    "text_cpu_address": 61178,
+    "file_offset": 110346,
+    "length": 6,
+    "raw_hex": "0B000105010B",
+    "terminator": "FF",
+    "raw_jp": "しあいかいし",
+    "controls": [],
+    "unresolved_codes": [],
+    "layouts": {
+      "3": 8438,
+      "4": 8502
+    },
+    "field_pixels": 48,
+    "zh_hk": ""
+  }
+]

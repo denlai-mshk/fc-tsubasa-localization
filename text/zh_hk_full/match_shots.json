@@ -1,0 +1,20 @@
+[
+  {"id": "match_shot_00", "raw_jp": "シュート", "zh_hk": "射門"},
+  {"id": "match_shot_01", "raw_jp": "ボレーシュート", "zh_hk": "窩利射門"},
+  {"id": "match_shot_02", "raw_jp": "ヘディング", "zh_hk": "頭槌"},
+  {"id": "match_shot_03", "raw_jp": "ダイビングヘッド", "zh_hk": "飛身頭槌"},
+  {"id": "match_shot_04", "raw_jp": "オーバーヘッドキック", "zh_hk": "倒掛金鉤"},
+  {"id": "match_shot_05", "raw_jp": "ドライブシュート", "zh_hk": "衝力射球"},
+  {"id": "match_shot_06", "raw_jp": "スライダーシュート", "zh_hk": "滑翔射球"},
+  {"id": "match_shot_07", "raw_jp": "カミソリシュート", "zh_hk": "剃刀射球"},
+  {"id": "match_shot_08", "raw_jp": "イーグルショット", "zh_hk": "禿鷹射球"},
+  {"id": "match_shot_09", "raw_jp": "タイガーショット", "zh_hk": "猛虎射球"},
+  {"id": "match_shot_0A", "raw_jp": "ネオタイガーショット", "zh_hk": "新猛虎射球"},
+  {"id": "match_shot_0B", "raw_jp": "はやぶさシュート", "zh_hk": "隼射球"},
+  {"id": "match_shot_0C", "raw_jp": "キャノンシュート", "zh_hk": "大炮射球"},
+  {"id": "match_shot_0D", "raw_jp": "ファイヤーショット", "zh_hk": "火焰射球"},
+  {"id": "match_shot_0E", "raw_jp": "ツインシュート", "zh_hk": "雙人射球"},
+  {"id": "match_shot_0F", "raw_jp": "スカイラブハリケーン", "zh_hk": "高空颶風"},
+  {"id": "match_shot_10", "raw_jp": "スカイラブツインシュート", "zh_hk": "高空雙人射球"},
+  {"id": "match_shot_11", "raw_jp": "ドライブタイガー", "zh_hk": "衝力猛虎射球"}
+]

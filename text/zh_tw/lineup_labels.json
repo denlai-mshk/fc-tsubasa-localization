@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lineup_player",
+    "zh_hk": "球員"
+  },
+  {
+    "id": "lineup_starters",
+    "zh_hk": "先發陣容"
+  },
+  {
+    "id": "lineup_bench",
+    "zh_hk": "替補"
+  },
+  {
+    "id": "lineup_change",
+    "zh_hk": "換人"
+  },
+  {
+    "id": "lineup_reset",
+    "zh_hk": "重設"
+  },
+  {
+    "id": "lineup_finish",
+    "zh_hk": "完成"
+  }
+]

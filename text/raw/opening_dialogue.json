@@ -1,0 +1,67 @@
+[
+  {
+    "id": "opening_line_1",
+    "bank": 5,
+    "table_cpu_address": 64796,
+    "ppu_address": 8738,
+    "text_cpu_address": 64818,
+    "file_offset": 97602,
+    "length": 24,
+    "raw_hex": "3C9C4881363A06310222522D06153ADDA7E5AE1228050136",
+    "raw_jp": "「ヘーイ！ きょうもげんきに ドリブッてるかい！",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "opening_line_2",
+    "bank": 5,
+    "table_cpu_address": 64800,
+    "ppu_address": 8803,
+    "text_cpu_address": 64843,
+    "file_offset": 97627,
+    "length": 25,
+    "raw_hex": "572D09071030024F070D018AAE85480F010501193A1E221407",
+    "raw_jp": "ぜんこくちゅうがくせいサッカーたいかいは まもなく",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "opening_line_3",
+    "bank": 5,
+    "table_cpu_address": 64804,
+    "ppu_address": 8867,
+    "text_cpu_address": 64869,
+    "file_offset": 97653,
+    "length": 23,
+    "raw_hex": "86AE87849B59B4363A84AE933A552E063102193A94D818",
+    "raw_jp": "キックオフだァ！ オット じっきょうは ナゾの",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "opening_line_4",
+    "bank": 5,
+    "table_cpu_address": 64808,
+    "ppu_address": 8931,
+    "text_cpu_address": 64893,
+    "file_offset": 97677,
+    "length": 24,
+    "raw_hex": "0B302E10310280943A044F014F3A04072E102F02A548D936",
+    "raw_jp": "しゅっちょうアナ おがいが おくっちゃうヨーダ！",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  },
+  {
+    "id": "opening_line_5",
+    "bank": 5,
+    "table_cpu_address": 64812,
+    "ppu_address": 8995,
+    "text_cpu_address": 64918,
+    "file_offset": 97702,
+    "length": 7,
+    "raw_hex": "399085A98F353D",
+    "raw_jp": "…チカレタ。」",
+    "unresolved_codes": [],
+    "zh_hk": ""
+  }
+]

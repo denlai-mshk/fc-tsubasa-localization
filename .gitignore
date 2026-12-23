@@ -1,0 +1,28 @@
+# 嚴禁上傳任何版權 ROM 檔案
+/rom/
+*.nes
+*.unf
+*.fds
+
+# 本地建置輸出與虛擬環境（對外發布之 .bps 補丁統一置於 patches/）
+/build/
+.venv/
+venv/
+
+# 模擬器除錯、存檔與即時存檔
+*.cdl
+*.sav
+*.mst
+*.mlb
+*.dbg
+
+# Python / Node 快取
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+node_modules/
+
+# 作業系統雜檔
+.DS_Store
+Thumbs.db

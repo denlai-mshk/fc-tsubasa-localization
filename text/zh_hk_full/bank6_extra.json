@@ -1,0 +1,614 @@
+[
+  {
+    "id": "bank6_team_E1A2",
+    "zh_hk": "全日本世青隊"
+  },
+  {
+    "id": "bank6_team_E1AC",
+    "zh_hk": "阿根廷世青隊"
+  },
+  {
+    "id": "bank6_team_E1B7",
+    "zh_hk": "烏拉圭世青隊"
+  },
+  {
+    "id": "bank6_team_E1C1",
+    "zh_hk": "意大利世青隊"
+  },
+  {
+    "id": "bank6_team_E1CA",
+    "zh_hk": "英格蘭世青隊"
+  },
+  {
+    "id": "bank6_team_E1D5",
+    "zh_hk": "馬來西亞世青隊"
+  },
+  {
+    "id": "bank6_team_E1DF",
+    "zh_hk": "比利時世青隊"
+  },
+  {
+    "id": "bank6_team_E1E8",
+    "zh_hk": "加拿大世青隊"
+  },
+  {
+    "id": "bank6_team_E1F0",
+    "zh_hk": "葡萄牙世青隊"
+  },
+  {
+    "id": "bank6_team_E1FA",
+    "zh_hk": "西班牙世青隊"
+  },
+  {
+    "id": "bank6_team_E203",
+    "zh_hk": "波蘭世青隊"
+  },
+  {
+    "id": "bank6_team_E20D",
+    "zh_hk": "法國世青隊"
+  },
+  {
+    "id": "bank6_team_E216",
+    "zh_hk": "西德世青隊"
+  },
+  {
+    "id": "bank6_team_E220",
+    "zh_hk": "東邦高中部"
+  },
+  {
+    "id": "bank6_halftime_E276",
+    "zh_hk": "「[CTRL:FC]"
+  },
+  {
+    "id": "bank6_halftime_E279",
+    "zh_hk": "[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E27C",
+    "zh_hk": "嘅"
+  },
+  {
+    "id": "bank6_halftime_E27E",
+    "zh_hk": "係"
+  },
+  {
+    "id": "bank6_halftime_E280",
+    "zh_hk": " "
+  },
+  {
+    "id": "bank6_halftime_E282",
+    "zh_hk": "同"
+  },
+  {
+    "id": "bank6_halftime_E284",
+    "zh_hk": " "
+  },
+  {
+    "id": "bank6_halftime_E286",
+    "zh_hk": "！"
+  },
+  {
+    "id": "bank6_halftime_E288",
+    "zh_hk": "[CTRL:FC]"
+  },
+  {
+    "id": "bank6_halftime_E28A",
+    "zh_hk": "[CTRL:FD]"
+  },
+  {
+    "id": "bank6_halftime_E28C",
+    "zh_hk": "[CTRL:FA]"
+  },
+  {
+    "id": "bank6_halftime_E28E",
+    "zh_hk": "[CTRL:FB]"
+  },
+  {
+    "id": "bank6_halftime_E290",
+    "zh_hk": "一口氣拉開比數[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E29D",
+    "zh_hk": "「[CTRL:FC]唔好大意"
+  },
+  {
+    "id": "bank6_halftime_E2A6",
+    "zh_hk": "打醒精神上啦[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E2B3",
+    "zh_hk": "各位"
+  },
+  {
+    "id": "bank6_halftime_E2B7",
+    "zh_hk": "唔好因為領先"
+  },
+  {
+    "id": "bank6_halftime_E2C3",
+    "zh_hk": "就得意忘形呀[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E2D3",
+    "zh_hk": "勝負"
+  },
+  {
+    "id": "bank6_halftime_E2D8",
+    "zh_hk": "「[CTRL:FC]好！"
+  },
+  {
+    "id": "bank6_halftime_E2DE",
+    "zh_hk": "靠我哋嘅力量"
+  },
+  {
+    "id": "bank6_halftime_E2E4",
+    "zh_hk": "達成三連霸啦！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E2F1",
+    "zh_hk": "下半場"
+  },
+  {
+    "id": "bank6_halftime_E2F6",
+    "zh_hk": "跟住"
+  },
+  {
+    "id": "bank6_halftime_E2FA",
+    "zh_hk": "加時賽"
+  },
+  {
+    "id": "bank6_halftime_E302",
+    "zh_hk": "足球係"
+  },
+  {
+    "id": "bank6_halftime_E308",
+    "zh_hk": "我哋"
+  },
+  {
+    "id": "bank6_halftime_E30D",
+    "zh_hk": "嘅夢想呀！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E316",
+    "zh_hk": "我哋嘅"
+  },
+  {
+    "id": "bank6_halftime_E31C",
+    "zh_hk": "[CTRL:F6]嘅"
+  },
+  {
+    "id": "bank6_halftime_E31F",
+    "zh_hk": "「[CTRL:FC]大家辛苦晒"
+  },
+  {
+    "id": "bank6_halftime_E32C",
+    "zh_hk": "都要加油呀[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E336",
+    "zh_hk": "目標係"
+  },
+  {
+    "id": "bank6_halftime_E33D",
+    "zh_hk": "「[CTRL:FC]以高中生"
+  },
+  {
+    "id": "bank6_halftime_E346",
+    "zh_hk": "做對手"
+  },
+  {
+    "id": "bank6_halftime_E34B",
+    "zh_hk": "竟然踢到咁嘅地步[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E358",
+    "zh_hk": "「[CTRL:FC]為咗喺[CTRL:FA:3B]"
+  },
+  {
+    "id": "bank6_halftime_E360",
+    "zh_hk": "嘅人"
+  },
+  {
+    "id": "bank6_halftime_E366",
+    "zh_hk": "呢場一定要贏！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E373",
+    "zh_hk": "世界盃"
+  },
+  {
+    "id": "bank6_halftime_E37B",
+    "zh_hk": "「[CTRL:FC]可惡！"
+  },
+  {
+    "id": "bank6_halftime_E382",
+    "zh_hk": "喺呢啲地方"
+  },
+  {
+    "id": "bank6_halftime_E38A",
+    "zh_hk": "點可以輸！"
+  },
+  {
+    "id": "bank6_halftime_E393",
+    "zh_hk": "等佢哋見識下"
+  },
+  {
+    "id": "bank6_halftime_E39A",
+    "zh_hk": "我哋嘅潛力！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E3A5",
+    "zh_hk": "我哋仲未輸！"
+  },
+  {
+    "id": "bank6_halftime_E3B2",
+    "zh_hk": "「[CTRL:FC]失咗球就搶返嚟"
+  },
+  {
+    "id": "bank6_halftime_E3BF",
+    "zh_hk": "呢個就係足球嘅基本[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E3D0",
+    "zh_hk": "「[CTRL:FC]同[CTRL:FA:43][CTRL:F9:3B]分出勝負之前"
+  },
+  {
+    "id": "bank6_halftime_E3E3",
+    "zh_hk": "我絕對唔可以輸！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E3EF",
+    "zh_hk": "「[CTRL:FC]世界列強"
+  },
+  {
+    "id": "bank6_halftime_E3FB",
+    "zh_hk": "唔好放棄！"
+  },
+  {
+    "id": "bank6_halftime_E403",
+    "zh_hk": "比賽仲未完！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E412",
+    "zh_hk": "而家先開始"
+  },
+  {
+    "id": "bank6_halftime_E41B",
+    "zh_hk": "奪冠"
+  },
+  {
+    "id": "bank6_halftime_E421",
+    "zh_hk": "世界"
+  },
+  {
+    "id": "bank6_halftime_E425",
+    "zh_hk": "呀！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E42A",
+    "zh_hk": "「[CTRL:FC]嘿，呢場比賽[CTRL:F9:37]我贏硬喇！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E443",
+    "zh_hk": "「[CTRL:FC]放心得太早喇[CTRL:F9:33]我嘅剃刀射球[CTRL:F9:34]係雙重刀刃㗎！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E46B",
+    "zh_hk": "[CTRL:F6]你等住瞧！"
+  },
+  {
+    "id": "bank6_halftime_E474",
+    "zh_hk": "不過，"
+  },
+  {
+    "id": "bank6_halftime_E479",
+    "zh_hk": "高空"
+  },
+  {
+    "id": "bank6_halftime_E47F",
+    "zh_hk": "颶風"
+  },
+  {
+    "id": "bank6_halftime_E486",
+    "zh_hk": "天下無敵！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E48E",
+    "zh_hk": "嘅武器"
+  },
+  {
+    "id": "bank6_halftime_E493",
+    "zh_hk": "唔止咁簡單[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E49D",
+    "zh_hk": "「[CTRL:FC]哼，[CTRL:F6]都[CTRL:F9:38]冇乜大不了啫[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E4B3",
+    "zh_hk": "「[CTRL:FC]好，係時候拎出真本事喇[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E4C8",
+    "zh_hk": "「[CTRL:FC]哼，果然要有啲[CTRL:F9:35]挑戰性先有意思嘛[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E4EC",
+    "zh_hk": "「[CTRL:FC]好，一鼓作氣打低[CTRL:F6][CTRL:F9:34]決賽再擊敗[CTRL:F9:36][CTRL:FA:43]！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E50F",
+    "zh_hk": "「[CTRL:FC]有你㗎，[CTRL:F6][CTRL:F9:36]但講團隊合作我唔會輸[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E52D",
+    "zh_hk": "「[CTRL:FC]我唔會輸㗎！[CTRL:FA:01]！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E53D",
+    "zh_hk": "「[CTRL:FC][CTRL:FA:01]，我唔會手軟[CTRL:F9:35]要徹底打低你[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E559",
+    "zh_hk": "「[CTRL:FC]我唔會輸！"
+  },
+  {
+    "id": "bank6_halftime_E562",
+    "zh_hk": "「[CTRL:FC]我嘅"
+  },
+  {
+    "id": "bank6_halftime_E568",
+    "zh_hk": "而家先開始！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E571",
+    "zh_hk": "唔認輸嘅足球[CTRL:F9:37]進攻！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E583",
+    "zh_hk": "拎出鬥志上啦[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E58E",
+    "zh_hk": "「[CTRL:FC]等你哋見識下雪國[CTRL:F9:36]男兒嘅毅力！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E5A6",
+    "zh_hk": "「[CTRL:FC]哼，嗰個10號"
+  },
+  {
+    "id": "bank6_halftime_E5B3",
+    "zh_hk": "天才[CTRL:FA:1C]大人"
+  },
+  {
+    "id": "bank6_halftime_E5BC",
+    "zh_hk": "都唔係我對手啫[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E5C8",
+    "zh_hk": "我哋冇可能輸[CTRL:F9:37]放鬆踢啦！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E5DF",
+    "zh_hk": "「[CTRL:FC]只要有我喺度"
+  },
+  {
+    "id": "bank6_halftime_E5EC",
+    "zh_hk": "日本隊"
+  },
+  {
+    "id": "bank6_halftime_E5F1",
+    "zh_hk": "嘅入球"
+  },
+  {
+    "id": "bank6_halftime_E5F7",
+    "zh_hk": "絕對唔容許！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E600",
+    "zh_hk": "一定由我哋[CTRL:FA:46]贏返嚟！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E60E",
+    "zh_hk": "「[CTRL:FC]賭上完美龍門之名[CTRL:F9:31]絕對唔再失一分"
+  },
+  {
+    "id": "bank6_halftime_E62E",
+    "zh_hk": "「[CTRL:FC]出嚟啦，[CTRL:FA:98][CTRL:F9:38]喺球場上面將當時"
+  },
+  {
+    "id": "bank6_halftime_E645",
+    "zh_hk": "「[CTRL:FC]冇辦法參加集訓"
+  },
+  {
+    "id": "bank6_halftime_E655",
+    "zh_hk": "嗰筆帳一次過解決！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E663",
+    "zh_hk": "「[CTRL:FC]我哋[CTRL:FA:4E]要[CTRL:F9:38]將嗰個冠軍獎盃[CTRL:F9:35]攞到手！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E683",
+    "zh_hk": "「[CTRL:FC]有返兩下喎，"
+  },
+  {
+    "id": "bank6_halftime_E68A",
+    "zh_hk": "決賽"
+  },
+  {
+    "id": "bank6_halftime_E690",
+    "zh_hk": "要贏，一定要贏，"
+  },
+  {
+    "id": "bank6_halftime_E69A",
+    "zh_hk": "「[CTRL:FC]世界第一嘅寶座[CTRL:F9:34]係[CTRL:FA:4F]嘅，亦係[CTRL:F9:34]我嘅！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E6BE",
+    "zh_hk": "「[CTRL:FC]好頑強嘅韌力[CTRL:F9:38]呢啲就係所謂嘅[CTRL:F9:35]大和魂呀……[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E6E2",
+    "zh_hk": "「[CTRL:FC][CTRL:FA:4F]唔可以[CTRL:FA:BB]呢種對手"
+  },
+  {
+    "id": "bank6_halftime_E6ED",
+    "zh_hk": "我哋唔可以輸……"
+  },
+  {
+    "id": "bank6_halftime_E6F9",
+    "zh_hk": "一定要攞冠軍！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E70A",
+    "zh_hk": "「[CTRL:FC][CTRL:FA:98]嗰條友[CTRL:F9:38]都冇乜了不起啫[CTRL:F9:35]哼……[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E729",
+    "zh_hk": "加油呀[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E732",
+    "zh_hk": "堂堂嘅我，竟然贏唔到[CTRL:F9:32]嗰個10號……[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E74C",
+    "zh_hk": "「[CTRL:FC]呀呼！[CTRL:F9:3A]成功喇！寶貝！！[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E764",
+    "zh_hk": "「[CTRL:FC][CTRL:FA:01]同學"
+  },
+  {
+    "id": "bank6_halftime_E76C",
+    "zh_hk": "呢個係今日嘅紀錄[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_halftime_E77A",
+    "zh_hk": "「[CTRL:FC]唔愧係[CTRL:FA:98]"
+  },
+  {
+    "id": "bank6_halftime_E785",
+    "zh_hk": "[CTRL:FB]雖然[CTRL:F9:35]冇特別突出嘅[CTRL:F9:37]球員，[CTRL:F9:38]但絕對唔可以大意[CTRL:FD]呀！"
+  },
+  {
+    "id": "bank6_extra_E7DC",
+    "zh_hk": "[CTRL:FC]龍門加入[CTRL:FA:1A]。[CTRL:F9:32]佢唔出賽仲講[CTRL:F9:32]難聽嘅說話，都係為咗[CTRL:F9:32]激勵全隊士氣[CTRL:FD]呀！"
+  },
+  {
+    "id": "bank6_extra_E817",
+    "zh_hk": "「[CTRL:FC]你哋呀！咁樣落去[CTRL:F9:34]攞唔到冠軍㗎[CTRL:FD]」"
+  },
+  {
+    "id": "bank6_extra_ED09",
+    "zh_hk": "呢支球隊[CTRL:F9:3A]個個盤球技術[CTRL:F9:34]都好高，所以比較[CTRL:F9:35]依賴個人技術[CTRL:FD]。"
+  },
+  {
+    "id": "bank6_extra_ED36",
+    "zh_hk": "[CTRL:FC]每個人都要睇實對手[CTRL:FD]。"
+  },
+  {
+    "id": "bank6_extra_ED7F",
+    "zh_hk": "呢支球隊[CTRL:F9:3A]身體對抗一般，[CTRL:F9:37]射門力量都唔算強，[CTRL:F9:32]但千祈唔好大意[CTRL:FD]呀！"
+  },
+  {
+    "id": "bank6_extra_EDFE",
+    "zh_hk": "呢支球隊[CTRL:F9:3A]擅長由自己龍門前[CTRL:F9:38]發動反擊，[CTRL:F9:36]呢招好犀利[CTRL:FD]。"
+  },
+  {
+    "id": "bank6_extra_EE26",
+    "zh_hk": "[CTRL:FC]唔可以畀對方[CTRL:F9:3A]長傳成功[CTRL:FD]呀！"
+  },
+  {
+    "id": "bank6_extra_EE3A",
+    "zh_hk": "要同邊個傾？"
+  },
+  {
+    "id": "bank6_extra_EE45",
+    "zh_hk": "─     ─"
+  },
+  {
+    "id": "bank6_extra_EE4D",
+    "zh_hk": "用方向鍵揀"
+  },
+  {
+    "id": "bank6_extra_EE57",
+    "zh_hk": "按A鍵傾偈"
+  },
+  {
+    "id": "bank6_extra_EE61",
+    "zh_hk": "第16屆 全國中學生足球大賽"
+  },
+  {
+    "id": "bank6_extra_EE7C",
+    "zh_hk": "第1屆 法國國際世青足球大賽"
+  },
+  {
+    "id": "bank6_extra_EE95",
+    "zh_hk": "第 1 場"
+  },
+  {
+    "id": "bank6_extra_EE9E",
+    "zh_hk": "第 2 場"
+  },
+  {
+    "id": "bank6_extra_EEA7",
+    "zh_hk": "第 3 場"
+  },
+  {
+    "id": "bank6_extra_EEB0",
+    "zh_hk": "第 4 場"
+  },
+  {
+    "id": "bank6_extra_EEB9",
+    "zh_hk": "第 5 場"
+  },
+  {
+    "id": "bank6_extra_EEC2",
+    "zh_hk": "第 6 場"
+  },
+  {
+    "id": "bank6_extra_EECB",
+    "zh_hk": "準決賽"
+  },
+  {
+    "id": "bank6_extra_EED4",
+    "zh_hk": "決賽"
+  },
+  {
+    "id": "bank6_extra_EEDD",
+    "zh_hk": "練習賽"
+  },
+  {
+    "id": "bank6_extra_EEE6",
+    "zh_hk": "       "
+  },
+  {
+    "id": "bank6_extra_EF01",
+    "zh_hk": "積分表"
+  },
+  {
+    "id": "bank6_extra_EF16",
+    "zh_hk": "────"
+  },
+  {
+    "id": "bank6_extra_EF1E",
+    "zh_hk": "使唔使換人？"
+  },
+  {
+    "id": "bank6_extra_EF2E",
+    "zh_hk": " 係"
+  },
+  {
+    "id": "bank6_extra_EF32",
+    "zh_hk": "唔使"
+  },
+  {
+    "id": "bank6_extra_EF36",
+    "zh_hk": "分組賽……出線喇"
+  },
+  {
+    "id": "bank6_extra_EF42",
+    "zh_hk": "分組賽……出局喇"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "story_message_00",
+    "zh_hk": "隊長石田的球技[CTRL:F9:35]相當出色。[CTRL:F9:34]還有前鋒武井的[CTRL:F9:36]魚躍頭槌，務必小心[CTRL:FD]啊！",
+    "review_terms": [
+      {
+        "jp": "いしだ",
+        "candidate": "石田",
+        "status": "TODO_VERIFY"
+      },
+      {
+        "jp": "たけい",
+        "candidate": "武井",
+        "status": "TODO_VERIFY"
+      }
+    ]
+  },
+  {
+    "id": "story_message_01",
+    "opponent_name_id": 62,
+    "zh_hk": "[CTRL:FB]是[CTRL:F9:37]重視防守的球隊，[CTRL:F9:38]後衛[CTRL:FA:0E]有個[CTRL:F9:32]「王牌剋星」的[CTRL:FD]外號。"
+  },
+  {
+    "id": "story_message_02",
+    "zh_hk": "立花兄弟的[CTRL:F9:36]空中足球，[CTRL:F9:36]必須格外小心[CTRL:FD]啊！"
+  },
+  {
+    "id": "story_message_03",
+    "zh_hk": "[CTRL:FB]是[CTRL:F9:39]擁有八名[CTRL:FA:14]待過的明和FC[CTRL:F9:33]舊球員[CTRL:F9:36]的[CTRL:FD]球隊。"
+  },
+  {
+    "id": "story_message_04",
+    "opponent_name_id": 65,
+    "zh_hk": "[CTRL:FB]本屆[CTRL:F9:35]雖是首次參賽，[CTRL:F9:37]卻至今一球未失，[CTRL:F9:34]是防守嚴密的[CTRL:FD]球隊。"
+  },
+  {
+    "id": "story_message_05",
+    "opponent_name_id": 66,
+    "zh_hk": "[CTRL:FB]的[CTRL:F9:3C]團隊配合極為出色，[CTRL:F9:34]而且隊長[CTRL:FA:13]的[CTRL:F9:32]控球能力數一數二[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_06",
+    "zh_hk": "事到如今，[CTRL:F9:39]瑣碎的話不多說了。[CTRL:F9:36]拿出你們全部本領，[CTRL:F9:33]全力奮戰[CTRL:FD]吧！"
+  },
+  {
+    "id": "story_message_07",
+    "zh_hk": "我們的集訓，[CTRL:F9:35]只剩下和[CTRL:FA:43]高中部[CTRL:F9:34]的最後一場比賽[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_08",
+    "zh_hk": "[CTRL:FC]要是和這種對手[CTRL:F9:36]都無法平分秋色，[CTRL:F9:33]到了歐洲遠征，[CTRL:F9:32]一場也贏不了[CTRL:FD]啊！"
+  },
+  {
+    "id": "story_message_09",
+    "zh_hk": "[CTRL:FC]另外，一直以教練身分[CTRL:F9:32]關照這支球隊的[CTRL:F9:36][CTRL:FA:19]，也決定[CTRL:F9:34]登記為球員[CTRL:FD]了。"
+  },
+  {
+    "id": "story_message_0A",
+    "zh_hk": "[CTRL:FC]以上[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_0B",
+    "zh_hk": "在會議[CTRL:F9:39]開始之前[CTRL:FD]，"
+  },
+  {
+    "id": "story_message_0C",
+    "zh_hk": "做得好！[CTRL:F9:3A]看來你們的實力[CTRL:F9:39]又更上一層[CTRL:FD]了。"
+  },
+  {
+    "id": "story_message_0D",
+    "zh_hk": "這次大賽結束後，[CTRL:F9:35]又要和大家分別，[CTRL:F9:33]但我今後仍會代表全日本，[CTRL:F9:32]披著日之丸戰袍作戰[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_0E",
+    "zh_hk": "阻止[CTRL:FA:20]和[CTRL:FA:21][CTRL:F9:36]這兩人的表現，[CTRL:F9:33]讓中場按我方步調[CTRL:F9:32]推進比賽[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_0F",
+    "zh_hk": "事到如今，[CTRL:F9:39]瑣碎的話不多說了。[CTRL:F9:36]拿出你們全部本領，[CTRL:F9:33]全力奮戰[CTRL:FD]吧！"
+  },
+  {
+    "id": "story_message_10",
+    "zh_hk": "大家，[CTRL:F9:3D]先拿下首戰[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_11",
+    "zh_hk": "好，差不多該[CTRL:F9:39]出發啦，各位[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_12",
+    "zh_hk": "論鬥志和氣魄，[CTRL:F9:35]我們也不會輸[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_13",
+    "zh_hk": "那對猴子搭檔，[CTRL:F9:37]就讓我來收拾[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_14",
+    "zh_hk": "大賽也進入中段了，[CTRL:F9:34]大家繃緊神經上吧[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_15",
+    "zh_hk": "接下來才是真正的[CTRL:F9:35]戰鬥！[CTRL:F9:3B]上吧，各位[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_16",
+    "zh_hk": "贏了這場就進決賽了，[CTRL:F9:33]加油吧[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_17",
+    "zh_hk": "各位，這場比賽[CTRL:F9:37]拿下來，贏得三連霸[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_18",
+    "zh_hk": "好……出發吧[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_19",
+    "zh_hk": "好，各位！[CTRL:F9:3B]一定要從預賽小組出線[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1A",
+    "zh_hk": "身為日本代表，[CTRL:F9:34]拜託了，各位[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1B",
+    "zh_hk": "就算只能上場十分鐘，[CTRL:F9:37]我也會[CTRL:F9:37]竭盡全力[CTRL:F9:37]奮戰到底[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1C",
+    "zh_hk": "全日本的球門，[CTRL:F9:37]由我來守[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1D",
+    "zh_hk": "上吧，各位！[CTRL:F9:3A]打起精神進攻[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1E",
+    "zh_hk": "好……出發吧[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_1F",
+    "zh_hk": "各位，這場比賽[CTRL:F9:37]要當成世界盃決賽[CTRL:F9:33]來拚[CTRL:FD]！"
+  },
+  {
+    "id": "story_message_20",
+    "zh_hk": "對方陣中有足球天才[CTRL:F9:32]胡安·[CTRL:FA:1C]，[CTRL:F9:32]想必擁有超乎常規的[CTRL:F9:32]攻擊力。不過[CTRL:FD]，"
+  },
+  {
+    "id": "story_message_21",
+    "zh_hk": "[CTRL:FC]只要能壓制住[CTRL:FA:1C]，[CTRL:F9:34]就有勝算[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_22",
+    "zh_hk": "南美球隊[CTRL:F9:38]在個人技術方面[CTRL:F9:37]實力出眾。[CTRL:F9:33]大家各自盯緊對手[CTRL:FD]，"
+  },
+  {
+    "id": "story_message_23",
+    "zh_hk": "[CTRL:FC]別讓對方有空檔[CTRL:FD]！[CTRL:FD]"
+  },
+  {
+    "id": "story_message_24",
+    "zh_hk": "對手[CTRL:F9:3C]對自己的防守[CTRL:F9:35]抱有絕對信心。[CTRL:F9:37]如何攻破它[CTRL:FD]，"
+  },
+  {
+    "id": "story_message_25",
+    "zh_hk": "[CTRL:FC]就是本場比賽的關鍵[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_26",
+    "opponent_name_id": 71,
+    "zh_hk": "[CTRL:FB]不愧是[CTRL:F9:39]足球發源地的球隊，[CTRL:F9:35]基本功十分紮實[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_27",
+    "zh_hk": "[CTRL:FC]他們每個球員[CTRL:F9:39]射門力量都很強，[CTRL:F9:38]所以在球門附近[CTRL:F9:34]別讓他們起腳[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_28",
+    "zh_hk": "這支球隊[CTRL:F9:3A]一看到機會，就會[CTRL:F9:32]發動猛烈攻勢[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_29",
+    "zh_hk": "[CTRL:FC]關鍵是別讓對手[CTRL:F9:38]掌握比賽步調[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_2A",
+    "zh_hk": "這是擅長傳球配合的球隊，[CTRL:F9:32]也就是說全隊攻守[CTRL:F9:33]相當均衡[CTRL:FD]。"
+  },
+  {
+    "id": "story_message_2B",
+    "zh_hk": "這支球隊[CTRL:F9:3A]以個人技術為主，[CTRL:F9:36]習慣單打獨鬥。"
+  }
+]

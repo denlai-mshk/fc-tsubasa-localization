@@ -1,0 +1,19 @@
+[
+  {
+    "descriptor_ids": [
+      63763,
+      63865
+    ],
+    "raw_hex": "5D020C283A37",
+    "zh_hk": "怎麼辦",
+    "native_suffix_hex": "37"
+  },
+  {
+    "descriptor_ids": [
+      63809
+    ],
+    "raw_hex": "592915E88C37",
+    "zh_hk": "傳給誰",
+    "native_suffix_hex": "37"
+  }
+]

@@ -1,0 +1,64 @@
+.org $FFDA
+SEI
+CLD
+LDA #$00
+STA $2000
+STA $2001
+STA $E000
+LDA #$80
+STA $A001
+LDA #$47
+STA $8000
+LDA #$10
+STA $8001
+JMP $A000
+
+.org $A000
+LDX #$FF
+TXS
+LDA #$00
+STA $93
+STA $9E
+LDX #$00
+copy_mapper:
+LDA $A100,X
+STA $6200,X
+INX
+BNE copy_mapper
+JSR $A200
+LDA #$40
+STA $8000
+LDA #$00
+STA $8001
+LDA #$41
+STA $8000
+LDA #$02
+STA $8001
+LDA #$42
+STA $8000
+LDA #$00
+STA $8001
+LDA #$43
+STA $8000
+LDA #$01
+STA $8001
+LDA #$44
+STA $8000
+LDA #$02
+STA $8001
+LDA #$45
+STA $8000
+LDA #$03
+STA $8001
+LDA #$00
+STA $A000
+; Return through the fixed native wrapper after it replaces the bank at $A000.
+LDA #$80
+PHA
+LDA #$9A
+PHA
+LDA #$00
+JMP $83C5
+
+.org $A200
+RTS

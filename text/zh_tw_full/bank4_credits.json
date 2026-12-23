@@ -1,0 +1,337 @@
+[
+  {
+    "id": "credits_002_0",
+    "raw_jp": "とうじょうじんぶつ",
+    "zh_hk": "登場人物"
+  },
+  {
+    "id": "credits_006_0",
+    "raw_jp": "ぜんにほん[CTRL:F0:67]",
+    "zh_hk": "全日本[CTRL:F0:67]"
+  },
+  {
+    "id": "credits_006_1",
+    "raw_jp": "おおぞら [CTRL:F0:01]",
+    "zh_hk": "大空翼"
+  },
+  {
+    "id": "credits_007_0",
+    "raw_jp": "[CTRL:F0:18] たろう",
+    "zh_hk": "岬太郎"
+  },
+  {
+    "id": "credits_008_0",
+    "raw_jp": "[CTRL:F0:14] こじろう",
+    "zh_hk": "日向小次郎"
+  },
+  {
+    "id": "credits_009_0",
+    "raw_jp": "[CTRL:F0:16] けん",
+    "zh_hk": "若島津健"
+  },
+  {
+    "id": "credits_010_0",
+    "raw_jp": "たちばな [CTRL:F0:0F]",
+    "zh_hk": "立花政夫"
+  },
+  {
+    "id": "credits_011_0",
+    "raw_jp": "たちばな [CTRL:F0:10]",
+    "zh_hk": "立花和夫"
+  },
+  {
+    "id": "credits_012_0",
+    "raw_jp": "[CTRL:F0:11] ひろし",
+    "zh_hk": "次藤洋"
+  },
+  {
+    "id": "credits_013_0",
+    "raw_jp": "[CTRL:F0:06] しんご",
+    "zh_hk": "高杉真吾"
+  },
+  {
+    "id": "credits_014_0",
+    "raw_jp": "[CTRL:F0:0E] まこと",
+    "zh_hk": "早田誠"
+  },
+  {
+    "id": "credits_015_0",
+    "raw_jp": "[CTRL:F0:04] まもる",
+    "zh_hk": "井澤守"
+  },
+  {
+    "id": "credits_016_0",
+    "raw_jp": "[CTRL:F0:13] ひかる",
+    "zh_hk": "松山光"
+  },
+  {
+    "id": "credits_017_0",
+    "raw_jp": "[CTRL:F0:05] りょう",
+    "zh_hk": "石崎了"
+  },
+  {
+    "id": "credits_018_0",
+    "raw_jp": "[CTRL:F0:15] タケシ",
+    "zh_hk": "澤田健"
+  },
+  {
+    "id": "credits_019_0",
+    "raw_jp": "[CTRL:F0:12] みつる",
+    "zh_hk": "佐野滿"
+  },
+  {
+    "id": "credits_020_0",
+    "raw_jp": "[CTRL:F0:03] はじめ",
+    "zh_hk": "瀧一"
+  },
+  {
+    "id": "credits_021_0",
+    "raw_jp": "[CTRL:F0:1B] しゅん",
+    "zh_hk": "新田瞬"
+  },
+  {
+    "id": "credits_022_0",
+    "raw_jp": "[CTRL:F0:17] かずき",
+    "zh_hk": "反町一樹"
+  },
+  {
+    "id": "credits_023_0",
+    "raw_jp": "[CTRL:F0:02] てっぺい",
+    "zh_hk": "來生哲兵"
+  },
+  {
+    "id": "credits_024_0",
+    "raw_jp": "[CTRL:F0:07] ゆうぞう",
+    "zh_hk": "森崎有三"
+  },
+  {
+    "id": "credits_025_0",
+    "raw_jp": "[CTRL:F0:1A] げんぞう",
+    "zh_hk": "若林源三"
+  },
+  {
+    "id": "credits_026_0",
+    "raw_jp": "[CTRL:F0:19] じゅん",
+    "zh_hk": "三杉淳"
+  },
+  {
+    "id": "credits_028_0",
+    "raw_jp": "かたぎり むねまさ",
+    "zh_hk": "片桐宗正"
+  },
+  {
+    "id": "credits_029_0",
+    "raw_jp": "[CTRL:F0:5E] たつお",
+    "zh_hk": "見上辰夫"
+  },
+  {
+    "id": "credits_031_0",
+    "raw_jp": "ロベルトほんごう",
+    "zh_hk": "羅伯特本鄉"
+  },
+  {
+    "id": "credits_033_0",
+    "raw_jp": "なかざわ [CTRL:F0:5D]",
+    "zh_hk": "中澤早苗"
+  },
+  {
+    "id": "credits_034_0",
+    "raw_jp": "すぎもと くみ",
+    "zh_hk": "杉本久美"
+  },
+  {
+    "id": "credits_035_0",
+    "raw_jp": "おおば やよい",
+    "zh_hk": "大葉彌生"
+  },
+  {
+    "id": "credits_036_0",
+    "raw_jp": "はやかわ あづみ",
+    "zh_hk": "早川杏美"
+  },
+  {
+    "id": "credits_039_0",
+    "raw_jp": "[CTRL:F0:4F][CTRL:F0:67]",
+    "zh_hk": "[CTRL:F0:4F][CTRL:F0:67]"
+  },
+  {
+    "id": "credits_039_1",
+    "raw_jp": "カール ハインツ [CTRL:F0:22]",
+    "zh_hk": "卡爾·海因茲·施奈德"
+  },
+  {
+    "id": "credits_040_0",
+    "raw_jp": "フランツ [CTRL:F0:25]",
+    "zh_hk": "法蘭茲·舍斯特"
+  },
+  {
+    "id": "credits_041_0",
+    "raw_jp": "マンフレート [CTRL:F0:24]",
+    "zh_hk": "曼弗雷德·馬格斯"
+  },
+  {
+    "id": "credits_042_0",
+    "raw_jp": "ヘルマン [CTRL:F0:23]",
+    "zh_hk": "赫爾曼·卡爾茲"
+  },
+  {
+    "id": "credits_043_0",
+    "raw_jp": "デューター[CTRL:F0:26]",
+    "zh_hk": "迪特·穆勒"
+  },
+  {
+    "id": "credits_046_0",
+    "raw_jp": "[CTRL:F0:4E][CTRL:F0:67]",
+    "zh_hk": "[CTRL:F0:4E][CTRL:F0:67]"
+  },
+  {
+    "id": "credits_046_1",
+    "raw_jp": "エル シド [CTRL:F0:20]",
+    "zh_hk": "艾爾·西德·皮耶爾"
+  },
+  {
+    "id": "credits_047_0",
+    "raw_jp": "ルイ [CTRL:F0:21]",
+    "zh_hk": "路易·拿破崙"
+  },
+  {
+    "id": "credits_050_0",
+    "raw_jp": "[CTRL:F0:44][CTRL:F0:67]",
+    "zh_hk": "[CTRL:F0:44][CTRL:F0:67]"
+  },
+  {
+    "id": "credits_050_1",
+    "raw_jp": "ファン [CTRL:F0:1C]",
+    "zh_hk": "胡安·迪亞斯"
+  },
+  {
+    "id": "credits_051_0",
+    "raw_jp": "アラン [CTRL:F0:1D]",
+    "zh_hk": "阿蘭·巴斯卡"
+  },
+  {
+    "id": "credits_054_0",
+    "raw_jp": "[CTRL:F0:46][CTRL:F0:67]",
+    "zh_hk": "[CTRL:F0:46][CTRL:F0:67]"
+  },
+  {
+    "id": "credits_054_1",
+    "raw_jp": "ジノ [CTRL:F0:1F]",
+    "zh_hk": "吉諾·赫南德"
+  },
+  {
+    "id": "credits_057_0",
+    "raw_jp": "[CTRL:F0:45][CTRL:F0:67]",
+    "zh_hk": "[CTRL:F0:45][CTRL:F0:67]"
+  },
+  {
+    "id": "credits_057_1",
+    "raw_jp": "ラモン [CTRL:F0:1E]",
+    "zh_hk": "拉蒙·維多利諾"
+  },
+  {
+    "id": "credits_065_0",
+    "raw_jp": "げんさく",
+    "zh_hk": "原作"
+  },
+  {
+    "id": "credits_067_0",
+    "raw_jp": "たかはし よういち",
+    "zh_hk": "高橋陽一"
+  },
+  {
+    "id": "credits_075_0",
+    "raw_jp": "スタッフ",
+    "zh_hk": "製作人員"
+  },
+  {
+    "id": "credits_079_0",
+    "raw_jp": "キャラクターデザイン",
+    "zh_hk": "角色設計"
+  },
+  {
+    "id": "credits_079_1",
+    "raw_jp": "にわかまる",
+    "zh_hk": "NIWAKAMARU"
+  },
+  {
+    "id": "credits_080_0",
+    "raw_jp": "すうじ",
+    "zh_hk": "SUUJI"
+  },
+  {
+    "id": "credits_081_0",
+    "raw_jp": "やましみず あきら",
+    "zh_hk": "山清水明"
+  },
+  {
+    "id": "credits_082_0",
+    "raw_jp": "うま",
+    "zh_hk": "UMA"
+  },
+  {
+    "id": "credits_083_0",
+    "raw_jp": "らんまる",
+    "zh_hk": "RANMARU"
+  },
+  {
+    "id": "credits_084_0",
+    "raw_jp": "ぱーこ",
+    "zh_hk": "PAAKO"
+  },
+  {
+    "id": "credits_087_0",
+    "raw_jp": "プランナー",
+    "zh_hk": "企劃"
+  },
+  {
+    "id": "credits_087_1",
+    "raw_jp": "あかい きつね",
+    "zh_hk": "AKAI KITSUNE"
+  },
+  {
+    "id": "credits_088_0",
+    "raw_jp": "ファイターおとみ",
+    "zh_hk": "FIGHTER OTOMI"
+  },
+  {
+    "id": "credits_089_0",
+    "raw_jp": "にわかまる",
+    "zh_hk": "NIWAKAMARU"
+  },
+  {
+    "id": "credits_090_0",
+    "raw_jp": "うま",
+    "zh_hk": "UMA"
+  },
+  {
+    "id": "credits_093_0",
+    "raw_jp": "プログラマー",
+    "zh_hk": "程式"
+  },
+  {
+    "id": "credits_093_1",
+    "raw_jp": "よっちん",
+    "zh_hk": "YOCCHIN"
+  },
+  {
+    "id": "credits_094_0",
+    "raw_jp": "えいけん",
+    "zh_hk": "EIKEN"
+  },
+  {
+    "id": "credits_095_0",
+    "raw_jp": "ました",
+    "zh_hk": "MASHITA"
+  },
+  {
+    "id": "credits_098_0",
+    "raw_jp": "サウンド",
+    "zh_hk": "音效"
+  },
+  {
+    "id": "credits_098_1",
+    "raw_jp": "モアやまさん",
+    "zh_hk": "MOA YAMASAN"
+  }
+]

@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "commentary_CD03",
+    "zh_hk": "[CTRL:F2]的"
+  },
+  {
+    "id": "commentary_CD06",
+    "zh_hk": "[CTRL:F2]"
+  },
+  {
+    "id": "commentary_CD09",
+    "zh_hk": "向[CTRL:F2]"
+  },
+  {
+    "id": "commentary_CD0C",
+    "zh_hk": "撞上[CTRL:F2]"
+  },
+  {
+    "id": "commentary_CD14",
+    "zh_hk": "把[CTRL:F2]"
+  },
+  {
+    "id": "commentary_CD17",
+    "zh_hk": "[CTRL:F0]"
+  },
+  {
+    "id": "commentary_CD19",
+    "zh_hk": "第[CTRL:F8]位主罰的是"
+  },
+  {
+    "id": "commentary_CD1F",
+    "zh_hk": "[CTRL:F0]的"
+  },
+  {
+    "id": "commentary_CD22",
+    "zh_hk": "[CTRL:F0] [CTRL:FC]的"
+  },
+  {
+    "id": "commentary_CD28",
+    "zh_hk": "向[CTRL:F0]"
+  },
+  {
+    "id": "commentary_CD2B",
+    "zh_hk": "把[CTRL:F0]"
+  },
+  {
+    "id": "commentary_CD2E",
+    "zh_hk": "[CTRL:FC]！"
+  },
+  {
+    "id": "commentary_CD31",
+    "zh_hk": "[CTRL:FD]！"
+  },
+  {
+    "id": "commentary_CD34",
+    "zh_hk": "衝向[CTRL:FD]！"
+  },
+  {
+    "id": "commentary_CD3B",
+    "zh_hk": "[CTRL:FD]來了！"
+  },
+  {
+    "id": "commentary_CD41",
+    "zh_hk": "撞開了對手……！"
+  },
+  {
+    "id": "commentary_CD4F",
+    "zh_hk": "撞飛了對手……！"
+  },
+  {
+    "id": "commentary_CD5E",
+    "zh_hk": "球勢減弱了……！"
+  },
+  {
+    "id": "commentary_CD6D",
+    "zh_hk": "來了！"
+  },
+  {
+    "id": "commentary_CD71",
+    "zh_hk": "球勢也在減弱！"
+  },
+  {
+    "id": "commentary_CD80",
+    "zh_hk": "球被搶走了！"
+  },
+  {
+    "id": "commentary_CD8F",
+    "zh_hk": "漂亮過人！"
+  },
+  {
+    "id": "commentary_CD97",
+    "zh_hk": "勉強過掉了！"
+  },
+  {
+    "id": "commentary_CDA2",
+    "zh_hk": "被閃過了！"
+  },
+  {
+    "id": "commentary_CDAA",
+    "zh_hk": "千鈞一髮之際"
+  },
+  {
+    "id": "commentary_CDB3",
+    "zh_hk": "[CTRL:F4]領先下"
+  },
+  {
+    "id": "commentary_CDBB",
+    "zh_hk": "進入下半場！"
+  },
+  {
+    "id": "commentary_CDC9",
+    "zh_hk": "[CTRL:EE]領先下"
+  },
+  {
+    "id": "commentary_CDD1",
+    "zh_hk": "比賽仍是平手"
+  },
+  {
+    "id": "commentary_CDDE",
+    "zh_hk": "[CTRL:F4]"
+  },
+  {
+    "id": "commentary_CDE0",
+    "zh_hk": "形成了爭奪球……！"
+  },
+  {
+    "id": "commentary_CDEE",
+    "zh_hk": "強悍的[CTRL:FC]！"
+  },
+  {
+    "id": "commentary_CDF6",
+    "zh_hk": "然而"
+  },
+  {
+    "id": "commentary_CDFA",
+    "zh_hk": "嗯……嗯…………"
+  },
+  {
+    "id": "commentary_CE04",
+    "zh_hk": "把[CTRL:EE]"
+  },
+  {
+    "id": "commentary_CE07",
+    "zh_hk": "  呼呼····"
+  },
+  {
+    "id": "commentary_CE15",
+    "zh_hk": "擊敗了……！"
+  },
+  {
+    "id": "commentary_CE1F",
+    "zh_hk": "可是搆不到！"
+  },
+  {
+    "id": "commentary_CE29",
+    "zh_hk": "休想過我！"
+  },
+  {
+    "id": "commentary_CE30",
+    "zh_hk": "過不去！"
+  },
+  {
+    "id": "commentary_CE36",
+    "zh_hk": "試圖過人！"
+  },
+  {
+    "id": "commentary_CE3E",
+    "zh_hk": "八強"
+  },
+  {
+    "id": "commentary_CE43",
+    "zh_hk": "被彈飛了……！"
+  },
+  {
+    "id": "commentary_CE4F",
+    "zh_hk": "因被彈開"
+  },
+  {
+    "id": "commentary_CE5A",
+    "zh_hk": "把對手彈飛了……！"
+  },
+  {
+    "id": "commentary_CE65",
+    "zh_hk": "因彈開對手"
+  },
+  {
+    "id": "commentary_CE6F",
+    "zh_hk": "晉級了……！"
+  },
+  {
+    "id": "commentary_CE79",
+    "zh_hk": "被撞飛了……！"
+  },
+  {
+    "id": "commentary_CE84",
+    "zh_hk": "撞飛了……！"
+  },
+  {
+    "id": "commentary_CE8E",
+    "zh_hk": "迎了上去！"
+  },
+  {
+    "id": "commentary_CE98",
+    "zh_hk": "衝過來了！"
+  },
+  {
+    "id": "commentary_CEA0",
+    "zh_hk": "上前截球！"
+  },
+  {
+    "id": "commentary_CEAA",
+    "zh_hk": "過來截球了！"
+  },
+  {
+    "id": "commentary_CEB2",
+    "zh_hk": "衝散了人牆……！"
+  },
+  {
+    "id": "commentary_CEBF",
+    "zh_hk": "不讓你[CTRL:EF]！"
+  },
+  {
+    "id": "commentary_CEC6",
+    "zh_hk": "[CTRL:EF]不了！"
+  },
+  {
+    "id": "commentary_CECD",
+    "zh_hk": "趁著空檔"
+  },
+  {
+    "id": "commentary_CED4",
+    "zh_hk": "[CTRL:F1]"
+  },
+  {
+    "id": "commentary_CED6",
+    "zh_hk": "四強"
+  },
+  {
+    "id": "commentary_CEDB",
+    "zh_hk": "決賽"
+  },
+  {
+    "id": "commentary_CEE3",
+    "zh_hk": "真是一場……白熱化的"
+  },
+  {
+    "id": "commentary_CEEF",
+    "zh_hk": "精彩對決！"
+  },
+  {
+    "id": "commentary_CEFB",
+    "zh_hk": "[CTRL:F4]奪冠啦！"
+  },
+  {
+    "id": "commentary_CF05",
+    "zh_hk": "撲向了球！"
+  },
+  {
+    "id": "commentary_CF13",
+    "zh_hk": "朝球衝過來！"
+  },
+  {
+    "id": "commentary_CF20",
+    "zh_hk": "球被彈開"
+  },
+  {
+    "id": "commentary_CF2B",
+    "zh_hk": "拿到球了！"
+  },
+  {
+    "id": "commentary_CF35",
+    "zh_hk": "球被搶走了！"
+  },
+  {
+    "id": "commentary_CF44",
+    "zh_hk": "截下皮球！"
+  },
+  {
+    "id": "commentary_CF4E",
+    "zh_hk": "南葛和東邦"
+  },
+  {
+    "id": "commentary_CF58",
+    "zh_hk": "並列冠軍！"
+  },
+  {
+    "id": "commentary_CF63",
+    "zh_hk": "過來截球了！"
+  },
+  {
+    "id": "commentary_CF70",
+    "zh_hk": "[CTRL:F4]敗北……！"
+  },
+  {
+    "id": "commentary_CF7A",
+    "zh_hk": "[CTRL:EE]把[CTRL:F4]"
+  },
+  {
+    "id": "commentary_CF7F",
+    "zh_hk": "   嗚！"
+  },
+  {
+    "id": "commentary_CF88",
+    "zh_hk": "  沒法傳球！"
+  },
+  {
+    "id": "commentary_CF93",
+    "zh_hk": "[CTRL:F5]"
+  },
+  {
+    "id": "commentary_CF95",
+    "zh_hk": "射偏了……！"
+  },
+  {
+    "id": "commentary_CF9D",
+    "zh_hk": "快點開始嘛……"
+  },
+  {
+    "id": "commentary_CFA9",
+    "zh_hk": "  嘖！"
+  },
+  {
+    "id": "commentary_CFB1",
+    "zh_hk": " 壞心眼！！"
+  },
+  {
+    "id": "commentary_CFBB",
+    "zh_hk": "  耍詐！！"
+  },
+  {
+    "id": "commentary_CFC5",
+    "zh_hk": "傳球！！"
+  },
+  {
+    "id": "commentary_CFCA",
+    "zh_hk": "好，比賽開始！"
+  },
+  {
+    "id": "commentary_CFD7",
+    "zh_hk": "世紀之戰開球！"
+  },
+  {
+    "id": "commentary_CFE5",
+    "zh_hk": "由[CTRL:F5]開球"
+  },
+  {
+    "id": "commentary_CFF0",
+    "zh_hk": "比賽開始！"
+  },
+  {
+    "id": "commentary_CFFA",
+    "zh_hk": "那麼，下半場"
+  },
+  {
+    "id": "commentary_D005",
+    "zh_hk": "開始！"
+  },
+  {
+    "id": "commentary_D00D",
+    "zh_hk": "加時賽"
+  },
+  {
+    "id": "commentary_D016",
+    "zh_hk": "加時賽下半場"
+  },
+  {
+    "id": "commentary_D024",
+    "zh_hk": "不愧是[CTRL:FE:13]！"
+  },
+  {
+    "id": "commentary_D02E",
+    "zh_hk": "[CTRL:F5]的"
+  },
+  {
+    "id": "commentary_D031",
+    "zh_hk": "開球了！"
+  },
+  {
+    "id": "commentary_D03A",
+    "zh_hk": "哎呀……犯規了……！"
+  },
+  {
+    "id": "commentary_D049",
+    "zh_hk": "向[CTRL:F5]"
+  },
+  {
+    "id": "commentary_D04C",
+    "zh_hk": "判給一個"
+  },
+  {
+    "id": "commentary_D057",
+    "zh_hk": "十二碼球！！"
+  },
+  {
+    "id": "commentary_D061",
+    "zh_hk": "主罰球員是"
+  },
+  {
+    "id": "commentary_D067",
+    "zh_hk": "[CTRL:F0]……！"
+  },
+  {
+    "id": "commentary_D06D",
+    "zh_hk": "[CTRL:F3]"
+  },
+  {
+    "id": "commentary_D06F",
+    "zh_hk": "十二碼球！"
+  },
+  {
+    "id": "commentary_D07A",
+    "zh_hk": "擋下我的[CTRL:EF]看看！！"
+  },
+  {
+    "id": "commentary_D089",
+    "zh_hk": " ………哎呀……"
+  },
+  {
+    "id": "commentary_D095",
+    "zh_hk": "進了！入球！"
+  },
+  {
+    "id": "commentary_D0A0",
+    "zh_hk": "比賽無情地以PK大戰"
+  },
+  {
+    "id": "commentary_D0AF",
+    "zh_hk": "畫上句號！"
+  },
+  {
+    "id": "commentary_D0BA",
+    "zh_hk": "雙方球隊"
+  },
+  {
+    "id": "commentary_D0C1",
+    "zh_hk": "雖然奮戰到底"
+  },
+  {
+    "id": "commentary_D0CC",
+    "zh_hk": "依然平手……"
+  },
+  {
+    "id": "commentary_D0D6",
+    "zh_hk": "勝負將交由"
+  },
+  {
+    "id": "commentary_D0E2",
+    "zh_hk": "PK大戰決定"
+  },
+  {
+    "id": "commentary_D0EA",
+    "zh_hk": "由各隊五名"
+  },
+  {
+    "id": "commentary_D0F5",
+    "zh_hk": "代表球員"
+  },
+  {
+    "id": "commentary_D104",
+    "zh_hk": "輪流主罰。"
+  },
+  {
+    "id": "commentary_D112",
+    "zh_hk": "若仍未能"
+  },
+  {
+    "id": "commentary_D11D",
+    "zh_hk": "分出勝負，"
+  },
+  {
+    "id": "commentary_D126",
+    "zh_hk": "便繼續逐人對決，"
+  },
+  {
+    "id": "commentary_D134",
+    "zh_hk": "直到其中一方射失"
+  },
+  {
+    "id": "commentary_D140",
+    "zh_hk": "為止。"
+  },
+  {
+    "id": "commentary_D148",
+    "zh_hk": "好，接下來"
+  },
+  {
+    "id": "commentary_D150",
+    "zh_hk": "進入PK大戰！"
+  },
+  {
+    "id": "commentary_D15C",
+    "zh_hk": "是[CTRL:F0]！"
+  },
+  {
+    "id": "commentary_D161",
+    "zh_hk": "下一位[CTRL:F5]"
+  },
+  {
+    "id": "commentary_D167",
+    "zh_hk": "[CTRL:F0]主罰十二碼！"
+  },
+  {
+    "id": "commentary_D170",
+    "zh_hk": "接下來"
+  },
+  {
+    "id": "commentary_D176",
+    "zh_hk": "進入突然死亡！"
+  },
+  {
+    "id": "commentary_D183",
+    "zh_hk": "出現了……！"
+  },
+  {
+    "id": "commentary_D189",
+    "zh_hk": "[CTRL:F7]！"
+  },
+  {
+    "id": "commentary_D18C",
+    "zh_hk": "衝啊啊啊…………！！"
+  },
+  {
+    "id": "commentary_D19E",
+    "zh_hk": "嗚喔喔喔…………！！"
+  },
+  {
+    "id": "commentary_D1B0",
+    "zh_hk": "看招啊啊…………！！"
+  },
+  {
+    "id": "commentary_D1C2",
+    "zh_hk": "喝呀啊啊…………！！"
+  },
+  {
+    "id": "commentary_D1D4",
+    "zh_hk": "喔喔喔喔…………！！"
+  },
+  {
+    "id": "commentary_D1E6",
+    "zh_hk": "嗚喔喔喔…………！！"
+  },
+  {
+    "id": "commentary_D1F8",
+    "zh_hk": "  就是現在！接招！"
+  },
+  {
+    "id": "commentary_D207",
+    "zh_hk": "    SHT！"
+  },
+  {
+    "id": "commentary_D213",
+    "zh_hk": "    HARR！"
+  },
+  {
+    "id": "commentary_D21F",
+    "zh_hk": "   IYAAA！"
+  },
+  {
+    "id": "commentary_D22C",
+    "zh_hk": "   FIRE……！"
+  },
+  {
+    "id": "commentary_D23B",
+    "zh_hk": "喔喔！"
+  },
+  {
+    "id": "commentary_D240",
+    "zh_hk": "次藤和"
+  },
+  {
+    "id": "commentary_D247",
+    "zh_hk": "立花兄弟的大絕招"
+  },
+  {
+    "id": "commentary_D256",
+    "zh_hk": "   出現了！"
+  },
+  {
+    "id": "commentary_D260",
+    "zh_hk": "立花兄弟的"
+  },
+  {
+    "id": "commentary_D26B",
+    "zh_hk": "雙人射門"
+  },
+  {
+    "id": "commentary_D274",
+    "zh_hk": " 體力不夠！！"
+  },
+  {
+    "id": "commentary_D281",
+    "zh_hk": "守住球門了！"
+  },
+  {
+    "id": "commentary_D28C",
+    "zh_hk": "不讓你[CTRL:EF]得分！"
+  },
+  {
+    "id": "commentary_D297",
+    "zh_hk": "把[CTRL:F7]"
+  },
+  {
+    "id": "commentary_D29A",
+    "zh_hk": "不讓它得逞！"
+  },
+  {
+    "id": "commentary_D2A2",
+    "zh_hk": "[CTRL:F7]"
+  },
+  {
+    "id": "commentary_D2A5",
+    "zh_hk": "不管用！"
+  },
+  {
+    "id": "commentary_D2AE",
+    "zh_hk": "搆不到！"
+  },
+  {
+    "id": "commentary_D2B5",
+    "zh_hk": "朝[CTRL:F6]的球門"
+  },
+  {
+    "id": "commentary_D2BD",
+    "zh_hk": "直插入網……！"
+  },
+  {
+    "id": "commentary_D2C9",
+    "zh_hk": "把[CTRL:F6]的球門"
+  },
+  {
+    "id": "commentary_D2D1",
+    "zh_hk": "一舉攻破……！"
+  },
+  {
+    "id": "commentary_D2DD",
+    "zh_hk": "[CTRL:F6]的球門"
+  },
+  {
+    "id": "commentary_D2E5",
+    "zh_hk": "被攻破了……！"
+  },
+  {
+    "id": "commentary_D2F0",
+    "zh_hk": "那麼遠的距離"
+  },
+  {
+    "id": "commentary_D2FA",
+    "zh_hk": "……太、太厲害了"
+  },
+  {
+    "id": "commentary_D305",
+    "zh_hk": "首開紀錄的是"
+  },
+  {
+    "id": "commentary_D30D",
+    "zh_hk": "[CTRL:F5]……！"
+  },
+  {
+    "id": "commentary_D312",
+    "zh_hk": "追平了……！"
+  },
+  {
+    "id": "commentary_D31A",
+    "zh_hk": "[CTRL:F6]"
+  },
+  {
+    "id": "commentary_D31D",
+    "zh_hk": "追上來了……！"
+  },
+  {
+    "id": "commentary_D326",
+    "zh_hk": "被追平了……！"
+  },
+  {
+    "id": "commentary_D330",
+    "zh_hk": "拉開到[CTRL:F9]球"
+  },
+  {
+    "id": "commentary_D337",
+    "zh_hk": "領先優勢擴大……！"
+  },
+  {
+    "id": "commentary_D346",
+    "zh_hk": "開場沒多久"
+  },
+  {
+    "id": "commentary_D350",
+    "zh_hk": "就在完場前夕"
+  },
+  {
+    "id": "commentary_D35E",
+    "zh_hk": "帽子戲法……！"
+  },
+  {
+    "id": "commentary_D36A",
+    "zh_hk": "[CTRL:F0]幹得好！"
+  },
+  {
+    "id": "commentary_D372",
+    "zh_hk": "雙重帽子戲法……！"
+  },
+  {
+    "id": "commentary_D381",
+    "zh_hk": "被上演了帽子戲法…！"
+  },
+  {
+    "id": "commentary_D390",
+    "zh_hk": "竟讓對方上演了"
+  },
+  {
+    "id": "commentary_D39C",
+    "zh_hk": "雙重帽子戲法……！"
+  },
+  {
+    "id": "commentary_D3A8",
+    "zh_hk": "擊中門柱"
+  },
+  {
+    "id": "commentary_D3B5",
+    "zh_hk": "  哎呀……！"
+  },
+  {
+    "id": "commentary_D3C0",
+    "zh_hk": "球爆開了！"
+  },
+  {
+    "id": "commentary_D3CD",
+    "zh_hk": "驚人的射門威力！"
+  },
+  {
+    "id": "commentary_D3DC",
+    "zh_hk": "[CTRL:FD]！"
+  },
+  {
+    "id": "commentary_D3E1",
+    "zh_hk": "輕鬆把球沒收…！"
+  },
+  {
+    "id": "commentary_D3F0",
+    "zh_hk": "   嗚！！"
+  },
+  {
+    "id": "commentary_D3F9",
+    "zh_hk": "輕鬆接住！"
+  },
+  {
+    "id": "commentary_D404",
+    "zh_hk": "衝向[CTRL:FD]！"
+  },
+  {
+    "id": "commentary_D40A",
+    "zh_hk": "但用手撲開了！"
+  },
+  {
+    "id": "commentary_D416",
+    "zh_hk": "呀啊啊啊…………！！"
+  },
+  {
+    "id": "commentary_D429",
+    "zh_hk": "出現了！[CTRL:F2]的"
+  },
+  {
+    "id": "commentary_D431",
+    "zh_hk": "秘技三角跳！"
+  },
+  {
+    "id": "commentary_D43C",
+    "zh_hk": "  這、這招是！"
+  },
+  {
+    "id": "commentary_D447",
+    "zh_hk": "  哇啊啊啊啊！"
+  },
+  {
+    "id": "commentary_D453",
+    "zh_hk": "抽球猛虎"
+  },
+  {
+    "id": "commentary_D45C",
+    "zh_hk": "雙人射門……！！！"
+  },
+  {
+    "id": "commentary_D46B",
+    "zh_hk": "去吧……！進……啊啊……！"
+  },
+  {
+    "id": "commentary_D47E",
+    "zh_hk": "接到傳球！"
+  },
+  {
+    "id": "commentary_D486",
+    "zh_hk": "撲向皮球！"
+  },
+  {
+    "id": "commentary_D490",
+    "zh_hk": "被截下了……！"
+  },
+  {
+    "id": "commentary_D49D",
+    "zh_hk": "是高空球！"
+  },
+  {
+    "id": "commentary_D4A7",
+    "zh_hk": "將這球"
+  },
+  {
+    "id": "commentary_D4AF",
+    "zh_hk": "順勢接應！"
+  },
+  {
+    "id": "commentary_D4B7",
+    "zh_hk": "撿到了！"
+  },
+  {
+    "id": "commentary_D4BD",
+    "zh_hk": "是低平球！"
+  },
+  {
+    "id": "commentary_D4C7",
+    "zh_hk": "配合球的走勢"
+  },
+  {
+    "id": "commentary_D4D3",
+    "zh_hk": "迎上去……！"
+  },
+  {
+    "id": "commentary_D4DB",
+    "zh_hk": "裁判正"
+  },
+  {
+    "id": "commentary_D4E6",
+    "zh_hk": "看著手錶！"
+  },
+  {
+    "id": "commentary_D4EC",
+    "zh_hk": "剩餘時間"
+  },
+  {
+    "id": "commentary_D4F4",
+    "zh_hk": "只剩[CTRL:FA]了！"
+  },
+  {
+    "id": "commentary_D4FB",
+    "zh_hk": "哎呀……就在此時"
+  },
+  {
+    "id": "commentary_D505",
+    "zh_hk": "哨聲響起……！"
+  },
+  {
+    "id": "commentary_D50F",
+    "zh_hk": "加時賽上半場"
+  },
+  {
+    "id": "commentary_D51C",
+    "zh_hk": "[CTRL:F0]"
+  },
+  {
+    "id": "commentary_D51F",
+    "zh_hk": "射進了！"
+  },
+  {
+    "id": "commentary_D525",
+    "zh_hk": "[CTRL:F0]！！"
+  },
+  {
+    "id": "commentary_D529",
+    "zh_hk": "強悍的[CTRL:FC]！"
+  },
+  {
+    "id": "commentary_D532",
+    "zh_hk": "消失了蹤影……！"
+  },
+  {
+    "id": "commentary_D540",
+    "zh_hk": "  看球！！[CTRL:FE:18]！！"
+  },
+  {
+    "id": "commentary_D550",
+    "zh_hk": "  我來啦！！[CTRL:FE:01]！！"
+  },
+  {
+    "id": "commentary_D560",
+    "zh_hk": "  上啦！！[CTRL:FE:10]！！"
+  },
+  {
+    "id": "commentary_D56F",
+    "zh_hk": "  我來啦！！哥哥！！"
+  },
+  {
+    "id": "commentary_D580",
+    "zh_hk": "  上啦！！[CTRL:FE:21]！！"
+  },
+  {
+    "id": "commentary_D58E",
+    "zh_hk": "  艾菲爾鐵塔攻勢！！"
+  },
+  {
+    "id": "commentary_D59E",
+    "zh_hk": "  上啦！！[CTRL:FE:20]！！"
+  },
+  {
+    "id": "commentary_D5AC",
+    "zh_hk": "  漂亮！！[CTRL:FE:01]！！"
+  },
+  {
+    "id": "commentary_D5BC",
+    "zh_hk": "  漂亮！！[CTRL:FE:18]！！"
+  },
+  {
+    "id": "commentary_D5CC",
+    "zh_hk": "  看球！！哥哥！！"
+  },
+  {
+    "id": "commentary_D5DD",
+    "zh_hk": "  漂亮！！[CTRL:FE:10]！！"
+  },
+  {
+    "id": "commentary_D5EC",
+    "zh_hk": "  漂亮！！[CTRL:FE:20]！！"
+  },
+  {
+    "id": "commentary_D5FA",
+    "zh_hk": "  看球！！[CTRL:FE:21]！！"
+  },
+  {
+    "id": "commentary_D608",
+    "zh_hk": "成功了！"
+  },
+  {
+    "id": "commentary_D60E",
+    "zh_hk": "[CTRL:FE:01]和[CTRL:FE:18]的"
+  },
+  {
+    "id": "commentary_D61A",
+    "zh_hk": "聯合進攻！"
+  },
+  {
+    "id": "commentary_D622",
+    "zh_hk": "雙子星攻擊！"
+  },
+  {
+    "id": "commentary_D62C",
+    "zh_hk": "[CTRL:FE:20]和"
+  },
+  {
+    "id": "commentary_D632",
+    "zh_hk": "[CTRL:FE:21]的"
+  },
+  {
+    "id": "commentary_D638",
+    "zh_hk": "艾菲爾鐵塔攻勢！"
+  },
+  {
+    "id": "commentary_D643",
+    "zh_hk": "不愧是全日本的"
+  },
+  {
+    "id": "commentary_D64F",
+    "zh_hk": "黃金搭檔！！"
+  },
+  {
+    "id": "commentary_D65A",
+    "zh_hk": "   糟了！！"
+  },
+  {
+    "id": "commentary_D666",
+    "zh_hk": "    咦！"
+  },
+  {
+    "id": "commentary_D671",
+    "zh_hk": "   什麼！！"
+  },
+  {
+    "id": "commentary_D67C",
+    "zh_hk": "   不可能！！"
+  },
+  {
+    "id": "commentary_D688",
+    "zh_hk": "怎會這樣！！"
+  },
+  {
+    "id": "commentary_D68E",
+    "zh_hk": "全日本的聯合進攻"
+  },
+  {
+    "id": "commentary_D69D",
+    "zh_hk": "竟然不管用！！"
+  },
+  {
+    "id": "commentary_D6A7",
+    "zh_hk": "全日本把法國的"
+  },
+  {
+    "id": "commentary_D6B4",
+    "zh_hk": "艾菲爾鐵塔攻勢"
+  },
+  {
+    "id": "commentary_D6BF",
+    "zh_hk": "擋下來了……！！"
+  },
+  {
+    "id": "commentary_D6C8",
+    "zh_hk": "嘿嘿嘿，哥哥"
+  },
+  {
+    "id": "commentary_D6D2",
+    "zh_hk": "偶爾也會失手的嘛！！"
+  },
+  {
+    "id": "commentary_D6E4",
+    "zh_hk": "  嘿、嘿嘿"
+  },
+  {
+    "id": "commentary_D6EF",
+    "zh_hk": "…………"
+  },
+  {
+    "id": "commentary_D6F6",
+    "zh_hk": "怎麼搞的！！[CTRL:FE:10]！！"
+  },
+  {
+    "id": "commentary_D704",
+    "zh_hk": "大空翼和岬太郎的"
+  },
+  {
+    "id": "commentary_D712",
+    "zh_hk": "  對不起啊，哥哥"
+  },
+  {
+    "id": "commentary_D721",
+    "zh_hk": "真是漫不經心的"
+  },
+  {
+    "id": "commentary_D72D",
+    "zh_hk": "立花兄弟啊"
+  },
+  {
+    "id": "commentary_D739",
+    "zh_hk": "給[CTRL:F1]"
+  },
+  {
+    "id": "commentary_D73C",
+    "zh_hk": "回敬[CTRL:EF]！"
+  },
+  {
+    "id": "commentary_D744",
+    "zh_hk": "沒有出手！"
+  },
+  {
+    "id": "commentary_D74D",
+    "zh_hk": "[CTRL:F2]等人"
+  },
+  {
+    "id": "commentary_D751",
+    "zh_hk": "回傳！"
+  },
+  {
+    "id": "commentary_D75A",
+    "zh_hk": "兩軍戰成平手"
+  },
+  {
+    "id": "commentary_D768",
+    "zh_hk": "勝負進入加時賽"
+  },
+  {
+    "id": "commentary_D777",
+    "zh_hk": "上啦！[CTRL:FE:14]！"
+  },
+  {
+    "id": "commentary_D782",
+    "zh_hk": "[CTRL:F4] [CTRL:EE]"
+  },
+  {
+    "id": "commentary_D786",
+    "zh_hk": "上前接球了……！"
+  },
+  {
+    "id": "commentary_D792",
+    "zh_hk": "巧妙閃過……！"
+  },
+  {
+    "id": "commentary_D79E",
+    "zh_hk": "是出其不意的[CTRL:EF]！"
+  },
+  {
+    "id": "commentary_D7A9",
+    "zh_hk": "雙方互不相讓"
+  },
+  {
+    "id": "commentary_D7B2",
+    "zh_hk": "有本事從我腳下搶走球嗎！"
+  },
+  {
+    "id": "commentary_D7C5",
+    "zh_hk": "怎麼樣！[CTRL:FE:01]！"
+  },
+  {
+    "id": "commentary_D7CE",
+    "zh_hk": "接招！剃刀鏟球！"
+  },
+  {
+    "id": "commentary_D7DF",
+    "zh_hk": "只要先進一球"
+  },
+  {
+    "id": "commentary_D7E7",
+    "zh_hk": "之後盯死[CTRL:FE:01]就行了！"
+  },
+  {
+    "id": "commentary_D7F7",
+    "zh_hk": "衝啊……！"
+  },
+  {
+    "id": "commentary_D7FF",
+    "zh_hk": "我們的空中絕技！"
+  },
+  {
+    "id": "commentary_D80E",
+    "zh_hk": "接招！老子的力量防守！"
+  },
+  {
+    "id": "commentary_D821",
+    "zh_hk": "好，就是現在"
+  },
+  {
+    "id": "commentary_D829",
+    "zh_hk": "讓你們見識比良戶"
+  },
+  {
+    "id": "commentary_D839",
+    "zh_hk": "真正的實力！"
+  },
+  {
+    "id": "commentary_D842",
+    "zh_hk": "嘎哈哈哈哈！"
+  },
+  {
+    "id": "commentary_D84D",
+    "zh_hk": "看到沒，這就是[CTRL:FE:12]和我的"
+  },
+  {
+    "id": "commentary_D85C",
+    "zh_hk": "聯合進攻！"
+  },
+  {
+    "id": "commentary_D867",
+    "zh_hk": "我可不會手下留情！"
+  },
+  {
+    "id": "commentary_D875",
+    "zh_hk": "[CTRL:FE:01]！"
+  },
+  {
+    "id": "commentary_D87A",
+    "zh_hk": "傳得好！澤田！"
+  },
+  {
+    "id": "commentary_D888",
+    "zh_hk": "接招！[CTRL:EE]！"
+  },
+  {
+    "id": "commentary_D890",
+    "zh_hk": "這就是我的"
+  },
+  {
+    "id": "commentary_D898",
+    "zh_hk": "[CTRL:F7]！！"
+  },
+  {
+    "id": "commentary_D89D",
+    "zh_hk": "抱歉，這場比賽"
+  },
+  {
+    "id": "commentary_D8A8",
+    "zh_hk": "我一球也不會讓你進！"
+  },
+  {
+    "id": "commentary_D8BB",
+    "zh_hk": "放馬過來！"
+  },
+  {
+    "id": "commentary_D8C3",
+    "zh_hk": "來幾個人都一樣！"
+  },
+  {
+    "id": "commentary_D8D1",
+    "zh_hk": " 決勝負吧！10號！"
+  },
+  {
+    "id": "commentary_D8E0",
+    "zh_hk": " 哼，就這點程度？"
+  },
+  {
+    "id": "commentary_D8EC",
+    "zh_hk": "怎會被你們這種貨色逮住"
+  },
+  {
+    "id": "commentary_D8FF",
+    "zh_hk": "本屆大賽"
+  },
+  {
+    "id": "commentary_D906",
+    "zh_hk": "我一球也不會失！"
+  },
+  {
+    "id": "commentary_D919",
+    "zh_hk": "的確是厲害的射門"
+  },
+  {
+    "id": "commentary_D928",
+    "zh_hk": "但對我已經不管用了！！"
+  },
+  {
+    "id": "commentary_D93A",
+    "zh_hk": " 決勝負吧！[CTRL:FE:98]"
+  },
+  {
+    "id": "commentary_D947",
+    "zh_hk": "哼，就這點程度……[CTRL:FE:98]"
+  },
+  {
+    "id": "commentary_D956",
+    "zh_hk": "本屆大賽的神射手"
+  },
+  {
+    "id": "commentary_D966",
+    "zh_hk": "由我路易·[CTRL:FE:21]拿下！！"
+  },
+  {
+    "id": "commentary_D975",
+    "zh_hk": "不愧是[CTRL:FE:9A]，下次一定進！"
+  },
+  {
+    "id": "commentary_D985",
+    "zh_hk": "我收下了！[CTRL:FE:9A]！"
+  },
+  {
+    "id": "commentary_D990",
+    "zh_hk": "    什麼！！"
+  },
+  {
+    "id": "commentary_D99D",
+    "zh_hk": "我是全日本的守門員"
+  },
+  {
+    "id": "commentary_D9B0",
+    "zh_hk": "[CTRL:FE:16]健！"
+  },
+  {
+    "id": "commentary_D9B8",
+    "zh_hk": "哼，威力也不怎麼樣嘛…"
+  },
+  {
+    "id": "commentary_D9CB",
+    "zh_hk": "看到沒！這就是正宗歐洲的"
+  },
+  {
+    "id": "commentary_D9DE",
+    "zh_hk": "球技！！"
+  },
+  {
+    "id": "commentary_D9E8",
+    "zh_hk": "大家壓上去！"
+  },
+  {
+    "id": "commentary_D9F1",
+    "zh_hk": "富良野的雪崩攻勢！！"
+  },
+  {
+    "id": "commentary_DA01",
+    "zh_hk": "就是這裡！要在這裡進球！！"
+  },
+  {
+    "id": "commentary_DA12",
+    "zh_hk": "守住！各位！！"
+  },
+  {
+    "id": "commentary_DA1E",
+    "zh_hk": "什麼！還有絕招嗎？！"
+  },
+  {
+    "id": "commentary_DA2F",
+    "zh_hk": "嗯，有蹊蹺！"
+  },
+  {
+    "id": "commentary_DA39",
+    "zh_hk": "這次一定要攻破球門！"
+  },
+  {
+    "id": "commentary_DA49",
+    "zh_hk": "[CTRL:FE:1F]！！"
+  },
+  {
+    "id": "commentary_DA4E",
+    "zh_hk": "南葛的中場"
+  },
+  {
+    "id": "commentary_DA5F",
+    "zh_hk": "可不只有大空翼！！"
+  },
+  {
+    "id": "commentary_DA6D",
+    "zh_hk": " 別把我給忘了！"
+  },
+  {
+    "id": "commentary_DA7B",
+    "zh_hk": " 我就是[CTRL:FE:05]！"
+  },
+  {
+    "id": "commentary_DA86",
+    "zh_hk": "那傢伙在搞什麼！"
+  },
+  {
+    "id": "commentary_DA93",
+    "zh_hk": " 上啦！[CTRL:FE:20]！"
+  },
+  {
+    "id": "commentary_DA9E",
+    "zh_hk": "你們的踢法"
+  },
+  {
+    "id": "commentary_DAAA",
+    "zh_hk": "早就研究透徹了！"
+  },
+  {
+    "id": "commentary_DAB8",
+    "zh_hk": "  這、這傢伙……"
+  },
+  {
+    "id": "commentary_DAC5",
+    "zh_hk": "  可惡，千萬要趕上！"
+  },
+  {
+    "id": "commentary_DAD5",
+    "zh_hk": "呀呼！成功啦！"
+  },
+  {
+    "id": "commentary_DAE2",
+    "zh_hk": "我竟然被徹底過掉！！"
+  },
+  {
+    "id": "commentary_DAF5",
+    "zh_hk": "拜託了[CTRL:FE:14]，進球吧！"
+  },
+  {
+    "id": "commentary_DB03",
+    "zh_hk": " 拜託了！[CTRL:F2]！"
+  },
+  {
+    "id": "commentary_DB0E",
+    "zh_hk": "不愧是[CTRL:FE:01]！"
+  },
+  {
+    "id": "commentary_DB16",
+    "zh_hk": "休想讓你控制中場！！"
+  },
+  {
+    "id": "commentary_DB27",
+    "zh_hk": "[CTRL:F2]來了！"
+  },
+  {
+    "id": "commentary_DB2E",
+    "zh_hk": "[CTRL:F3]"
+  },
+  {
+    "id": "commentary_DB31",
+    "zh_hk": "圍上來了……！"
+  },
+  {
+    "id": "commentary_DB39",
+    "zh_hk": "打成平手……！"
+  },
+  {
+    "id": "commentary_DB42",
+    "zh_hk": "[CTRL:F3]等人"
+  },
+  {
+    "id": "commentary_DB46",
+    "zh_hk": "被[CTRL:FB]包圍了……！"
+  },
+  {
+    "id": "commentary_DB52",
+    "zh_hk": "[CTRL:F3]貼上來了！"
+  },
+  {
+    "id": "commentary_DB5A",
+    "zh_hk": "[CTRL:FB]圍上來了……！"
+  },
+  {
+    "id": "commentary_DB65",
+    "zh_hk": "[CTRL:F0]仍然"
+  },
+  {
+    "id": "commentary_DB6A",
+    "zh_hk": "甩不開盯防！"
+  },
+  {
+    "id": "commentary_DB76",
+    "zh_hk": "無法突破包圍！"
+  },
+  {
+    "id": "commentary_DB84",
+    "zh_hk": "包圍著他的是"
+  },
+  {
+    "id": "commentary_DB8D",
+    "zh_hk": "[CTRL:F3]！"
+  },
+  {
+    "id": "commentary_DB91",
+    "zh_hk": "我不會放棄的！"
+  },
+  {
+    "id": "commentary_DB9E",
+    "zh_hk": "[CTRL:FB]包圍著！"
+  },
+  {
+    "id": "commentary_DBA9",
+    "zh_hk": "不讓你甩開盯防！"
+  },
+  {
+    "id": "commentary_DBB6",
+    "zh_hk": "不讓你突破包圍！"
+  },
+  {
+    "id": "commentary_DBC4",
+    "zh_hk": "仍倒地不起！！"
+  },
+  {
+    "id": "commentary_DBD0",
+    "zh_hk": "由於分差達到七球"
+  },
+  {
+    "id": "commentary_DBDC",
+    "zh_hk": "依照特別規定"
+  },
+  {
+    "id": "commentary_DBE7",
+    "zh_hk": "比賽提前結束！"
+  },
+  {
+    "id": "commentary_DBF5",
+    "zh_hk": "   嗚，手………"
+  },
+  {
+    "id": "commentary_DC03",
+    "zh_hk": "手似乎發麻了！"
+  },
+  {
+    "id": "commentary_DC12",
+    "zh_hk": "我的黃金右臂"
+  },
+  {
+    "id": "commentary_DC22",
+    "zh_hk": "還沒有廢掉…………"
+  },
+  {
+    "id": "commentary_DC30",
+    "zh_hk": "記得按下A鍵喔"
+  },
+  {
+    "id": "commentary_DC3D",
+    "zh_hk": "讓人等太久的話"
+  },
+  {
+    "id": "commentary_DC48",
+    "zh_hk": "可要睡著了喔…"
+  },
+  {
+    "id": "commentary_DC50",
+    "zh_hk": "  喔喔……！"
+  },
+  {
+    "id": "commentary_DC5A",
+    "zh_hk": "用[CTRL:F7]"
+  },
+  {
+    "id": "commentary_DC5D",
+    "zh_hk": "踢了回去……！"
+  },
+  {
+    "id": "commentary_DC69",
+    "zh_hk": "這筆帳我一定討回來！"
+  },
+  {
+    "id": "commentary_DC7A",
+    "zh_hk": "我收下了！！全日本！"
+  },
+  {
+    "id": "commentary_DC8A",
+    "zh_hk": "對[CTRL:F7]"
+  },
+  {
+    "id": "commentary_DC8D",
+    "zh_hk": "[CTRL:F2]迎上去！"
+  },
+  {
+    "id": "commentary_DC95",
+    "zh_hk": "攻不破的守門員"
+  },
+  {
+    "id": "commentary_DCA7",
+    "zh_hk": "根本不存在！"
+  },
+  {
+    "id": "commentary_DCB3",
+    "zh_hk": "扳回一球……！！"
+  },
+  {
+    "id": "commentary_DCBF",
+    "zh_hk": "領先一球……！！"
+  }
+]
