@@ -1,6 +1,6 @@
 # FC《足球小將》（Captain Tsubasa, 1988）全遊戲繁體中文漢化專案（v2 電池記憶存檔版）
 
-![《足球小將》漢化版標題畫面](./screenshots/title.jpg)
+![《足球小將》漢化版標題畫面](./screenshots/title.JPG)
 
 > [!TIP]
 > ### 🔥 v2 重大進化：突破 1988 年原日版限制，原創追加「原生 FC 電池記憶 3 格中文存檔」功能！
@@ -16,6 +16,10 @@
 ---
 
 ## 遊戲畫面預覽
+
+| v2 新增：3 格中文存檔畫面 | v2 新增：3 格中文讀檔畫面 |
+| :---: | :---: |
+| ![v2 3 格中文存檔畫面](./screenshots/savegame.JPG) | ![v2 3 格中文讀檔畫面](./screenshots/loadgame.JPG) |
 
 | 劇情畫面 | 開球畫面 |
 | :---: | :---: |
@@ -161,7 +165,9 @@ tsubasa-localization/
 ├── requirements.txt                  # Python 依賴（Pillow, py65）
 ├── ct1_fc_glossary_hk.csv            # 香港角色／球隊／必殺技譯名對照表
 ├── screenshots/                      # README 遊戲畫面截圖
-│   ├── title.jpg                     #   標題畫面
+│   ├── title.JPG                     #   標題畫面
+│   ├── savegame.JPG                  #   v2 3 格中文存檔畫面
+│   ├── loadgame.JPG                  #   v2 3 格中文讀檔畫面
 │   ├── screenplay.JPG                #   劇情畫面
 │   ├── kickoff.JPG                   #   開球畫面
 │   ├── tsubasa.JPG                   #   大空翼畫面
