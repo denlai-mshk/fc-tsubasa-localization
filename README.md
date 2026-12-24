@@ -42,10 +42,10 @@
 
 ### 2. 選擇漢化版本補丁（位於 [`patches/`](./patches/)）
 
-| 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 | 補丁 SHA-256 | 打補丁後預期 ROM SHA-256 |
-| --- | --- | --- | --- | --- | --- |
-| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v4.bps`](./patches/Captain_Tsubasa_HK_v4.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `aee64acad6586ea7117e4aa5566c07d1decc99e8f3663445f8d99ba7b81fe115` | `935b3f8cbc77347f5ca610955cec3eb3afddd55ec1627d2a668ece63fd321038` |
-| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v4.bps`](./patches/Captain_Tsubasa_TW_v4.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `d664712ba7d0e76d2271b6f9f6f35753a20056dd31dd96f0654cc5d72d3073a7` | `da0508c1ab5651cede5d69efbfdd0245f36aed4c4eb99664701c09c0e129edd6` |
+| 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 |
+| --- | --- | --- | --- |
+| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v4.bps`](./patches/Captain_Tsubasa_HK_v4.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | 
+| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v4.bps`](./patches/Captain_Tsubasa_TW_v4.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | 
 
 ### 3. 套用補丁方法（任選其一）
 - **方法 A：瀏覽器線上工具（最簡單，免安裝）**
