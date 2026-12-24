@@ -513,11 +513,12 @@ STX $6F15
 RTS
 alloc_a1s:
 ; Pool A1S: 14..43 (30 pure-text tiles = 5 fixed 6-tile buckets for Match sidebar stats, persistent!)
+; Uses BNE #$1E so PK header ($66) can start at $6F16=$78 ($7386..$738F = 10 unused radar tiles)!
 LDX $6F16
 LDA $730E,X
 INX
 CPX #$1E
-BCC alloc_a1s_ok
+BNE alloc_a1s_ok
 LDX #$00
 alloc_a1s_ok:
 STX $6F16
@@ -687,6 +688,9 @@ STA $6D3B
 ctc_bdr_emit:
 LDA $6FE0
 BNE ctc_emit
+LDA $03E5
+CMP #$04
+BEQ ctc_emit
 LDA #$FF
 STA $6D39
 STA $6D3A
@@ -2589,6 +2593,46 @@ LDX #$00
 JMP emit_cached_20
 
 hook_b2_stat:
+; $66 (PK header): persistent 5-col header in 10 unused radar tiles ($7386..$738F)!
+; $50..$56 (sidebar stats): 6-tile Pool A1S buckets.
+; Other overlay strings ($62..$65, etc.): route to Pool A2M (hook_b2_name)!
+LDA $69
+CMP #$66
+BEQ b2st_pk_hdr
+CMP #$57
+BCC b2st_is_stat
+JMP hook_b2_name
+b2st_pk_hdr:
+STX $6F0B
+LDA $08
+BEQ b2pk_to_emit
+LDA #$01
+STA $6F1C
+LDA #$78
+STA $6F16
+LDA #$07
+STA $6D00
+LDA #$05
+STA $6D0D
+LDA $65
+STA $6D09
+LDA $66
+STA $6D0A
+JSR render_len_str_nowait
+LDA $6D08
+STA $6D1B
+LDY #$04
+b2pk_cp:
+LDA $6D60,Y
+STA $6E80,Y
+LDA $6D80,Y
+STA $6EA0,Y
+DEY
+BPL b2pk_cp
+JSR wait_match_spr0_end
+b2pk_to_emit:
+JMP b2n_emit
+b2st_is_stat:
 STX $6F0B
 LDX #$14
 LDA #$00

@@ -44,8 +44,8 @@
 
 | 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 | 補丁 SHA-256 | 打補丁後預期 ROM SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v2.bps`](./patches/Captain_Tsubasa_HK_v2.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `2f5869ea32196328795953331d68de643ace926612db53552120253e31f9eb78` | `2e3bc98c711d07ec34ffbf11426f8eeb185d7712eb90a62c133c2d1eda61aa8f` |
-| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v2.bps`](./patches/Captain_Tsubasa_TW_v2.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `71e8c69dd5602ab2794a32499271d3cc51cdb920f73f06dab18c4ccde1c95bfe` | `732b0f08deebe71c5690d94148f746a36eaa720bf2bea703836acbbe007f1901` |
+| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v2.bps`](./patches/Captain_Tsubasa_HK_v2.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `d3cf9a28cc65389a5c9898c1f09490306ed0f0b9ea4299983c4372c896608879` | `191cd9968f395f551eb4d6e9bd83d9a881700c40b43be621f6d301f1dd1c85f3` |
+| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v2.bps`](./patches/Captain_Tsubasa_TW_v2.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `04a6c0237c7f36cf050da596695bbadd8cad8f80393c7ece461d28e40bcd67c0` | `49cc7ff86e26f617a053b6828dac42761272e484202056974de3710eee663dca` |
 
 ### 3. 套用補丁方法（任選其一）
 - **方法 A：瀏覽器線上工具（最簡單，免安裝）**

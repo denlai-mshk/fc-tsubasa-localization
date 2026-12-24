@@ -750,18 +750,25 @@ class FullHkLocalizationTests(unittest.TestCase):
                 self.assertEqual(bus[0x6D07], 0)
         for t, orig_bytes in def_snap.items():
             self.assertEqual(bytes(bus.chr[t * 16 : (t + 1) * 16]), orig_bytes)
-        # 5. Wide (>6-col) ROM string ($66 互射十二碼 = 8 cols) renders cleanly across Pass 1 & Pass 2!
-        ptr66 = bus[0xBC8B + 0x66 * 2] | (bus[0xBC8C + 0x66 * 2] << 8)
-        bus[0x65], bus[0x66] = ptr66 & 0xFF, ptr66 >> 8
-        bus[0x08] = 1
-        mpu.x = 0
-        call(mpu, 0x627B)
-        self.assertEqual(bus[0x6D1B], 8)
-        a2m_p1 = bus[0x6D01]
-        bus[0x08] = 0
-        mpu.x = 0
-        call(mpu, 0x627B)
-        self.assertEqual(bus[0x6D01], a2m_p1)  # Pass 2 hit 1-entry cache without double-rendering!
+        # 5. PK Shootout strings ($62 射邊邊？, $63 撲邊邊？, $66 十二碼) via hook_b2_stat ($62BA) MUST route to
+        #    Pool A2M ($6D00=0) when $69 >= $57 so they NEVER clobber Pool A1S (體力/盤球/傳球/射門)!
+        a1s_snap = {t: bytes(bus.chr[t * 16 : (t + 1) * 16]) for t in SLOT_TABLE[14:44]}
+        for pk_id, exp_cols in ((0x66, 5), (0x62, 6), (0x63, 6)):
+            ptr_pk = bus[0xBC8B + pk_id * 2] | (bus[0xBC8C + pk_id * 2] << 8)
+            bus[0x69] = pk_id
+            bus[0x65], bus[0x66] = ptr_pk & 0xFF, ptr_pk >> 8
+            bus[0x08] = 1
+            mpu.x = 0
+            call(mpu, 0x62BA)
+            self.assertEqual(bus[0x6D1B], exp_cols)
+            a2m_p1 = bus[0x6D01]
+            bus[0x08] = 0
+            mpu.x = 0
+            call(mpu, 0x62BA)
+            self.assertEqual(bus[0x6D01], a2m_p1)
+        call(mpu, 0x6263)
+        for t, orig_b in a1s_snap.items():
+            self.assertEqual(bytes(bus.chr[t * 16 : (t + 1) * 16]), orig_b)
         # 6. hook_b6_init ($6299) clears $6D1C & $6D1A so Halftime cannot leave stale Match cache entries!
         call(mpu, 0x6299)
         self.assertEqual(bus[0x6D1C], 0)
