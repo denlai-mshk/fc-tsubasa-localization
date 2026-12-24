@@ -48,12 +48,12 @@ PURE_TEXT_116 = (
 NON_MATCH_EXTRA_35 = (
     [0x0E, 0x0F]
     + list(range(0x70, 0x76))
-    + list(range(0xD6, 0xE0))
-    + [0xE0, 0xE1, 0xE2, 0xE3, 0xE8, 0xE9, 0xEA, 0xEB, 0xEE, 0xEF]
+    + [0xD6, 0xD7, 0xD8, 0xD9, 0xDA, 0xDB, 0xDC, 0x14, 0xDE, 0x15]
+    + [0xE0, 0xE1, 0xE2, 0xE3, 0xE8, 0xE9, 0xEA, 0xEB, 0x16, 0xEF]
     + [0xF1, 0xF2, 0xF3, 0xF5, 0xF6, 0xFA, 0xFB]
-)  # 2 + 6 + 10 + 10 + 7 = 35 tiles (ZERO reporter/border tiles!)
+)  # 2 + 6 + 10 + 10 + 7 = 35 tiles (ZERO reporter/announcer $DD/$DF/$EE or border tiles!)
 OPENING_PROTECTED_FULL = (
-    {0x00, 0x01, 0x02, 0x0C, 0x0D, 0x60}
+    {0x00, 0x01, 0x02, 0x0C, 0x0D, 0x60, 0xDD, 0xDF, 0xEE}
     | set(range(0x5A, 0x70))
     | set(range(0xB0, 0xD6))
     | {0xE4, 0xE5, 0xE6, 0xE7, 0xEC, 0xED, 0xF0, 0xF4, 0xFF}
@@ -751,6 +751,12 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
     if any(prg[b5_stub_off : b5_stub_off + len(sram_code[0xFF3B])]):
         raise ValueError("Bank 5 SRAM load stub at $FF3B overlaps non-zero bytes")
     prg[b5_stub_off : b5_stub_off + len(sram_code[0xFF3B])] = sram_code[0xFF3B]
+    b5_miss_off = 5 * BANK_SIZE + (0xFF70 - 0xC000)
+    if 0xFF70 + len(sram_code[0xFF70]) > 0xFFC0:
+        raise ValueError("Bank 5 hook_b5_miss exceeds $FFBF")
+    if any(prg[b5_miss_off : b5_miss_off + len(sram_code[0xFF70])]):
+        raise ValueError("Bank 5 hook_b5_miss at $FF70 overlaps non-zero bytes")
+    prg[b5_miss_off : b5_miss_off + len(sram_code[0xFF70])] = sram_code[0xFF70]
 
     # 5. Best-fit pack all 32 original CHR pages via LZSS into Banks 8..13 and Bank 15 tail!
     bank_ends = {

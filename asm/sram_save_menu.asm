@@ -911,3 +911,45 @@ JSR $D6EE
 JMP $DDEA
 hb5_loaded:
 JMP $E13B
+
+; ---------------------------------------------------------------------------
+; Bank 5 Miss-kick handler ($FF70-$FFA5, relocated from WRAM to Bank 5 slack).
+; Hooked from Bank 5 $E455 via WRAM jump table $628A -> JMP $FF70.
+; ---------------------------------------------------------------------------
+.org $FF70
+hook_b5_miss:
+LDA $A6
+BNE b5m_emit
+LDA #$02
+STA $6D00
+LDA #$12
+STA $6D0D
+LDA #$69
+STA $6D09
+LDA #$E4
+STA $6D0A
+JSR $626C
+LDA $6D08
+STA $6D17
+LDY #$11
+b5m_cp:
+LDA $6D60,Y
+STA $6EC0,Y
+LDA $6D80,Y
+STA $6EE0,Y
+DEY
+BPL b5m_cp
+b5m_emit:
+LDX $A6
+CPX $6D17
+BCS b5m_blank
+LDA $6EC0,X
+STA $0341
+LDA $6EE0,X
+STA $0345
+RTS
+b5m_blank:
+LDA #$00
+STA $0341
+STA $0345
+RTS

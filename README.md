@@ -1,4 +1,4 @@
-# FC《足球小將》（Captain Tsubasa, 1988）全遊戲繁體中文漢化專案（v2 電池記憶存檔版）
+# FC《足球小將》（Captain Tsubasa, 1988）全遊戲繁體中文漢化專案（v4）
 
 ![《足球小將》漢化版標題畫面](./screenshots/title.JPG)
 
@@ -44,20 +44,20 @@
 
 | 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 | 補丁 SHA-256 | 打補丁後預期 ROM SHA-256 |
 | --- | --- | --- | --- | --- | --- |
-| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v2.bps`](./patches/Captain_Tsubasa_HK_v2.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `d3cf9a28cc65389a5c9898c1f09490306ed0f0b9ea4299983c4372c896608879` | `191cd9968f395f551eb4d6e9bd83d9a881700c40b43be621f6d301f1dd1c85f3` |
-| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v2.bps`](./patches/Captain_Tsubasa_TW_v2.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `04a6c0237c7f36cf050da596695bbadd8cad8f80393c7ece461d28e40bcd67c0` | `49cc7ff86e26f617a053b6828dac42761272e484202056974de3710eee663dca` |
+| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v4.bps`](./patches/Captain_Tsubasa_HK_v4.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `aee64acad6586ea7117e4aa5566c07d1decc99e8f3663445f8d99ba7b81fe115` | `935b3f8cbc77347f5ca610955cec3eb3afddd55ec1627d2a668ece63fd321038` |
+| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v4.bps`](./patches/Captain_Tsubasa_TW_v4.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `d664712ba7d0e76d2271b6f9f6f35753a20056dd31dd96f0654cc5d72d3073a7` | `da0508c1ab5651cede5d69efbfdd0245f36aed4c4eb99664701c09c0e129edd6` |
 
 ### 3. 套用補丁方法（任選其一）
 - **方法 A：瀏覽器線上工具（最簡單，免安裝）**
   1. 開啟 [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/)（純前端本地運算，不會上傳 ROM）。
   2. `ROM file` 選擇你的 `Captain Tsubasa (Japan).nes`。
-  3. `Patch file` 選擇 `patches/Captain_Tsubasa_HK_v2.bps` 或 `patches/Captain_Tsubasa_TW_v2.bps`。
+  3. `Patch file` 選擇 `patches/Captain_Tsubasa_HK_v4.bps` 或 `patches/Captain_Tsubasa_TW_v4.bps`。
   4. 按 **Apply patch** 下載產生的 `.nes` 檔即可遊玩。
 - **方法 B：桌面工具 Floating IPS (Flips)**
   1. 下載 [Flips](https://github.com/Alcaro/Flips) → 選 **Apply Patch** → 依序選擇 `.bps` 補丁與原版 `.nes` ROM。
 - **方法 C：使用本專案內建 Python 腳本**
   ```bash
-  python -c "from pathlib import Path; import sys; sys.path.insert(0, 'scripts'); from bps import apply_patch; Path('Captain_Tsubasa_HK_full.nes').write_bytes(apply_patch(Path('Captain Tsubasa (Japan).nes').read_bytes(), Path('patches/Captain_Tsubasa_HK_v2.bps').read_bytes()))"
+  python -c "from pathlib import Path; import sys; sys.path.insert(0, 'scripts'); from bps import apply_patch; Path('Captain_Tsubasa_HK_full.nes').write_bytes(apply_patch(Path('Captain Tsubasa (Japan).nes').read_bytes(), Path('patches/Captain_Tsubasa_HK_v4.bps').read_bytes()))"
   ```
 
 ### 4. 模擬器建議與遊玩注意事項
@@ -173,8 +173,8 @@ tsubasa-localization/
 │   ├── tsubasa.JPG                   #   大空翼畫面
 │   └── warroom.JPG                   #   戰前會議畫面
 ├── patches/                          # 對外發布之合法差分補丁（無 ROM）
-│   ├── Captain_Tsubasa_HK_v2.bps               #   香港廣東話版補丁（de9港式漢化2026）
-│   ├── Captain_Tsubasa_TW_v2.bps               #   台灣繁體中文版補丁（de9繁中漢化2026）
+│   ├── Captain_Tsubasa_HK_v4.bps               #   香港廣東話版補丁（de9港式漢化2026）
+│   ├── Captain_Tsubasa_TW_v4.bps               #   台灣繁體中文版補丁（de9繁中漢化2026）
 │   └── SHA256SUMS.txt                #   補丁與 ROM 校驗碼清單
 ├── asm/                              # 6502 組合語言引擎源碼
 │   ├── full_hk_engine.asm            #   統一 12×12 動態字庫與防閃動核心引擎

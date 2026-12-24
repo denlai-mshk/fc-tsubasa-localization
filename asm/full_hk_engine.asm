@@ -54,7 +54,7 @@ JMP hook_b2_prompt
 JMP hook_b0_b7_line
 JMP hook_b0_b7_char
 JMP hook_b5_line
-JMP hook_b5_miss
+JMP $FF70
 JMP hook_b5_pw_kbd
 JMP hook_b5_pw_disp
 JMP hook_b6_tw
@@ -101,11 +101,11 @@ LDA $19
 AND #$FB
 STA $2000
 LDA #$00
-STA $A000
-STA $A000
-STA $A000
-STA $A000
-STA $A000
+BIT $6F1B
+BPL nmi_chr_sel
+LDA #$1F
+nmi_chr_sel:
+JSR pkt_sel_chr
 LDA #$03
 STA $6F18
 nmi_drain_loop:
@@ -116,12 +116,7 @@ DEC $6F18
 BNE nmi_drain_loop
 nmi_drain_done:
 LDA $1B
-LDX #$05
-nmi_chr_rest:
-STA $A000
-LSR A
-DEX
-BNE nmi_chr_rest
+JSR pkt_sel_chr
 nmi_skip_both:
 JMP $833A
 nmi_run_orig:
@@ -157,6 +152,13 @@ LDA $6F19
 STA $2006
 LDA $6F1A
 STA $2006
+TXA
+ASL A
+ASL A
+ASL A
+TAX
+BIT $6F1B
+BMI uoqt_p0_intro
 LDA #$00
 STA $2007
 STA $2007
@@ -166,11 +168,18 @@ STA $2007
 STA $2007
 STA $2007
 STA $2007
-TXA
-ASL A
-ASL A
-ASL A
-TAX
+JMP uoqt_p1
+uoqt_p0_intro:
+JSR uoqt_w8
+uoqt_p1:
+JSR uoqt_w8
+INC $6D05
+LDA $6D05
+AND #$1F
+STA $6D05
+DEC $6D07
+RTS
+uoqt_w8:
 LDA $7100,X
 STA $2007
 LDA $7101,X
@@ -187,11 +196,6 @@ LDA $7106,X
 STA $2007
 LDA $7107,X
 STA $2007
-INC $6D05
-LDA $6D05
-AND #$1F
-STA $6D05
-DEC $6D07
 RTS
 
 ; ---------------------------------------------------------------------------
@@ -222,11 +226,11 @@ LDA $19
 AND #$FB
 STA $2000
 LDA #$00
-STA $A000
-STA $A000
-STA $A000
-STA $A000
-STA $A000
+BIT $6F1B
+BPL cfw_chr_sel
+LDA #$1F
+cfw_chr_sel:
+JSR pkt_sel_chr
 cfw_dir_loop:
 LDA $6D07
 BEQ cfw_dir_rest
@@ -234,12 +238,7 @@ JSR upload_one_queued_tile
 JMP cfw_dir_loop
 cfw_dir_rest:
 LDA $1B
-LDX #$05
-cfw_chr_loop:
-STA $A000
-LSR A
-DEX
-BNE cfw_chr_loop
+JSR pkt_sel_chr
 LDA #$00
 STA $93
 cfw_done:
@@ -1429,44 +1428,8 @@ JMP b5_fill
 b5_go:
 JMP $E595
 
-; --- 8. Bank 5 Miss-kick ($E455) & Password Kana Restore ($E0AC / $E4B5) ---
-hook_b5_miss:
-LDA $A6
-BNE b5m_emit
-LDA #$02
-STA $6D00
-LDA #$12
-STA $6D0D
-LDA #$69
-STA $6D09
-LDA #$E4
-STA $6D0A
-JSR render_len_str
-LDA $6D08
-STA $6D17
-LDY #$11
-b5m_cp:
-LDA $6D60,Y
-STA $6EC0,Y
-LDA $6D80,Y
-STA $6EE0,Y
-DEY
-BPL b5m_cp
-b5m_emit:
-LDX $A6
-CPX $6D17
-BCS b5m_blank
-LDA $6EC0,X
-STA $0341
-LDA $6EE0,X
-STA $0345
-RTS
-b5m_blank:
-LDA #$00
-STA $0341
-STA $0345
-RTS
-
+; --- 8. Bank 5 Password Kana Restore ($E0AC / $E4B5) + Shared Packet Helpers ---
+; (hook_b5_miss relocated to Bank 5 $FF70 zero slack via $628A -> JMP $FF70)
 hook_b5_pw_kbd:
 JSR restore_chr0_safe
 JMP $8029
@@ -1474,6 +1437,47 @@ JMP $8029
 hook_b5_pw_disp:
 JSR restore_chr0_safe
 JMP $8029
+
+pkt_enter:
+JSR save_zp0_a
+LDA #$01
+STA $93
+LDA #$00
+STA $2000
+STA $2001
+RTS
+
+pkt_exit:
+LDA $1C
+JSR $6103
+LDA $1B
+JSR pkt_sel_chr
+LDA #$00
+STA $93
+LDA $18
+STA $2001
+LDA $19
+STA $2000
+JSR restore_zp0_a
+RTS
+
+pkt_sel_chr:
+LDX #$05
+psc_loop:
+STA $A000
+LSR A
+DEX
+BNE psc_loop
+RTS
+
+pkt_read_byte:
+LDY #$00
+LDA ($00),Y
+INC $00
+BNE prb_ok
+INC $01
+prb_ok:
+RTS
 
 hook_intro_glyph:
 ASL A
@@ -1659,9 +1663,8 @@ BVS b0s0_clr
 b0s0_wait:
 BIT $2002
 BVC b0s0_wait
-LDA #$80
-STA $6FE1
-JMP $880A
+JSR cms_split_body
+JMP $8832
 
 ; ===========================================================================
 ; CALLSITE ADAPTERS (Part 2 in $7400-$77FF, well below $7800 LZSS ring!)
@@ -2045,48 +2048,6 @@ a2m_done_wait:
 JMP wait_match_spr0_end
 
 ; --- 12. Boot Intro ($C3E3/$C421), Title ($C122), and Lineup Labels ($CCA0) ---
-; Shared packet helper: disables PPU, saves ZP $00..$0A, sets $93=1.
-pkt_enter:
-JSR save_zp0_a
-LDA #$01
-STA $93
-LDA #$00
-STA $2000
-STA $2001
-RTS
-
-pkt_exit:
-LDA $1C
-JSR $6103
-LDA $1B
-JSR pkt_sel_chr
-LDA #$00
-STA $93
-LDA $18
-STA $2001
-LDA $19
-STA $2000
-JSR restore_zp0_a
-RTS
-
-pkt_sel_chr:
-LDX #$05
-psc_loop:
-STA $A000
-LSR A
-DEX
-BNE psc_loop
-RTS
-
-pkt_read_byte:
-LDY #$00
-LDA ($00),Y
-INC $00
-BNE prb_ok
-INC $01
-prb_ok:
-RTS
-
 upload_2plane_tiles:
 JSR pkt_read_byte
 STA $05
@@ -2122,10 +2083,15 @@ TXA
 PHA
 TYA
 PHA
-JSR pkt_enter
+; Zero-flash VBlank upload: keep $2001 ON and stream Intro CHR-31 tiles via CHR_Q!
+JSR chr_flush_wait
+JSR save_zp0_a
+LDA #$01
+STA $93
 LDA $1E
 CLC
 ADC #$01
+ORA #$80
 STA $6F1B
 LDA $1E
 ASL A
@@ -2137,23 +2103,8 @@ STA $00
 LDA $73B6,X
 STA $01
 LDA $73B4,X
+STA $6D16
 JSR $6103
-LDA #$1F
-JSR pkt_sel_chr
-LDA $2002
-LDA #$08
-STA $2006
-LDA #$00
-STA $2006
-LDX #$7F
-hil_clr:
-LDY #$10
-hil_clrb:
-STA $2007
-DEY
-BNE hil_clrb
-DEX
-BNE hil_clr
 LDY #$00
 hil_cp:
 LDA ($00),Y
@@ -2164,47 +2115,69 @@ LDA $00
 CLC
 ADC #$80
 STA $00
-BCC hil_up
+BCC hil_cnt
 INC $01
-hil_up:
+hil_cnt:
 JSR pkt_read_byte
-STA $05
+STA $6D15
+hil_batch:
+LDA #$18
+CMP $6D15
+BCC hil_bok
+LDA $6D15
+hil_bok:
+STA $04
 hil_tile:
 JSR pkt_read_byte
-PHA
-LSR A
-LSR A
-LSR A
-LSR A
-STA $2006
-PLA
+LDX $6D06
+STA $7000,X
+TXA
 ASL A
 ASL A
 ASL A
-ASL A
-STA $2006
-LDX #$08
-hil_p0:
+TAX
+LDA #$08
+STA $03
+hil_b8:
 JSR pkt_read_byte
-STA $2007
-DEX
-BNE hil_p0
-LDA $00
-SEC
-SBC #$08
-STA $00
-BCS hil_p1s
-DEC $01
-hil_p1s:
-LDX #$08
-hil_p1:
-JSR pkt_read_byte
-STA $2007
-DEX
-BNE hil_p1
-DEC $05
+STA $7100,X
+INX
+DEC $03
+BNE hil_b8
+INC $6D06
+LDA $6D06
+AND #$1F
+STA $6D06
+INC $6D07
+DEC $6D15
+DEC $04
 BNE hil_tile
-JSR pkt_exit
+LDA $00
+STA $6D09
+LDA $01
+STA $6D0A
+LDA $1C
+JSR $6103
+LDA #$00
+STA $93
+JSR restore_zp0_a
+JSR chr_flush_wait
+LDA $6D15
+BEQ hil_done_restored
+JSR save_zp0_a
+LDA #$01
+STA $93
+LDA $6D09
+STA $00
+LDA $6D0A
+STA $01
+LDA $6D16
+JSR $6103
+JMP hil_batch
+hil_done_restored:
+LDA $6F1B
+AND #$7F
+STA $6F1B
 PLA
 TAY
 PLA
@@ -2212,9 +2185,6 @@ TAX
 PLA
 RTS
 
-; Bank 0 $83FD wrapper: runs original $8401..$8417 MMC1 shift loop; if NMI fired mid-write
-; ($93 != 0 -> $6FE2=1) and skipped $8104/$8109, immediately restores CHR1 ($1A) & CHR0 ($1B)
-; right here (still inside VBlank!) so top-half Stadium BG is NEVER stuck on CHR0!
 hook_mmc1_wr:
 LDX $93
 BNE hmw_ret
@@ -2259,7 +2229,7 @@ RTS
 
 cms_split_body:
 LDA #$40
-JSR $83FD
+JSR $8401
 LDA #$22
 STA $2006
 LDA #$00
