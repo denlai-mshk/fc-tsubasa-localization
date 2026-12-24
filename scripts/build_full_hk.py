@@ -926,6 +926,7 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
         (5, 0xE4B5, "20 29 80", "20 90 62", "Bank 5 password display CHR0 restore"),
         (6, 0xC5B6, "E6 E2 A9 07", "4C F1 EC EA", "Bank 6 3-slot Chinese Save Menu hook"),
         (6, 0xC72C, "A9 00 85 07", "20 09 61 EA", "Bank 6 24B password snapshot to $73E0-$73F7"),
+        (6, 0xDCA5, "7E", "7D", "Bank 6 Halftime/Sanae Sprite-0 Y=$7D (fixes 1988 top-left corner glitch)"),
         (6, 0xD51F, "20 99 D6", "4C 93 62", "Bank 6 typewriter dialogue"),
         (6, 0xD6A7, "20 99 D6", "4C 96 62", "Bank 6 $F9 newline alignment"),
         (6, 0xD690, "A2 00 86 D5", "4C 99 62 EA", "Bank 6 string init"),

@@ -556,6 +556,7 @@ RTS
 ; ---------------------------------------------------------------------------
 redraw_slots_and_status:
 PHA
+JSR $8005
 JSR $8011
 JSR draw_all_slots
 ; Clear status row 23..24 cols 8..24 ($22E8, $2308)
@@ -609,11 +610,11 @@ BNE c2r_b
 RTS
 
 ; ---------------------------------------------------------------------------
-; Draw all 3 Save Slots + Footer (resets Pool C-Dynamic $6D03=0 so it never wraps!).
+; Draw all 3 Save Slots + Footer (resets Pool C-Dynamic $6D1F=0 so it never wraps or touches Pool C-Static!).
 ; ---------------------------------------------------------------------------
 draw_all_slots:
 LDA #$00
-STA $6D03
+STA $6D1F
 STA $73FB
 das_loop:
 JSR draw_one_slot
