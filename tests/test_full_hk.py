@@ -22,11 +22,17 @@ from test_chr_ram import GraphicsBus, call, run_until
 ORIGINAL_SHA256 = "a5f04fa7c50135826ca3bf15155997c6d2f1029305ace135f8d8a0bfd7ba9563"
 
 
-@unittest.skipUnless((ROOT / "Captain Tsubasa (Japan).nes").exists(), "requires local source ROM")
+DEFAULT_SOURCE_ROM = next(
+    (p for p in (ROOT / "Captain Tsubasa (Japan).nes", ROOT / "rom" / "original" / "Captain Tsubasa (Japan).nes") if p.exists()),
+    ROOT / "Captain Tsubasa (Japan).nes",
+)
+
+
+@unittest.skipUnless(DEFAULT_SOURCE_ROM.exists(), "requires local source ROM")
 class FullHkLocalizationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.source_path = ROOT / "Captain Tsubasa (Japan).nes"
+        cls.source_path = DEFAULT_SOURCE_ROM
         cls.source = verified_rom(cls.source_path)
         cls.target_path = ROOT / "build" / "Captain_Tsubasa_HK_full.nes"
         cls.bps_path = ROOT / "build" / "ct1_hk_full.bps"
@@ -688,7 +694,7 @@ class FullHkLocalizationTests(unittest.TestCase):
             call(mpu, 0x62BA)
         self.assertEqual(bus[0x6F1E], 4)
         self.assertEqual(bus[0x6D01], 0)
-        # 2. Render 4 defender names ($05 梁仔, $04 井澤, $06 高杉, $08 岩見) in Pool A2M via hook_b2_name!
+        # 2. Render 4 defender names ($05 梁仔, $04 守中衛, $06 高杉, $08 岩見) in Pool A2M via hook_b2_name!
         def_tiles = {}
         for did in (0x05, 0x04, 0x06, 0x08):
             ptr = bus[0xBC8B + did * 2] | (bus[0xBC8C + did * 2] << 8)
@@ -707,7 +713,7 @@ class FullHkLocalizationTests(unittest.TestCase):
         self.assertEqual(bus[0x6D1C], 4)
         a2m_after_defs = bus[0x6D01]
         self.assertGreater(a2m_after_defs, 0)
-        self.assertLessEqual(a2m_after_defs, 24)
+        self.assertLessEqual(a2m_after_defs, 28)
         # Drain CHR_Q and snapshot every defender tile's 16-byte CHR0 bitmap!
         call(mpu, 0x6263)
         def_snap = {}
@@ -742,7 +748,7 @@ class FullHkLocalizationTests(unittest.TestCase):
         call(mpu, 0x6263)
         self.assertEqual(bus[0x6D1C], 6)
         a2m_steady = bus[0x6D01]
-        self.assertLessEqual(a2m_steady, 36)
+        self.assertLessEqual(a2m_steady, 39)
         for _ in range(100):
             for aid in (0x59, 0x31, 0x59, 0x32, 0x59, 0x30, 0x59, 0x58):
                 call_b0_mname(aid)

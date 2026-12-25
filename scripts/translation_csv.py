@@ -152,11 +152,14 @@ def export_csv(out_path: Path) -> None:
 
     for category, rel_zh, raw_name in SOURCES:
         zh_path = ROOT / rel_zh
+        tw_rel = rel_zh.replace("text/zh_hk_full/", "text/zh_tw_full/").replace("text/zh_hk/", "text/zh_tw/")
+        tw_path = ROOT / tw_rel
         raw_by_id, raw_by_addr = load_raw_lookup(raw_name)
 
         if rel_zh == "text/zh_hk/opening_caption.txt":
             row_num += 1
             zh_txt = zh_path.read_text(encoding="utf-8").strip()
+            tw_txt = tw_path.read_text(encoding="utf-8").strip() if tw_path.exists() else ""
             rows.append({
                 "row_num": str(row_num),
                 "source_file": rel_zh,
@@ -164,7 +167,7 @@ def export_csv(out_path: Path) -> None:
                 "category": category,
                 "raw_jp": "ほうそうせき",
                 "zh_hk": zh_txt,
-                "zh_tw": "",
+                "zh_tw": tw_txt,
                 "required_controls": "",
                 "max_chars_hint": "限 3 字 (招牌寬度)",
                 "notes": "開場旁述席頂部招牌",
@@ -172,6 +175,7 @@ def export_csv(out_path: Path) -> None:
             continue
 
         entries = json.loads(zh_path.read_text(encoding="utf-8"))
+        tw_entries = json.loads(tw_path.read_text(encoding="utf-8")) if tw_path.exists() else None
 
         if rel_zh == "text/zh_hk/match_prompts.json":
             # Map by descriptor_ids -> raw entries
@@ -184,6 +188,7 @@ def export_csv(out_path: Path) -> None:
                 raw_jp = re_item["raw_jp"] if re_item else ""
                 eid = f"match_prompt_{idx}"
                 h, n = hint_and_note(rel_zh, eid, re_item, e["zh_hk"], [])
+                tw_val = tw_entries[idx]["zh_hk"] if (tw_entries and idx < len(tw_entries)) else ""
                 rows.append({
                     "row_num": str(row_num),
                     "source_file": rel_zh,
@@ -191,17 +196,20 @@ def export_csv(out_path: Path) -> None:
                     "category": category,
                     "raw_jp": raw_jp,
                     "zh_hk": e["zh_hk"],
-                    "zh_tw": "",
+                    "zh_tw": tw_val,
                     "required_controls": "",
                     "max_chars_hint": h,
                     "notes": n,
                 })
             continue
 
+        tw_by_id = {te["id"]: te["zh_hk"] for te in tw_entries} if tw_entries else {}
+
         for e in entries:
             row_num += 1
             eid = e["id"]
             zh = e["zh_hk"]
+            tw = tw_by_id.get(eid, zh if not zh.strip() else "")
             re_item = raw_by_id.get(eid)
             if rel_zh == "text/zh_hk/title.json":
                 raw_jp = TITLE_JP.get(eid, "")
@@ -219,7 +227,7 @@ def export_csv(out_path: Path) -> None:
                 "category": category,
                 "raw_jp": raw_jp,
                 "zh_hk": zh,
-                "zh_tw": zh if not zh.strip() else "",
+                "zh_tw": tw,
                 "required_controls": " ".join(ctrls),
                 "max_chars_hint": h,
                 "notes": n,

@@ -1,110 +1,542 @@
 [
-  {"id": "name_01", "raw_jp": "つばさ", "zh_hk": "戴志偉"},
-  {"id": "name_02", "raw_jp": "きすぎ", "zh_hk": "來生"},
-  {"id": "name_03", "raw_jp": "たき", "zh_hk": "瀧一"},
-  {"id": "name_04", "raw_jp": "いざわ", "zh_hk": "井澤"},
-  {"id": "name_05", "raw_jp": "いしざき", "zh_hk": "梁仔"},
-  {"id": "name_06", "raw_jp": "たかすぎ", "zh_hk": "高杉"},
-  {"id": "name_07", "raw_jp": "もりさき", "zh_hk": "森崎"},
-  {"id": "name_08", "raw_jp": "いわみ", "zh_hk": "岩見"},
-  {"id": "name_09", "raw_jp": "ながの", "zh_hk": "長野"},
-  {"id": "name_0A", "raw_jp": "おだ", "zh_hk": "小田"},
-  {"id": "name_0B", "raw_jp": "なかざと", "zh_hk": "中里"},
-  {"id": "name_0C", "raw_jp": "いしだ", "zh_hk": "石田"},
-  {"id": "name_0D", "raw_jp": "たけい", "zh_hk": "武井"},
-  {"id": "name_0E", "raw_jp": "そうだ", "zh_hk": "早田"},
-  {"id": "name_0F", "raw_jp": "まさお", "zh_hk": "立花政"},
-  {"id": "name_10", "raw_jp": "かずお", "zh_hk": "立花和"},
-  {"id": "name_11", "raw_jp": "じとう", "zh_hk": "次藤"},
-  {"id": "name_12", "raw_jp": "さの", "zh_hk": "佐野"},
-  {"id": "name_13", "raw_jp": "まつやま", "zh_hk": "松山"},
-  {"id": "name_14", "raw_jp": "ひゅうが", "zh_hk": "小志強"},
-  {"id": "name_15", "raw_jp": "さわだ", "zh_hk": "澤田"},
-  {"id": "name_16", "raw_jp": "わかしまづ", "zh_hk": "健威"},
-  {"id": "name_17", "raw_jp": "そりまち", "zh_hk": "反町"},
-  {"id": "name_18", "raw_jp": "みさき", "zh_hk": "泰來"},
-  {"id": "name_19", "raw_jp": "みすぎ", "zh_hk": "三杉"},
-  {"id": "name_1A", "raw_jp": "わかばやし", "zh_hk": "林源三"},
-  {"id": "name_1B", "raw_jp": "にった", "zh_hk": "新田"},
-  {"id": "name_1C", "raw_jp": "ディアス", "zh_hk": "迪亞斯"},
-  {"id": "name_1D", "raw_jp": "パスカル", "zh_hk": "巴斯卡"},
-  {"id": "name_1E", "raw_jp": "ビクトリーノ", "zh_hk": "域多連奴"},
-  {"id": "name_1F", "raw_jp": "ヘルナンデス", "zh_hk": "希林狄"},
-  {"id": "name_20", "raw_jp": "ピエール", "zh_hk": "比爾"},
-  {"id": "name_21", "raw_jp": "ナポレオン", "zh_hk": "拿破崙"},
-  {"id": "name_22", "raw_jp": "シュナイダー", "zh_hk": "史奈達"},
-  {"id": "name_23", "raw_jp": "カルツ", "zh_hk": "卡魯治"},
-  {"id": "name_24", "raw_jp": "マーガス", "zh_hk": "馬格斯"},
-  {"id": "name_25", "raw_jp": "シェスター", "zh_hk": "舒斯達"},
-  {"id": "name_26", "raw_jp": "ミューラー", "zh_hk": "梅拿"},
-  {"id": "name_27", "raw_jp": "シュート", "zh_hk": "射門"},
-  {"id": "name_28", "raw_jp": "パス", "zh_hk": "傳球"},
-  {"id": "name_29", "raw_jp": "ドリブル", "zh_hk": "盤球"},
-  {"id": "name_2A", "raw_jp": "センタリング", "zh_hk": "傳中"},
-  {"id": "name_2B", "raw_jp": "ボレーシュート", "zh_hk": "窩利射門"},
-  {"id": "name_2C", "raw_jp": "ヘディング", "zh_hk": "頭槌"},
-  {"id": "name_2D", "raw_jp": "するどい ", "zh_hk": "銳利嘅"},
-  {"id": "name_2E", "raw_jp": "うまい ", "zh_hk": "精妙嘅"},
-  {"id": "name_2F", "raw_jp": "きょうれつな", "zh_hk": "強勁嘅"},
-  {"id": "name_30", "raw_jp": "パスカット", "zh_hk": "截傳"},
-  {"id": "name_31", "raw_jp": "タックル", "zh_hk": "攔截"},
-  {"id": "name_32", "raw_jp": "マーク", "zh_hk": "緊盯"},
-  {"id": "name_33", "raw_jp": "パンチング", "zh_hk": "打出"},
-  {"id": "name_34", "raw_jp": "キャッチ", "zh_hk": "接實"},
-  {"id": "name_35", "raw_jp": "しつこい", "zh_hk": "死纏嘅"},
-  {"id": "name_36", "raw_jp": "するどく", "zh_hk": "銳利咁"},
-  {"id": "name_37", "raw_jp": " たい ", "zh_hk": " 對 "},
-  {"id": "name_38", "raw_jp": "にん", "zh_hk": "人"},
-  {"id": "name_39", "raw_jp": "くん", "zh_hk": "同學"},
-  {"id": "name_3A", "raw_jp": "なんかつ", "zh_hk": "南葛"},
-  {"id": "name_3B", "raw_jp": "にほん", "zh_hk": "日本"},
-  {"id": "name_3C", "raw_jp": "にしきがおか", "zh_hk": "錦丘"},
-  {"id": "name_3D", "raw_jp": "みなみうわ", "zh_hk": "南宇和"},
-  {"id": "name_3E", "raw_jp": "あずまいっちゅう", "zh_hk": "東一"},
-  {"id": "name_3F", "raw_jp": "はなわ", "zh_hk": "花輪"},
-  {"id": "name_40", "raw_jp": "めいわひがし", "zh_hk": "明和東"},
-  {"id": "name_41", "raw_jp": "ひらど", "zh_hk": "比良戶"},
-  {"id": "name_42", "raw_jp": "ふらの", "zh_hk": "富良野"},
-  {"id": "name_43", "raw_jp": "とうほう", "zh_hk": "東邦"},
-  {"id": "name_44", "raw_jp": "アルゼンチン", "zh_hk": "阿根廷"},
-  {"id": "name_45", "raw_jp": "ウルグアイ", "zh_hk": "烏拉圭"},
-  {"id": "name_46", "raw_jp": "イタリア", "zh_hk": "意大利"},
-  {"id": "name_47", "raw_jp": "イングランド", "zh_hk": "英格蘭"},
-  {"id": "name_48", "raw_jp": "マレーシア", "zh_hk": "馬來西亞"},
-  {"id": "name_49", "raw_jp": "ベルギー", "zh_hk": "比利時"},
-  {"id": "name_4A", "raw_jp": "カナダ", "zh_hk": "加拿大"},
-  {"id": "name_4B", "raw_jp": "ポルトガル", "zh_hk": "葡萄牙"},
-  {"id": "name_4C", "raw_jp": "スペイン", "zh_hk": "西班牙"},
-  {"id": "name_4D", "raw_jp": "ポーランド", "zh_hk": "波蘭"},
-  {"id": "name_4E", "raw_jp": "フランス", "zh_hk": "法國"},
-  {"id": "name_4F", "raw_jp": "ニシドイツ", "zh_hk": "西德"},
-  {"id": "name_50", "raw_jp": "ガッツ     ", "zh_hk": "體力     "},
-  {"id": "name_51", "raw_jp": "ドリブル    ", "zh_hk": "盤球     "},
-  {"id": "name_52", "raw_jp": "パス      ", "zh_hk": "傳球     "},
-  {"id": "name_53", "raw_jp": "シュート    ", "zh_hk": "射門     "},
-  {"id": "name_54", "raw_jp": "タックル    ", "zh_hk": "攔截     "},
-  {"id": "name_55", "raw_jp": "マーク     ", "zh_hk": "緊盯     "},
-  {"id": "name_56", "raw_jp": "パスカット   ", "zh_hk": "截傳     "},
-  {"id": "name_57", "raw_jp": "コンビプレイ", "zh_hk": "拍檔配合"},
-  {"id": "name_58", "raw_jp": "うごかない", "zh_hk": "唔郁"},
-  {"id": "name_59", "raw_jp": "ーーーーー", "zh_hk": "───"},
-  {"id": "name_5A", "raw_jp": "パンチ", "zh_hk": "打出"},
-  {"id": "name_5B", "raw_jp": "さいだいガッツ", "zh_hk": "總體力"},
-  {"id": "name_5C", "raw_jp": "レベル", "zh_hk": "等級"},
-  {"id": "name_5D", "raw_jp": "さなえ", "zh_hk": "早苗"},
-  {"id": "name_5E", "raw_jp": "みかみ", "zh_hk": "見上"},
-  {"id": "name_5F", "raw_jp": "ふるおや", "zh_hk": "古尾谷"},
-  {"id": "name_60", "raw_jp": "さんかくとび", "zh_hk": "三角跳"},
-  {"id": "name_61", "raw_jp": "てきのキーパー", "zh_hk": "敵方龍門"},
-  {"id": "name_62", "raw_jp": "どっちに ける？", "zh_hk": "射邊邊？"},
-  {"id": "name_63", "raw_jp": "どっちに とぶ？", "zh_hk": "撲邊邊？"},
-  {"id": "name_64", "raw_jp": "みぎ", "zh_hk": "右邊"},
-  {"id": "name_65", "raw_jp": "ひだり", "zh_hk": "左邊"},
-  {"id": "name_66", "raw_jp": "PKせん", "zh_hk": "十二碼"},
-  {"id": "name_67", "raw_jp": "Jユース", "zh_hk": "世青隊"},
-  {"id": "name_68", "raw_jp": "アルゴス", "zh_hk": "艾哥斯"},
-  {"id": "name_69", "raw_jp": "シャラーナ", "zh_hk": "沙拉拿"},
-  {"id": "name_6A", "raw_jp": "マッハー", "zh_hk": "馬夏"},
-  {"id": "name_6B", "raw_jp": "リネカー", "zh_hk": "連尼加"},
-  {"id": "name_6C", "raw_jp": "ロブソン", "zh_hk": "羅拔臣"}
+  {
+    "id": "name_01",
+    "raw_jp": "つばさ",
+    "zh_hk": "戴志偉"
+  },
+  {
+    "id": "name_02",
+    "raw_jp": "きすぎ",
+    "zh_hk": "來生"
+  },
+  {
+    "id": "name_03",
+    "raw_jp": "たき",
+    "zh_hk": "瀧一"
+  },
+  {
+    "id": "name_04",
+    "raw_jp": "いざわ",
+    "zh_hk": "守中衛"
+  },
+  {
+    "id": "name_05",
+    "raw_jp": "いしざき",
+    "zh_hk": "梁仔"
+  },
+  {
+    "id": "name_06",
+    "raw_jp": "たかすぎ",
+    "zh_hk": "高杉"
+  },
+  {
+    "id": "name_07",
+    "raw_jp": "もりさき",
+    "zh_hk": "森崎"
+  },
+  {
+    "id": "name_08",
+    "raw_jp": "いわみ",
+    "zh_hk": "岩見"
+  },
+  {
+    "id": "name_09",
+    "raw_jp": "ながの",
+    "zh_hk": "長野"
+  },
+  {
+    "id": "name_0A",
+    "raw_jp": "おだ",
+    "zh_hk": "小田"
+  },
+  {
+    "id": "name_0B",
+    "raw_jp": "なかざと",
+    "zh_hk": "中里"
+  },
+  {
+    "id": "name_0C",
+    "raw_jp": "いしだ",
+    "zh_hk": "石田"
+  },
+  {
+    "id": "name_0D",
+    "raw_jp": "たけい",
+    "zh_hk": "武井"
+  },
+  {
+    "id": "name_0E",
+    "raw_jp": "そうだ",
+    "zh_hk": "早田"
+  },
+  {
+    "id": "name_0F",
+    "raw_jp": "まさお",
+    "zh_hk": "政夫"
+  },
+  {
+    "id": "name_10",
+    "raw_jp": "かずお",
+    "zh_hk": "和夫"
+  },
+  {
+    "id": "name_11",
+    "raw_jp": "じとう",
+    "zh_hk": "次藤"
+  },
+  {
+    "id": "name_12",
+    "raw_jp": "さの",
+    "zh_hk": "佐野"
+  },
+  {
+    "id": "name_13",
+    "raw_jp": "まつやま",
+    "zh_hk": "松山"
+  },
+  {
+    "id": "name_14",
+    "raw_jp": "ひゅうが",
+    "zh_hk": "小志強"
+  },
+  {
+    "id": "name_15",
+    "raw_jp": "さわだ",
+    "zh_hk": "德仔"
+  },
+  {
+    "id": "name_16",
+    "raw_jp": "わかしまづ",
+    "zh_hk": "健威"
+  },
+  {
+    "id": "name_17",
+    "raw_jp": "そりまち",
+    "zh_hk": "反町"
+  },
+  {
+    "id": "name_18",
+    "raw_jp": "みさき",
+    "zh_hk": "泰來"
+  },
+  {
+    "id": "name_19",
+    "raw_jp": "みすぎ",
+    "zh_hk": "三杉"
+  },
+  {
+    "id": "name_1A",
+    "raw_jp": "わかばやし",
+    "zh_hk": "林源三"
+  },
+  {
+    "id": "name_1B",
+    "raw_jp": "にった",
+    "zh_hk": "新田"
+  },
+  {
+    "id": "name_1C",
+    "raw_jp": "ディアス",
+    "zh_hk": "迪亞斯"
+  },
+  {
+    "id": "name_1D",
+    "raw_jp": "パスカル",
+    "zh_hk": "巴斯卡"
+  },
+  {
+    "id": "name_1E",
+    "raw_jp": "ビクトリーノ",
+    "zh_hk": "域多連奴"
+  },
+  {
+    "id": "name_1F",
+    "raw_jp": "ヘルナンデス",
+    "zh_hk": "希林狄"
+  },
+  {
+    "id": "name_20",
+    "raw_jp": "ピエール",
+    "zh_hk": "比爾"
+  },
+  {
+    "id": "name_21",
+    "raw_jp": "ナポレオン",
+    "zh_hk": "拿破崙"
+  },
+  {
+    "id": "name_22",
+    "raw_jp": "シュナイダー",
+    "zh_hk": "史奈達"
+  },
+  {
+    "id": "name_23",
+    "raw_jp": "カルツ",
+    "zh_hk": "卡魯治"
+  },
+  {
+    "id": "name_24",
+    "raw_jp": "マーガス",
+    "zh_hk": "馬格斯"
+  },
+  {
+    "id": "name_25",
+    "raw_jp": "シェスター",
+    "zh_hk": "舒斯達"
+  },
+  {
+    "id": "name_26",
+    "raw_jp": "ミューラー",
+    "zh_hk": "梅拿"
+  },
+  {
+    "id": "name_27",
+    "raw_jp": "シュート",
+    "zh_hk": "射門"
+  },
+  {
+    "id": "name_28",
+    "raw_jp": "パス",
+    "zh_hk": "傳球"
+  },
+  {
+    "id": "name_29",
+    "raw_jp": "ドリブル",
+    "zh_hk": "盤球"
+  },
+  {
+    "id": "name_2A",
+    "raw_jp": "センタリング",
+    "zh_hk": "傳中"
+  },
+  {
+    "id": "name_2B",
+    "raw_jp": "ボレーシュート",
+    "zh_hk": "窩利射門"
+  },
+  {
+    "id": "name_2C",
+    "raw_jp": "ヘディング",
+    "zh_hk": "頭槌"
+  },
+  {
+    "id": "name_2D",
+    "raw_jp": "するどい ",
+    "zh_hk": "銳利嘅"
+  },
+  {
+    "id": "name_2E",
+    "raw_jp": "うまい ",
+    "zh_hk": "精妙嘅"
+  },
+  {
+    "id": "name_2F",
+    "raw_jp": "きょうれつな",
+    "zh_hk": "強勁嘅"
+  },
+  {
+    "id": "name_30",
+    "raw_jp": "パスカット",
+    "zh_hk": "截傳"
+  },
+  {
+    "id": "name_31",
+    "raw_jp": "タックル",
+    "zh_hk": "攔截"
+  },
+  {
+    "id": "name_32",
+    "raw_jp": "マーク",
+    "zh_hk": "緊盯"
+  },
+  {
+    "id": "name_33",
+    "raw_jp": "パンチング",
+    "zh_hk": "打出"
+  },
+  {
+    "id": "name_34",
+    "raw_jp": "キャッチ",
+    "zh_hk": "接實"
+  },
+  {
+    "id": "name_35",
+    "raw_jp": "しつこい",
+    "zh_hk": "死纏嘅"
+  },
+  {
+    "id": "name_36",
+    "raw_jp": "するどく",
+    "zh_hk": "銳利咁"
+  },
+  {
+    "id": "name_37",
+    "raw_jp": " たい ",
+    "zh_hk": " 對 "
+  },
+  {
+    "id": "name_38",
+    "raw_jp": "にん",
+    "zh_hk": "人"
+  },
+  {
+    "id": "name_39",
+    "raw_jp": "くん",
+    "zh_hk": "同學"
+  },
+  {
+    "id": "name_3A",
+    "raw_jp": "なんかつ",
+    "zh_hk": "南葛"
+  },
+  {
+    "id": "name_3B",
+    "raw_jp": "にほん",
+    "zh_hk": "日本"
+  },
+  {
+    "id": "name_3C",
+    "raw_jp": "にしきがおか",
+    "zh_hk": "錦丘"
+  },
+  {
+    "id": "name_3D",
+    "raw_jp": "みなみうわ",
+    "zh_hk": "南宇和"
+  },
+  {
+    "id": "name_3E",
+    "raw_jp": "あずまいっちゅう",
+    "zh_hk": "東一"
+  },
+  {
+    "id": "name_3F",
+    "raw_jp": "はなわ",
+    "zh_hk": "花輪"
+  },
+  {
+    "id": "name_40",
+    "raw_jp": "めいわひがし",
+    "zh_hk": "明和東"
+  },
+  {
+    "id": "name_41",
+    "raw_jp": "ひらど",
+    "zh_hk": "比良戶"
+  },
+  {
+    "id": "name_42",
+    "raw_jp": "ふらの",
+    "zh_hk": "富良野"
+  },
+  {
+    "id": "name_43",
+    "raw_jp": "とうほう",
+    "zh_hk": "東邦"
+  },
+  {
+    "id": "name_44",
+    "raw_jp": "アルゼンチン",
+    "zh_hk": "阿根廷"
+  },
+  {
+    "id": "name_45",
+    "raw_jp": "ウルグアイ",
+    "zh_hk": "烏拉圭"
+  },
+  {
+    "id": "name_46",
+    "raw_jp": "イタリア",
+    "zh_hk": "意大利"
+  },
+  {
+    "id": "name_47",
+    "raw_jp": "イングランド",
+    "zh_hk": "英格蘭"
+  },
+  {
+    "id": "name_48",
+    "raw_jp": "マレーシア",
+    "zh_hk": "馬來西亞"
+  },
+  {
+    "id": "name_49",
+    "raw_jp": "ベルギー",
+    "zh_hk": "比利時"
+  },
+  {
+    "id": "name_4A",
+    "raw_jp": "カナダ",
+    "zh_hk": "加拿大"
+  },
+  {
+    "id": "name_4B",
+    "raw_jp": "ポルトガル",
+    "zh_hk": "葡萄牙"
+  },
+  {
+    "id": "name_4C",
+    "raw_jp": "スペイン",
+    "zh_hk": "西班牙"
+  },
+  {
+    "id": "name_4D",
+    "raw_jp": "ポーランド",
+    "zh_hk": "波蘭"
+  },
+  {
+    "id": "name_4E",
+    "raw_jp": "フランス",
+    "zh_hk": "法國"
+  },
+  {
+    "id": "name_4F",
+    "raw_jp": "ニシドイツ",
+    "zh_hk": "西德"
+  },
+  {
+    "id": "name_50",
+    "raw_jp": "ガッツ     ",
+    "zh_hk": "體力     "
+  },
+  {
+    "id": "name_51",
+    "raw_jp": "ドリブル    ",
+    "zh_hk": "盤球     "
+  },
+  {
+    "id": "name_52",
+    "raw_jp": "パス      ",
+    "zh_hk": "傳球     "
+  },
+  {
+    "id": "name_53",
+    "raw_jp": "シュート    ",
+    "zh_hk": "射門     "
+  },
+  {
+    "id": "name_54",
+    "raw_jp": "タックル    ",
+    "zh_hk": "攔截     "
+  },
+  {
+    "id": "name_55",
+    "raw_jp": "マーク     ",
+    "zh_hk": "緊盯     "
+  },
+  {
+    "id": "name_56",
+    "raw_jp": "パスカット   ",
+    "zh_hk": "截傳     "
+  },
+  {
+    "id": "name_57",
+    "raw_jp": "コンビプレイ",
+    "zh_hk": "拍檔配合"
+  },
+  {
+    "id": "name_58",
+    "raw_jp": "うごかない",
+    "zh_hk": "唔郁"
+  },
+  {
+    "id": "name_59",
+    "raw_jp": "ーーーーー",
+    "zh_hk": "───"
+  },
+  {
+    "id": "name_5A",
+    "raw_jp": "パンチ",
+    "zh_hk": "打出"
+  },
+  {
+    "id": "name_5B",
+    "raw_jp": "さいだいガッツ",
+    "zh_hk": "總體力"
+  },
+  {
+    "id": "name_5C",
+    "raw_jp": "レベル",
+    "zh_hk": "等級"
+  },
+  {
+    "id": "name_5D",
+    "raw_jp": "さなえ",
+    "zh_hk": "早苗"
+  },
+  {
+    "id": "name_5E",
+    "raw_jp": "みかみ",
+    "zh_hk": "見上"
+  },
+  {
+    "id": "name_5F",
+    "raw_jp": "ふるおや",
+    "zh_hk": "古尾谷"
+  },
+  {
+    "id": "name_60",
+    "raw_jp": "さんかくとび",
+    "zh_hk": "三角跳"
+  },
+  {
+    "id": "name_61",
+    "raw_jp": "てきのキーパー",
+    "zh_hk": "敵方龍門"
+  },
+  {
+    "id": "name_62",
+    "raw_jp": "どっちに ける？",
+    "zh_hk": "射邊邊？"
+  },
+  {
+    "id": "name_63",
+    "raw_jp": "どっちに とぶ？",
+    "zh_hk": "撲邊邊？"
+  },
+  {
+    "id": "name_64",
+    "raw_jp": "みぎ",
+    "zh_hk": "右邊"
+  },
+  {
+    "id": "name_65",
+    "raw_jp": "ひだり",
+    "zh_hk": "左邊"
+  },
+  {
+    "id": "name_66",
+    "raw_jp": "PKせん",
+    "zh_hk": "十二碼"
+  },
+  {
+    "id": "name_67",
+    "raw_jp": "Jユース",
+    "zh_hk": "世青隊"
+  },
+  {
+    "id": "name_68",
+    "raw_jp": "アルゴス",
+    "zh_hk": "艾哥斯"
+  },
+  {
+    "id": "name_69",
+    "raw_jp": "シャラーナ",
+    "zh_hk": "沙拉拿"
+  },
+  {
+    "id": "name_6A",
+    "raw_jp": "マッハー",
+    "zh_hk": "馬夏"
+  },
+  {
+    "id": "name_6B",
+    "raw_jp": "リネカー",
+    "zh_hk": "連尼加"
+  },
+  {
+    "id": "name_6C",
+    "raw_jp": "ロブソン",
+    "zh_hk": "羅拔臣"
+  }
 ]

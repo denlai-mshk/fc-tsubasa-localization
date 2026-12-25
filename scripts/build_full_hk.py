@@ -988,9 +988,16 @@ def build_full_hk(source_path: Path, lang: str = "zh_hk") -> Path:
     return out_rom
 
 
+def default_source_rom() -> Path:
+    for p in (ROOT / "Captain Tsubasa (Japan).nes", ROOT / "rom" / "original" / "Captain Tsubasa (Japan).nes"):
+        if p.exists():
+            return p
+    return ROOT / "rom" / "original" / "Captain Tsubasa (Japan).nes"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build full Hong Kong / Taiwan Traditional Chinese Captain Tsubasa NES ROM.")
-    parser.add_argument("rom", type=Path, nargs="?", default=ROOT / "Captain Tsubasa (Japan).nes")
+    parser.add_argument("rom", type=Path, nargs="?", default=default_source_rom())
     parser.add_argument("--lang", choices=("zh_hk", "zh_tw", "both"), default="zh_hk")
     args = parser.parse_args()
     langs = ("zh_hk", "zh_tw") if args.lang == "both" else (args.lang,)

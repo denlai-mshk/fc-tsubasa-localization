@@ -42,10 +42,10 @@
 
 ### 2. 選擇漢化版本補丁（位於 [`patches/`](./patches/)）
 
-| 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 |
-| --- | --- | --- | --- |
-| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v4.bps`](./patches/Captain_Tsubasa_HK_v4.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | 
-| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v4.bps`](./patches/Captain_Tsubasa_TW_v4.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | 
+| 版本 | 補丁檔案 | 標題右下角標記 | 譯名與語言風格 | 補丁 SHA-256 | 打補丁後預期 ROM SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| **香港版 (`zh_hk`)** | [`patches/Captain_Tsubasa_HK_v4.bps`](./patches/Captain_Tsubasa_HK_v4.bps) | `de9港式漢化2026` | 經典港譯人名（戴志偉、林源三、小志強、梁仔、泰來等）＋地道港式口語／白話 | `aee64acad6586ea7117e4aa5566c07d1decc99e8f3663445f8d99ba7b81fe115` | `935b3f8cbc77347f5ca610955cec3eb3afddd55ec1627d2a668ece63fd321038` |
+| **台灣版 (`zh_tw`)** | [`patches/Captain_Tsubasa_TW_v4.bps`](./patches/Captain_Tsubasa_TW_v4.bps) | `de9繁中漢化2026` | 經典台譯人名（大空翼、若林源三、日向小次郎、石崎了、岬太郎等）＋繁中書面語 | `d664712ba7d0e76d2271b6f9f6f35753a20056dd31dd96f0654cc5d72d3073a7` | `da0508c1ab5651cede5d69efbfdd0245f36aed4c4eb99664701c09c0e129edd6` |
 
 ### 3. 套用補丁方法（任選其一）
 - **方法 A：瀏覽器線上工具（最簡單，免安裝）**
@@ -214,3 +214,27 @@ tsubasa-localization/
 - 本專案之 6502 程式碼、Python/Lua 工具鏈與漢化譯文採用 **MIT License** 開源（詳見 [`LICENSE`](./LICENSE)）。
 - 像素字型感謝 [TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font)（**SIL OFL 1.1**）提供極高品質的香港與台灣標準點陣字形。
 - 原作《キャプテン翼》（Captain Tsubasa, 1988）版權歸高橋陽一／集英社／TV Tokyo／土田製作／Tecmo 所有，請支持正版作品。
+
+---
+
+## 六、以後自己手動更新譯文（PowerShell 快速步驟）
+
+於專案根目錄（`C:\Downloads\tsubasa-localization`）打開 PowerShell：
+
+```powershell
+# （可選）如要重新匯出最新日文／港版／台版對照 CSV：
+build\.venv\Scripts\python.exe scripts\translation_csv.py export text\ct1_all_translations_hk_tw_latest.csv
+
+# 1. 改完 CSV 後，匯入去 text/zh_hk* 同 text/zh_tw*（會自動檢查 [CTRL:...] 有無漏）
+build\.venv\Scripts\python.exe scripts\translation_csv.py import text\ct1_all_translations_hk_tw_latest.csv --lang both
+
+# 2. 重新打包港版 + 台版 ROM 同 BPS（會自動讀取 rom\original\Captain Tsubasa (Japan).nes）
+build\.venv\Scripts\python.exe scripts\build_full_hk.py --lang both
+
+# 3. 同步最新 BPS 去 patches 資料夾
+Copy-Item build\ct1_hk_full.bps patches\Captain_Tsubasa_HK_v4.bps -Force
+Copy-Item build\ct1_tw_full.bps patches\Captain_Tsubasa_TW_v4.bps -Force
+
+# 4. （建議）跑一次單元測試確認無爆字庫或控制碼問題
+build\.venv\Scripts\python.exe -m unittest tests\test_full_hk.py tests\test_localization_assets.py -v
+```
